@@ -1,0 +1,118 @@
+{
+ "tier1": {
+  "ds41": {
+   "raw": {
+    "turns": 1544,
+    "acc": 30.699481865284973,
+    "wrong_multi_pct_of_turns": 60.751295336787564
+   },
+   "layer": {
+    "turns": 1544,
+    "acc": 49.870466321243526,
+    "wrong_multi_pct_of_turns": 30.699481865284973
+   },
+   "gain": 19.170984455958553,
+   "gain_upper": 49.870466321243526
+  },
+  "qwen": {
+   "raw": {
+    "turns": 1544,
+    "acc": 34.13212435233161,
+    "wrong_multi_pct_of_turns": 59.00259067357513
+   },
+   "layer": {
+    "turns": 1544,
+    "acc": 50.71243523316062,
+    "wrong_multi_pct_of_turns": 31.930051813471504
+   },
+   "gain": 16.58031088082901,
+   "gain_upper": 48.51036269430051
+  },
+  "haiku": {
+   "raw": {
+    "turns": 1544,
+    "acc": 41.70984455958549,
+    "wrong_multi_pct_of_turns": 35.62176165803109
+   },
+   "layer": {
+    "turns": 1544,
+    "acc": 49.1580310880829,
+    "wrong_multi_pct_of_turns": 13.018134715025907
+   },
+   "gain": 7.448186528497409,
+   "gain_upper": 20.466321243523318
+  },
+  "luna": {
+   "raw": {
+    "turns": 1544,
+    "acc": 59.65025906735751,
+    "wrong_multi_pct_of_turns": 16.45077720207254
+   },
+   "layer": {
+    "turns": 1544,
+    "acc": 51.23056994818653,
+    "wrong_multi_pct_of_turns": 10.686528497409327
+   },
+   "gain": -8.419689119170982,
+   "gain_upper": 2.2668393782383447
+  }
+ },
+ "tier2": {
+  "ds41": {
+   "raw": {
+    "turns": 2264,
+    "acc": 20.318021201413426,
+    "wrong_multi_pct_of_turns": 72.6148409893993
+   },
+   "layer": {
+    "turns": 2264,
+    "acc": 22.879858657243815,
+    "wrong_multi_pct_of_turns": 45.803886925795055
+   },
+   "gain": 2.561837455830389,
+   "gain_upper": 48.36572438162544
+  },
+  "qwen": {
+   "raw": {
+    "turns": 2264,
+    "acc": 24.95583038869258,
+    "wrong_multi_pct_of_turns": 70.58303886925795
+   },
+   "layer": {
+    "turns": 2264,
+    "acc": 24.02826855123675,
+    "wrong_multi_pct_of_turns": 51.50176678445229
+   },
+   "gain": -0.9275618374558299,
+   "gain_upper": 50.57420494699646
+  },
+  "haiku": {
+   "raw": {
+    "turns": 2264,
+    "acc": 31.890459363957596,
+    "wrong_multi_pct_of_turns": 39.487632508833926
+   },
+   "layer": {
+    "turns": 2264,
+    "acc": 20.318021201413426,
+    "wrong_multi_pct_of_turns": 24.558303886925795
+   },
+   "gain": -11.57243816254417,
+   "gain_upper": 12.985865724381625
+  },
+  "luna": {
+   "raw": {
+    "turns": 2264,
+    "acc": 38.03003533568904,
+    "wrong_multi_pct_of_turns": 19.390459363957596
+   },
+   "layer": {
+    "turns": 2264,
+    "acc": 17.71201413427562,
+    "wrong_multi_pct_of_turns": 9.098939929328623
+   },
+   "gain": -20.318021201413423,
+   "gain_upper": -11.2190812720848
+  }
+ }
+}

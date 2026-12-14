@@ -1,0 +1,112 @@
+{
+ "metrics": [
+  {
+   "name": "difference_in_consumption",
+   "model": "yearmonth",
+   "description": "Difference in Consumption = CZK customers consumption in 2012 - EUR customers consumption in 2012",
+   "expression": "SUM(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE currency = 'CZK') AND SUBSTR({date},1,4) = '2012' THEN CAST({consumption} AS FLOAT) ELSE 0 END) - SUM(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE currency = 'EUR') AND SUBSTR({date},1,4) = '2012' THEN CAST({consumption} AS FLOAT) ELSE 0 END)"
+  },
+  {
+   "name": "annual_average_consumption_lowest_per_segment",
+   "model": "yearmonth",
+   "description": "Annual average consumption of customer with the lowest consumption in each segment = total consumption per year / the number of customer with lowest consumption in each segment",
+   "expression": "SUM(CAST({consumption} AS FLOAT)) / NULLIF(COUNT(DISTINCT {customerid}), 0)"
+  },
+  {
+   "name": "difference_in_annual_average_sme_lam",
+   "model": "yearmonth",
+   "description": "Difference in annual average = SME's annual average - LAM's annual average",
+   "expression": "AVG(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'SME') THEN CAST({consumption} AS FLOAT) END) - AVG(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'LAM') THEN CAST({consumption} AS FLOAT) END)"
+  },
+  {
+   "name": "difference_in_annual_average_lam_kam",
+   "model": "yearmonth",
+   "description": "Difference in annual average = LAM's annual average - KAM's annual average",
+   "expression": "AVG(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'LAM') THEN CAST({consumption} AS FLOAT) END) - AVG(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'KAM') THEN CAST({consumption} AS FLOAT) END)"
+  },
+  {
+   "name": "increase_or_decrease",
+   "model": "yearmonth",
+   "description": "Increase or Decrease = consumption for 2013 - consumption for 2012",
+   "expression": "SUM(CASE WHEN SUBSTR({date},1,4) = '2013' THEN CAST({consumption} AS FLOAT) ELSE 0 END) - SUM(CASE WHEN SUBSTR({date},1,4) = '2012' THEN CAST({consumption} AS FLOAT) ELSE 0 END)"
+  },
+  {
+   "name": "percentage_of_increase",
+   "model": "yearmonth",
+   "description": "Percentage of Increase = (Increase or Decrease / consumption for 2013) * 100%",
+   "expression": "(SUM(CASE WHEN SUBSTR({date},1,4) = '2013' THEN CAST({consumption} AS FLOAT) ELSE 0 END) - SUM(CASE WHEN SUBSTR({date},1,4) = '2012' THEN CAST({consumption} AS FLOAT) ELSE 0 END)) * 100.0 / NULLIF(SUM(CASE WHEN SUBSTR({date},1,4) = '2013' THEN CAST({consumption} AS FLOAT) ELSE 0 END), 0)"
+  },
+  {
+   "name": "consumption_decrease_rate",
+   "model": "yearmonth",
+   "description": "Consumption decrease rate = (consumption_2012 - consumption_2013) / consumption_2012",
+   "expression": "(SUM(CASE WHEN SUBSTR({date},1,4) = '2012' THEN CAST({consumption} AS FLOAT) ELSE 0 END) - SUM(CASE WHEN SUBSTR({date},1,4) = '2013' THEN CAST({consumption} AS FLOAT) ELSE 0 END)) / NULLIF(SUM(CASE WHEN SUBSTR({date},1,4) = '2012' THEN CAST({consumption} AS FLOAT) ELSE 0 END), 0)"
+  },
+  {
+   "name": "average_monthly_consumption",
+   "model": "yearmonth",
+   "description": "Average Monthly consumption = AVG(Consumption) / 12",
+   "expression": "AVG(CAST({consumption} AS FLOAT)) / 12"
+  },
+  {
+   "name": "percentage_lam_consumed_more_than_46_73",
+   "model": "yearmonth",
+   "description": "Percentage of LAM customer consumed more than 46.73 = (Total no. of LAM customers who consumed more than 46.73 / Total no. of LAM customers) * 100",
+   "expression": "COUNT(DISTINCT CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'LAM') AND CAST({consumption} AS FLOAT) > 46.73 THEN {customerid} END) * 100.0 / NULLIF(COUNT(DISTINCT CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'LAM') THEN {customerid} END), 0)"
+  },
+  {
+   "name": "average_price_per_single_item",
+   "model": "transactions_1k",
+   "description": "Average price per single item = Total(price) / Total(amount)",
+   "expression": "SUM({price}) / NULLIF(SUM({amount}), 0)"
+  },
+  {
+   "name": "ratio_eur_to_czk_customers",
+   "model": "customers",
+   "description": "Ratio of customers who pay in EUR against customers who pay in CZK = count(Currency = 'EUR') / count(Currency = 'CZK')",
+   "expression": "COUNT(CASE WHEN {currency} = 'EUR' THEN 1 END) * 1.0 / NULLIF(COUNT(CASE WHEN {currency} = 'CZK' THEN 1 END), 0)"
+  },
+  {
+   "name": "more_discount_gas_stations",
+   "model": "gasstations",
+   "description": "Computation of more 'discount' gas stations = Total no. of discount gas stations in Czech Republic - Total no. of discount gas stations in Slovakia",
+   "expression": "COUNT(CASE WHEN {country} = 'CZE' AND {segment} = 'discount' THEN 1 END) - COUNT(CASE WHEN {country} = 'SVK' AND {segment} = 'discount' THEN 1 END)"
+  },
+  {
+   "name": "amount_of_more_smes",
+   "model": "transactions_1k",
+   "description": "Amount of more SMEs = Total of SMEs pay using Currency CZK - Total of SMEs pay using Currency EUR",
+   "expression": "SUM(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'SME' AND currency = 'CZK') THEN {amount} ELSE 0 END) - SUM(CASE WHEN {customerid} IN (SELECT customerid FROM customers WHERE segment = 'SME' AND currency = 'EUR') THEN {amount} ELSE 0 END)"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "year",
+   "model": "yearmonth",
+   "description": "The first 4 strings of the Date values in the yearmonth table can represent year",
+   "type": "string",
+   "expression": "SUBSTR({date}, 1, 4)"
+  },
+  {
+   "name": "month",
+   "model": "yearmonth",
+   "description": "The 5th and 6th string of the date can refer to month",
+   "type": "string",
+   "expression": "SUBSTR({date}, 5, 2)"
+  },
+  {
+   "name": "is_czech_republic",
+   "model": "gasstations",
+   "description": "Czech Republic can be represented as the Country value in the gasstations table is 'CZE'",
+   "type": "boolean",
+   "expression": "{country} = 'CZE'"
+  },
+  {
+   "name": "is_slovakia",
+   "model": "gasstations",
+   "description": "Slovakia can be represented as the Country value in the gasstations table is 'SVK'",
+   "type": "boolean",
+   "expression": "{country} = 'SVK'"
+  }
+ ]
+}

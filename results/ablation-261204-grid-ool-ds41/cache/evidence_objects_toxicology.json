@@ -1,0 +1,349 @@
+{
+ "metrics": [
+  {
+   "name": "average_single_bond_ratio",
+   "model": "bond",
+   "description": "Average ratio of single bonds among all bonds, computed as single-bond count divided by atom count.",
+   "expression": "SUM(CASE WHEN {bond_type} = '-' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({atom_id}), 0)"
+  },
+  {
+   "name": "least_numerous_element_count",
+   "model": "atom",
+   "description": "Minimum count of atoms per element (least numerous element).",
+   "expression": "MIN(cnt)"
+  },
+  {
+   "name": "fluorine_percentage_carcinogenic",
+   "model": "atom",
+   "description": "Percentage of fluorine atoms among distinct atoms in carcinogenic molecules (label = '+').",
+   "expression": "SUM(CASE WHEN {element} = 'f' THEN 1 ELSE 0 END) * 100.0 / NULLIF(COUNT(DISTINCT {atom_id}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "in",
+     "value": "SELECT molecule_id FROM molecule WHERE label = '+'"
+    }
+   ]
+  },
+  {
+   "name": "triple_bond_percentage_carcinogenic",
+   "model": "bond",
+   "description": "Percentage of triple bonds among bonds in carcinogenic molecules (label = '+').",
+   "expression": "SUM(CASE WHEN {bond_type} = '#' THEN 1 ELSE 0 END) * 100.0 / NULLIF(COUNT({bond_id}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "in",
+     "value": "SELECT molecule_id FROM molecule WHERE label = '+'"
+    }
+   ]
+  },
+  {
+   "name": "chlorine_single_bond_percentage",
+   "model": "atom",
+   "description": "Percentage of chlorine atoms among atoms in single-bonded molecules.",
+   "expression": "SUM(CASE WHEN {element} = 'cl' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({atom_id}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "in",
+     "value": "SELECT molecule_id FROM bond WHERE bond_type = '-'"
+    }
+   ]
+  },
+  {
+   "name": "hydrogen_ratio_TR006",
+   "model": "atom",
+   "description": "Ratio of hydrogen atoms among all atoms in molecule TR006.",
+   "expression": "SUM(CASE WHEN {element} = 'h' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({element}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "eq",
+     "value": "TR006"
+    }
+   ]
+  },
+  {
+   "name": "average_oxygen_indicator",
+   "model": "atom",
+   "description": "Average indicator of oxygen atoms (AVG of element = 'o').",
+   "expression": "AVG(CASE WHEN {element} = 'o' THEN 1 ELSE 0 END)"
+  },
+  {
+   "name": "carbon_percentage",
+   "model": "atom",
+   "description": "Percentage of carbon atoms among all atoms.",
+   "expression": "SUM(CASE WHEN {element} = 'c' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({atom_id}), 0)"
+  },
+  {
+   "name": "double_bond_percentage_TR008",
+   "model": "bond",
+   "description": "Percentage of double bonds among bonds in molecule TR008.",
+   "expression": "SUM(CASE WHEN {bond_type} = '=' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({bond_id}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "eq",
+     "value": "TR008"
+    }
+   ]
+  },
+  {
+   "name": "hydrogen_percentage_TR206",
+   "model": "atom",
+   "description": "Percentage of hydrogen atoms among atoms in molecule TR206.",
+   "expression": "SUM(CASE WHEN {element} = 'h' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({atom_id}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "eq",
+     "value": "TR206"
+    }
+   ]
+  },
+  {
+   "name": "iodine_bond_atom_ratio",
+   "model": "atom",
+   "description": "Ratio of bond count to atom count for iodine atoms.",
+   "expression": "COUNT({bond_id}) * 1.0 / NULLIF(COUNT({atom_id}), 0)",
+   "filters": [
+    {
+     "field": "element",
+     "operator": "eq",
+     "value": "i"
+    }
+   ]
+  },
+  {
+   "name": "carcinogenic_bond_proportion",
+   "model": "bond",
+   "description": "Proportion of bonds in carcinogenic molecules among single bonds.",
+   "expression": "SUM(CASE WHEN {molecule_id} IN (SELECT molecule_id FROM molecule WHERE label = '+') THEN 1 ELSE 0 END) * 100.0 / NULLIF(COUNT({bond_id}), 0)",
+   "filters": [
+    {
+     "field": "bond_type",
+     "operator": "eq",
+     "value": "-"
+    }
+   ]
+  },
+  {
+   "name": "lead_chlorine_percentage_carcinogenic",
+   "model": "atom",
+   "description": "Percentage of lead (pb) atoms among atoms in carcinogenic molecules (label = '+').",
+   "expression": "SUM(CASE WHEN {element} = 'pb' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({molecule_id}), 0)",
+   "filters": [
+    {
+     "field": "molecule_id",
+     "operator": "in",
+     "value": "SELECT molecule_id FROM molecule WHERE label = '+'"
+    }
+   ]
+  },
+  {
+   "name": "carcinogenic_molecule_percentage",
+   "model": "molecule",
+   "description": "Percentage of carcinogenic molecules (label = '+') among all molecules.",
+   "expression": "SUM(CASE WHEN {label} = '+' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({molecule_id}), 0)"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "carcinogenic_molecule",
+   "model": "molecule",
+   "description": "Molecule is carcinogenic if label = '+'.",
+   "type": "boolean",
+   "expression": "{label} = '+'"
+  },
+  {
+   "name": "non_carcinogenic_molecule",
+   "model": "molecule",
+   "description": "Molecule is non-carcinogenic if label = '-'.",
+   "type": "boolean",
+   "expression": "{label} = '-'"
+  },
+  {
+   "name": "single_bond",
+   "model": "bond",
+   "description": "Bond is a single bond if bond_type = '-'.",
+   "type": "boolean",
+   "expression": "{bond_type} = '-'"
+  },
+  {
+   "name": "double_bond",
+   "model": "bond",
+   "description": "Bond is a double bond if bond_type = '='.",
+   "type": "boolean",
+   "expression": "{bond_type} = '='"
+  },
+  {
+   "name": "triple_bond",
+   "model": "bond",
+   "description": "Bond is a triple bond if bond_type = '#'.",
+   "type": "boolean",
+   "expression": "{bond_type} = '#'"
+  },
+  {
+   "name": "bond_TR004_8_9",
+   "model": "bond",
+   "description": "Bond with bond_id = 'TR004_8_9'.",
+   "type": "boolean",
+   "expression": "{bond_id} = 'TR004_8_9'"
+  },
+  {
+   "name": "iodine_atom",
+   "model": "atom",
+   "description": "Atom is iodine if element = 'i'.",
+   "type": "boolean",
+   "expression": "{element} = 'i'"
+  },
+  {
+   "name": "sulfur_atom",
+   "model": "atom",
+   "description": "Atom is sulfur if element = 's'.",
+   "type": "boolean",
+   "expression": "{element} = 's'"
+  },
+  {
+   "name": "fluorine_atom",
+   "model": "atom",
+   "description": "Atom is fluorine if element = 'f'.",
+   "type": "boolean",
+   "expression": "{element} = 'f'"
+  },
+  {
+   "name": "chlorine_atom",
+   "model": "atom",
+   "description": "Atom is chlorine if element = 'cl'.",
+   "type": "boolean",
+   "expression": "{element} = 'cl'"
+  },
+  {
+   "name": "hydrogen_atom",
+   "model": "atom",
+   "description": "Atom is hydrogen if element = 'h'.",
+   "type": "boolean",
+   "expression": "{element} = 'h'"
+  },
+  {
+   "name": "carbon_atom",
+   "model": "atom",
+   "description": "Atom is carbon if element = 'c'.",
+   "type": "boolean",
+   "expression": "{element} = 'c'"
+  },
+  {
+   "name": "phosphorus_atom",
+   "model": "atom",
+   "description": "Atom is phosphorus if element = 'p'.",
+   "type": "boolean",
+   "expression": "{element} = 'p'"
+  },
+  {
+   "name": "nitrogen_atom",
+   "model": "atom",
+   "description": "Atom is nitrogen if element = 'n'.",
+   "type": "boolean",
+   "expression": "{element} = 'n'"
+  },
+  {
+   "name": "fourth_atom",
+   "model": "atom",
+   "description": "Atom is the 4th atom of its molecule (substr(atom_id,7,1) = '4').",
+   "type": "boolean",
+   "expression": "SUBSTR({atom_id}, 7, 1) = '4'"
+  },
+  {
+   "name": "atom_21_to_25",
+   "model": "atom",
+   "description": "Atom number between 21 and 25 (substr(atom_id,7,2) between '21' and '25').",
+   "type": "boolean",
+   "expression": "SUBSTR({atom_id}, 7, 2) BETWEEN '21' AND '25'"
+  },
+  {
+   "name": "unconnected_atom",
+   "model": "atom",
+   "description": "Atom that does not bond with other atoms (atom_id not in connected table).",
+   "type": "boolean",
+   "expression": "{atom_id} NOT IN (SELECT atom_id FROM connected)"
+  },
+  {
+   "name": "bond_between_TR004_8_and_TR004_20",
+   "model": "bond",
+   "description": "Bond between atoms TR004_8 and TR004_20 (either order).",
+   "type": "boolean",
+   "expression": "({atom_id} = 'TR004_8' AND {atom_id2} = 'TR004_20') OR ({atom_id} = 'TR004_20' AND {atom_id2} = 'TR004_8')"
+  },
+  {
+   "name": "involved_atom_12_TR009",
+   "model": "bond",
+   "description": "Bond involves atom TR009_12 (as atom_id or atom_id2).",
+   "type": "boolean",
+   "expression": "{atom_id} = 'TR009_12' OR {atom_id2} = 'TR009_12'"
+  },
+  {
+   "name": "atom_19",
+   "model": "atom",
+   "description": "Atom with atom_id like 'TR%_19'.",
+   "type": "boolean",
+   "expression": "{atom_id} LIKE 'TR%_19'"
+  },
+  {
+   "name": "molecule_TR000",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR000'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR000'"
+  },
+  {
+   "name": "molecule_TR060",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR060'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR060'"
+  },
+  {
+   "name": "molecule_TR010",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR010'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR010'"
+  },
+  {
+   "name": "molecule_TR004",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR004'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR004'"
+  },
+  {
+   "name": "molecule_TR008",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR008'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR008'"
+  },
+  {
+   "name": "molecule_TR009",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR009'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR009'"
+  },
+  {
+   "name": "molecule_TR206",
+   "model": "molecule",
+   "description": "Molecule with molecule_id = 'TR206'.",
+   "type": "boolean",
+   "expression": "{molecule_id} = 'TR206'"
+  },
+  {
+   "name": "molecule_more_than_5_atoms",
+   "model": "molecule",
+   "description": "Molecule consists of more than 5 atoms.",
+   "type": "boolean",
+   "expression": "(SELECT COUNT(*) FROM atom WHERE atom.molecule_id = {molecule_id}) > 5"
+  }
+ ]
+}

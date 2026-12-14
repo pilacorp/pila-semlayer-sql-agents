@@ -1,0 +1,4861 @@
+metrics:
+  country.id_avg:
+    aggregation: avg
+    field: id
+    model: country
+  country.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: country
+  country.id_max:
+    aggregation: max
+    field: id
+    model: country
+  country.id_min:
+    aggregation: min
+    field: id
+    model: country
+  country.id_sum:
+    aggregation: sum
+    field: id
+    model: country
+  country.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: country
+  country.total_count:
+    aggregation: count_distinct
+    description: Number of distinct country.id (see field description)
+    field: id
+    model: country
+    synonyms:
+    - số lượng country
+    - tổng số country
+    - bao nhiêu country
+    - country
+  league.country_id_avg:
+    aggregation: avg
+    field: country_id
+    model: league
+  league.country_id_count_distinct:
+    aggregation: count_distinct
+    field: country_id
+    model: league
+  league.country_id_max:
+    aggregation: max
+    field: country_id
+    model: league
+  league.country_id_min:
+    aggregation: min
+    field: country_id
+    model: league
+  league.country_id_sum:
+    aggregation: sum
+    field: country_id
+    model: league
+  league.id_avg:
+    aggregation: avg
+    field: id
+    model: league
+  league.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: league
+  league.id_max:
+    aggregation: max
+    field: id
+    model: league
+  league.id_min:
+    aggregation: min
+    field: id
+    model: league
+  league.id_sum:
+    aggregation: sum
+    field: id
+    model: league
+  league.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: league
+  league.total_count:
+    aggregation: count_distinct
+    description: Number of distinct league.id (see field description)
+    field: id
+    model: league
+    synonyms:
+    - số lượng league
+    - tổng số league
+    - bao nhiêu league
+    - league
+  match.away_player_10_avg:
+    aggregation: avg
+    field: away_player_10
+    model: match
+  match.away_player_10_count_distinct:
+    aggregation: count_distinct
+    field: away_player_10
+    model: match
+  match.away_player_10_max:
+    aggregation: max
+    field: away_player_10
+    model: match
+  match.away_player_10_min:
+    aggregation: min
+    field: away_player_10
+    model: match
+  match.away_player_10_sum:
+    aggregation: sum
+    field: away_player_10
+    model: match
+  match.away_player_11_avg:
+    aggregation: avg
+    field: away_player_11
+    model: match
+  match.away_player_11_count_distinct:
+    aggregation: count_distinct
+    field: away_player_11
+    model: match
+  match.away_player_11_max:
+    aggregation: max
+    field: away_player_11
+    model: match
+  match.away_player_11_min:
+    aggregation: min
+    field: away_player_11
+    model: match
+  match.away_player_11_sum:
+    aggregation: sum
+    field: away_player_11
+    model: match
+  match.away_player_1_avg:
+    aggregation: avg
+    field: away_player_1
+    model: match
+  match.away_player_1_count_distinct:
+    aggregation: count_distinct
+    field: away_player_1
+    model: match
+  match.away_player_1_max:
+    aggregation: max
+    field: away_player_1
+    model: match
+  match.away_player_1_min:
+    aggregation: min
+    field: away_player_1
+    model: match
+  match.away_player_1_sum:
+    aggregation: sum
+    field: away_player_1
+    model: match
+  match.away_player_2_avg:
+    aggregation: avg
+    field: away_player_2
+    model: match
+  match.away_player_2_count_distinct:
+    aggregation: count_distinct
+    field: away_player_2
+    model: match
+  match.away_player_2_max:
+    aggregation: max
+    field: away_player_2
+    model: match
+  match.away_player_2_min:
+    aggregation: min
+    field: away_player_2
+    model: match
+  match.away_player_2_sum:
+    aggregation: sum
+    field: away_player_2
+    model: match
+  match.away_player_3_avg:
+    aggregation: avg
+    field: away_player_3
+    model: match
+  match.away_player_3_count_distinct:
+    aggregation: count_distinct
+    field: away_player_3
+    model: match
+  match.away_player_3_max:
+    aggregation: max
+    field: away_player_3
+    model: match
+  match.away_player_3_min:
+    aggregation: min
+    field: away_player_3
+    model: match
+  match.away_player_3_sum:
+    aggregation: sum
+    field: away_player_3
+    model: match
+  match.away_player_4_avg:
+    aggregation: avg
+    field: away_player_4
+    model: match
+  match.away_player_4_count_distinct:
+    aggregation: count_distinct
+    field: away_player_4
+    model: match
+  match.away_player_4_max:
+    aggregation: max
+    field: away_player_4
+    model: match
+  match.away_player_4_min:
+    aggregation: min
+    field: away_player_4
+    model: match
+  match.away_player_4_sum:
+    aggregation: sum
+    field: away_player_4
+    model: match
+  match.away_player_5_avg:
+    aggregation: avg
+    field: away_player_5
+    model: match
+  match.away_player_5_count_distinct:
+    aggregation: count_distinct
+    field: away_player_5
+    model: match
+  match.away_player_5_max:
+    aggregation: max
+    field: away_player_5
+    model: match
+  match.away_player_5_min:
+    aggregation: min
+    field: away_player_5
+    model: match
+  match.away_player_5_sum:
+    aggregation: sum
+    field: away_player_5
+    model: match
+  match.away_player_6_avg:
+    aggregation: avg
+    field: away_player_6
+    model: match
+  match.away_player_6_count_distinct:
+    aggregation: count_distinct
+    field: away_player_6
+    model: match
+  match.away_player_6_max:
+    aggregation: max
+    field: away_player_6
+    model: match
+  match.away_player_6_min:
+    aggregation: min
+    field: away_player_6
+    model: match
+  match.away_player_6_sum:
+    aggregation: sum
+    field: away_player_6
+    model: match
+  match.away_player_7_avg:
+    aggregation: avg
+    field: away_player_7
+    model: match
+  match.away_player_7_count_distinct:
+    aggregation: count_distinct
+    field: away_player_7
+    model: match
+  match.away_player_7_max:
+    aggregation: max
+    field: away_player_7
+    model: match
+  match.away_player_7_min:
+    aggregation: min
+    field: away_player_7
+    model: match
+  match.away_player_7_sum:
+    aggregation: sum
+    field: away_player_7
+    model: match
+  match.away_player_8_avg:
+    aggregation: avg
+    field: away_player_8
+    model: match
+  match.away_player_8_count_distinct:
+    aggregation: count_distinct
+    field: away_player_8
+    model: match
+  match.away_player_8_max:
+    aggregation: max
+    field: away_player_8
+    model: match
+  match.away_player_8_min:
+    aggregation: min
+    field: away_player_8
+    model: match
+  match.away_player_8_sum:
+    aggregation: sum
+    field: away_player_8
+    model: match
+  match.away_player_9_avg:
+    aggregation: avg
+    field: away_player_9
+    model: match
+  match.away_player_9_count_distinct:
+    aggregation: count_distinct
+    field: away_player_9
+    model: match
+  match.away_player_9_max:
+    aggregation: max
+    field: away_player_9
+    model: match
+  match.away_player_9_min:
+    aggregation: min
+    field: away_player_9
+    model: match
+  match.away_player_9_sum:
+    aggregation: sum
+    field: away_player_9
+    model: match
+  match.away_player_x10_avg:
+    aggregation: avg
+    field: away_player_x10
+    model: match
+  match.away_player_x10_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x10
+    model: match
+  match.away_player_x10_max:
+    aggregation: max
+    field: away_player_x10
+    model: match
+  match.away_player_x10_min:
+    aggregation: min
+    field: away_player_x10
+    model: match
+  match.away_player_x10_sum:
+    aggregation: sum
+    field: away_player_x10
+    model: match
+  match.away_player_x11_avg:
+    aggregation: avg
+    field: away_player_x11
+    model: match
+  match.away_player_x11_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x11
+    model: match
+  match.away_player_x11_max:
+    aggregation: max
+    field: away_player_x11
+    model: match
+  match.away_player_x11_min:
+    aggregation: min
+    field: away_player_x11
+    model: match
+  match.away_player_x11_sum:
+    aggregation: sum
+    field: away_player_x11
+    model: match
+  match.away_player_x1_avg:
+    aggregation: avg
+    field: away_player_x1
+    model: match
+  match.away_player_x1_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x1
+    model: match
+  match.away_player_x1_max:
+    aggregation: max
+    field: away_player_x1
+    model: match
+  match.away_player_x1_min:
+    aggregation: min
+    field: away_player_x1
+    model: match
+  match.away_player_x1_sum:
+    aggregation: sum
+    field: away_player_x1
+    model: match
+  match.away_player_x2_avg:
+    aggregation: avg
+    field: away_player_x2
+    model: match
+  match.away_player_x2_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x2
+    model: match
+  match.away_player_x2_max:
+    aggregation: max
+    field: away_player_x2
+    model: match
+  match.away_player_x2_min:
+    aggregation: min
+    field: away_player_x2
+    model: match
+  match.away_player_x2_sum:
+    aggregation: sum
+    field: away_player_x2
+    model: match
+  match.away_player_x3_avg:
+    aggregation: avg
+    field: away_player_x3
+    model: match
+  match.away_player_x3_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x3
+    model: match
+  match.away_player_x3_max:
+    aggregation: max
+    field: away_player_x3
+    model: match
+  match.away_player_x3_min:
+    aggregation: min
+    field: away_player_x3
+    model: match
+  match.away_player_x3_sum:
+    aggregation: sum
+    field: away_player_x3
+    model: match
+  match.away_player_x4_avg:
+    aggregation: avg
+    field: away_player_x4
+    model: match
+  match.away_player_x4_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x4
+    model: match
+  match.away_player_x4_max:
+    aggregation: max
+    field: away_player_x4
+    model: match
+  match.away_player_x4_min:
+    aggregation: min
+    field: away_player_x4
+    model: match
+  match.away_player_x4_sum:
+    aggregation: sum
+    field: away_player_x4
+    model: match
+  match.away_player_x5_avg:
+    aggregation: avg
+    field: away_player_x5
+    model: match
+  match.away_player_x5_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x5
+    model: match
+  match.away_player_x5_max:
+    aggregation: max
+    field: away_player_x5
+    model: match
+  match.away_player_x5_min:
+    aggregation: min
+    field: away_player_x5
+    model: match
+  match.away_player_x5_sum:
+    aggregation: sum
+    field: away_player_x5
+    model: match
+  match.away_player_x6_avg:
+    aggregation: avg
+    field: away_player_x6
+    model: match
+  match.away_player_x6_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x6
+    model: match
+  match.away_player_x6_max:
+    aggregation: max
+    field: away_player_x6
+    model: match
+  match.away_player_x6_min:
+    aggregation: min
+    field: away_player_x6
+    model: match
+  match.away_player_x6_sum:
+    aggregation: sum
+    field: away_player_x6
+    model: match
+  match.away_player_x7_avg:
+    aggregation: avg
+    field: away_player_x7
+    model: match
+  match.away_player_x7_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x7
+    model: match
+  match.away_player_x7_max:
+    aggregation: max
+    field: away_player_x7
+    model: match
+  match.away_player_x7_min:
+    aggregation: min
+    field: away_player_x7
+    model: match
+  match.away_player_x7_sum:
+    aggregation: sum
+    field: away_player_x7
+    model: match
+  match.away_player_x8_avg:
+    aggregation: avg
+    field: away_player_x8
+    model: match
+  match.away_player_x8_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x8
+    model: match
+  match.away_player_x8_max:
+    aggregation: max
+    field: away_player_x8
+    model: match
+  match.away_player_x8_min:
+    aggregation: min
+    field: away_player_x8
+    model: match
+  match.away_player_x8_sum:
+    aggregation: sum
+    field: away_player_x8
+    model: match
+  match.away_player_x9_avg:
+    aggregation: avg
+    field: away_player_x9
+    model: match
+  match.away_player_x9_count_distinct:
+    aggregation: count_distinct
+    field: away_player_x9
+    model: match
+  match.away_player_x9_max:
+    aggregation: max
+    field: away_player_x9
+    model: match
+  match.away_player_x9_min:
+    aggregation: min
+    field: away_player_x9
+    model: match
+  match.away_player_x9_sum:
+    aggregation: sum
+    field: away_player_x9
+    model: match
+  match.away_player_y10_avg:
+    aggregation: avg
+    field: away_player_y10
+    model: match
+  match.away_player_y10_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y10
+    model: match
+  match.away_player_y10_max:
+    aggregation: max
+    field: away_player_y10
+    model: match
+  match.away_player_y10_min:
+    aggregation: min
+    field: away_player_y10
+    model: match
+  match.away_player_y10_sum:
+    aggregation: sum
+    field: away_player_y10
+    model: match
+  match.away_player_y11_avg:
+    aggregation: avg
+    field: away_player_y11
+    model: match
+  match.away_player_y11_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y11
+    model: match
+  match.away_player_y11_max:
+    aggregation: max
+    field: away_player_y11
+    model: match
+  match.away_player_y11_min:
+    aggregation: min
+    field: away_player_y11
+    model: match
+  match.away_player_y11_sum:
+    aggregation: sum
+    field: away_player_y11
+    model: match
+  match.away_player_y1_avg:
+    aggregation: avg
+    field: away_player_y1
+    model: match
+  match.away_player_y1_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y1
+    model: match
+  match.away_player_y1_max:
+    aggregation: max
+    field: away_player_y1
+    model: match
+  match.away_player_y1_min:
+    aggregation: min
+    field: away_player_y1
+    model: match
+  match.away_player_y1_sum:
+    aggregation: sum
+    field: away_player_y1
+    model: match
+  match.away_player_y2_avg:
+    aggregation: avg
+    field: away_player_y2
+    model: match
+  match.away_player_y2_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y2
+    model: match
+  match.away_player_y2_max:
+    aggregation: max
+    field: away_player_y2
+    model: match
+  match.away_player_y2_min:
+    aggregation: min
+    field: away_player_y2
+    model: match
+  match.away_player_y2_sum:
+    aggregation: sum
+    field: away_player_y2
+    model: match
+  match.away_player_y3_avg:
+    aggregation: avg
+    field: away_player_y3
+    model: match
+  match.away_player_y3_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y3
+    model: match
+  match.away_player_y3_max:
+    aggregation: max
+    field: away_player_y3
+    model: match
+  match.away_player_y3_min:
+    aggregation: min
+    field: away_player_y3
+    model: match
+  match.away_player_y3_sum:
+    aggregation: sum
+    field: away_player_y3
+    model: match
+  match.away_player_y4_avg:
+    aggregation: avg
+    field: away_player_y4
+    model: match
+  match.away_player_y4_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y4
+    model: match
+  match.away_player_y4_max:
+    aggregation: max
+    field: away_player_y4
+    model: match
+  match.away_player_y4_min:
+    aggregation: min
+    field: away_player_y4
+    model: match
+  match.away_player_y4_sum:
+    aggregation: sum
+    field: away_player_y4
+    model: match
+  match.away_player_y5_avg:
+    aggregation: avg
+    field: away_player_y5
+    model: match
+  match.away_player_y5_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y5
+    model: match
+  match.away_player_y5_max:
+    aggregation: max
+    field: away_player_y5
+    model: match
+  match.away_player_y5_min:
+    aggregation: min
+    field: away_player_y5
+    model: match
+  match.away_player_y5_sum:
+    aggregation: sum
+    field: away_player_y5
+    model: match
+  match.away_player_y6_avg:
+    aggregation: avg
+    field: away_player_y6
+    model: match
+  match.away_player_y6_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y6
+    model: match
+  match.away_player_y6_max:
+    aggregation: max
+    field: away_player_y6
+    model: match
+  match.away_player_y6_min:
+    aggregation: min
+    field: away_player_y6
+    model: match
+  match.away_player_y6_sum:
+    aggregation: sum
+    field: away_player_y6
+    model: match
+  match.away_player_y7_avg:
+    aggregation: avg
+    field: away_player_y7
+    model: match
+  match.away_player_y7_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y7
+    model: match
+  match.away_player_y7_max:
+    aggregation: max
+    field: away_player_y7
+    model: match
+  match.away_player_y7_min:
+    aggregation: min
+    field: away_player_y7
+    model: match
+  match.away_player_y7_sum:
+    aggregation: sum
+    field: away_player_y7
+    model: match
+  match.away_player_y8_avg:
+    aggregation: avg
+    field: away_player_y8
+    model: match
+  match.away_player_y8_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y8
+    model: match
+  match.away_player_y8_max:
+    aggregation: max
+    field: away_player_y8
+    model: match
+  match.away_player_y8_min:
+    aggregation: min
+    field: away_player_y8
+    model: match
+  match.away_player_y8_sum:
+    aggregation: sum
+    field: away_player_y8
+    model: match
+  match.away_player_y9_avg:
+    aggregation: avg
+    field: away_player_y9
+    model: match
+  match.away_player_y9_count_distinct:
+    aggregation: count_distinct
+    field: away_player_y9
+    model: match
+  match.away_player_y9_max:
+    aggregation: max
+    field: away_player_y9
+    model: match
+  match.away_player_y9_min:
+    aggregation: min
+    field: away_player_y9
+    model: match
+  match.away_player_y9_sum:
+    aggregation: sum
+    field: away_player_y9
+    model: match
+  match.away_team_api_id_avg:
+    aggregation: avg
+    field: away_team_api_id
+    model: match
+  match.away_team_api_id_count_distinct:
+    aggregation: count_distinct
+    field: away_team_api_id
+    model: match
+  match.away_team_api_id_max:
+    aggregation: max
+    field: away_team_api_id
+    model: match
+  match.away_team_api_id_min:
+    aggregation: min
+    field: away_team_api_id
+    model: match
+  match.away_team_api_id_sum:
+    aggregation: sum
+    field: away_team_api_id
+    model: match
+  match.away_team_goal_avg:
+    aggregation: avg
+    field: away_team_goal
+    model: match
+  match.away_team_goal_count_distinct:
+    aggregation: count_distinct
+    field: away_team_goal
+    model: match
+  match.away_team_goal_max:
+    aggregation: max
+    field: away_team_goal
+    model: match
+  match.away_team_goal_min:
+    aggregation: min
+    field: away_team_goal
+    model: match
+  match.away_team_goal_sum:
+    aggregation: sum
+    field: away_team_goal
+    model: match
+  match.b365a_avg:
+    aggregation: avg
+    field: b365a
+    model: match
+  match.b365a_count_distinct:
+    aggregation: count_distinct
+    field: b365a
+    model: match
+  match.b365a_max:
+    aggregation: max
+    field: b365a
+    model: match
+  match.b365a_min:
+    aggregation: min
+    field: b365a
+    model: match
+  match.b365a_sum:
+    aggregation: sum
+    field: b365a
+    model: match
+  match.b365d_avg:
+    aggregation: avg
+    field: b365d
+    model: match
+  match.b365d_count_distinct:
+    aggregation: count_distinct
+    field: b365d
+    model: match
+  match.b365d_max:
+    aggregation: max
+    field: b365d
+    model: match
+  match.b365d_min:
+    aggregation: min
+    field: b365d
+    model: match
+  match.b365d_sum:
+    aggregation: sum
+    field: b365d
+    model: match
+  match.b365h_avg:
+    aggregation: avg
+    field: b365h
+    model: match
+  match.b365h_count_distinct:
+    aggregation: count_distinct
+    field: b365h
+    model: match
+  match.b365h_max:
+    aggregation: max
+    field: b365h
+    model: match
+  match.b365h_min:
+    aggregation: min
+    field: b365h
+    model: match
+  match.b365h_sum:
+    aggregation: sum
+    field: b365h
+    model: match
+  match.bsa_avg:
+    aggregation: avg
+    field: bsa
+    model: match
+  match.bsa_count_distinct:
+    aggregation: count_distinct
+    field: bsa
+    model: match
+  match.bsa_max:
+    aggregation: max
+    field: bsa
+    model: match
+  match.bsa_min:
+    aggregation: min
+    field: bsa
+    model: match
+  match.bsa_sum:
+    aggregation: sum
+    field: bsa
+    model: match
+  match.bsd_avg:
+    aggregation: avg
+    field: bsd
+    model: match
+  match.bsd_count_distinct:
+    aggregation: count_distinct
+    field: bsd
+    model: match
+  match.bsd_max:
+    aggregation: max
+    field: bsd
+    model: match
+  match.bsd_min:
+    aggregation: min
+    field: bsd
+    model: match
+  match.bsd_sum:
+    aggregation: sum
+    field: bsd
+    model: match
+  match.bsh_avg:
+    aggregation: avg
+    field: bsh
+    model: match
+  match.bsh_count_distinct:
+    aggregation: count_distinct
+    field: bsh
+    model: match
+  match.bsh_max:
+    aggregation: max
+    field: bsh
+    model: match
+  match.bsh_min:
+    aggregation: min
+    field: bsh
+    model: match
+  match.bsh_sum:
+    aggregation: sum
+    field: bsh
+    model: match
+  match.bwa_avg:
+    aggregation: avg
+    field: bwa
+    model: match
+  match.bwa_count_distinct:
+    aggregation: count_distinct
+    field: bwa
+    model: match
+  match.bwa_max:
+    aggregation: max
+    field: bwa
+    model: match
+  match.bwa_min:
+    aggregation: min
+    field: bwa
+    model: match
+  match.bwa_sum:
+    aggregation: sum
+    field: bwa
+    model: match
+  match.bwd_avg:
+    aggregation: avg
+    field: bwd
+    model: match
+  match.bwd_count_distinct:
+    aggregation: count_distinct
+    field: bwd
+    model: match
+  match.bwd_max:
+    aggregation: max
+    field: bwd
+    model: match
+  match.bwd_min:
+    aggregation: min
+    field: bwd
+    model: match
+  match.bwd_sum:
+    aggregation: sum
+    field: bwd
+    model: match
+  match.bwh_avg:
+    aggregation: avg
+    field: bwh
+    model: match
+  match.bwh_count_distinct:
+    aggregation: count_distinct
+    field: bwh
+    model: match
+  match.bwh_max:
+    aggregation: max
+    field: bwh
+    model: match
+  match.bwh_min:
+    aggregation: min
+    field: bwh
+    model: match
+  match.bwh_sum:
+    aggregation: sum
+    field: bwh
+    model: match
+  match.card_count_distinct:
+    aggregation: count_distinct
+    field: card
+    model: match
+  match.corner_count_distinct:
+    aggregation: count_distinct
+    field: corner
+    model: match
+  match.country_id_avg:
+    aggregation: avg
+    field: country_id
+    model: match
+  match.country_id_count_distinct:
+    aggregation: count_distinct
+    field: country_id
+    model: match
+  match.country_id_max:
+    aggregation: max
+    field: country_id
+    model: match
+  match.country_id_min:
+    aggregation: min
+    field: country_id
+    model: match
+  match.country_id_sum:
+    aggregation: sum
+    field: country_id
+    model: match
+  match.cross_count_distinct:
+    aggregation: count_distinct
+    field: cross
+    model: match
+  match.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: match
+  match.foulcommit_count_distinct:
+    aggregation: count_distinct
+    field: foulcommit
+    model: match
+  match.gba_avg:
+    aggregation: avg
+    field: gba
+    model: match
+  match.gba_count_distinct:
+    aggregation: count_distinct
+    field: gba
+    model: match
+  match.gba_max:
+    aggregation: max
+    field: gba
+    model: match
+  match.gba_min:
+    aggregation: min
+    field: gba
+    model: match
+  match.gba_sum:
+    aggregation: sum
+    field: gba
+    model: match
+  match.gbd_avg:
+    aggregation: avg
+    field: gbd
+    model: match
+  match.gbd_count_distinct:
+    aggregation: count_distinct
+    field: gbd
+    model: match
+  match.gbd_max:
+    aggregation: max
+    field: gbd
+    model: match
+  match.gbd_min:
+    aggregation: min
+    field: gbd
+    model: match
+  match.gbd_sum:
+    aggregation: sum
+    field: gbd
+    model: match
+  match.gbh_avg:
+    aggregation: avg
+    field: gbh
+    model: match
+  match.gbh_count_distinct:
+    aggregation: count_distinct
+    field: gbh
+    model: match
+  match.gbh_max:
+    aggregation: max
+    field: gbh
+    model: match
+  match.gbh_min:
+    aggregation: min
+    field: gbh
+    model: match
+  match.gbh_sum:
+    aggregation: sum
+    field: gbh
+    model: match
+  match.goal_count_distinct:
+    aggregation: count_distinct
+    field: goal
+    model: match
+  match.home_player_10_avg:
+    aggregation: avg
+    field: home_player_10
+    model: match
+  match.home_player_10_count_distinct:
+    aggregation: count_distinct
+    field: home_player_10
+    model: match
+  match.home_player_10_max:
+    aggregation: max
+    field: home_player_10
+    model: match
+  match.home_player_10_min:
+    aggregation: min
+    field: home_player_10
+    model: match
+  match.home_player_10_sum:
+    aggregation: sum
+    field: home_player_10
+    model: match
+  match.home_player_11_avg:
+    aggregation: avg
+    field: home_player_11
+    model: match
+  match.home_player_11_count_distinct:
+    aggregation: count_distinct
+    field: home_player_11
+    model: match
+  match.home_player_11_max:
+    aggregation: max
+    field: home_player_11
+    model: match
+  match.home_player_11_min:
+    aggregation: min
+    field: home_player_11
+    model: match
+  match.home_player_11_sum:
+    aggregation: sum
+    field: home_player_11
+    model: match
+  match.home_player_1_avg:
+    aggregation: avg
+    field: home_player_1
+    model: match
+  match.home_player_1_count_distinct:
+    aggregation: count_distinct
+    field: home_player_1
+    model: match
+  match.home_player_1_max:
+    aggregation: max
+    field: home_player_1
+    model: match
+  match.home_player_1_min:
+    aggregation: min
+    field: home_player_1
+    model: match
+  match.home_player_1_sum:
+    aggregation: sum
+    field: home_player_1
+    model: match
+  match.home_player_2_avg:
+    aggregation: avg
+    field: home_player_2
+    model: match
+  match.home_player_2_count_distinct:
+    aggregation: count_distinct
+    field: home_player_2
+    model: match
+  match.home_player_2_max:
+    aggregation: max
+    field: home_player_2
+    model: match
+  match.home_player_2_min:
+    aggregation: min
+    field: home_player_2
+    model: match
+  match.home_player_2_sum:
+    aggregation: sum
+    field: home_player_2
+    model: match
+  match.home_player_3_avg:
+    aggregation: avg
+    field: home_player_3
+    model: match
+  match.home_player_3_count_distinct:
+    aggregation: count_distinct
+    field: home_player_3
+    model: match
+  match.home_player_3_max:
+    aggregation: max
+    field: home_player_3
+    model: match
+  match.home_player_3_min:
+    aggregation: min
+    field: home_player_3
+    model: match
+  match.home_player_3_sum:
+    aggregation: sum
+    field: home_player_3
+    model: match
+  match.home_player_4_avg:
+    aggregation: avg
+    field: home_player_4
+    model: match
+  match.home_player_4_count_distinct:
+    aggregation: count_distinct
+    field: home_player_4
+    model: match
+  match.home_player_4_max:
+    aggregation: max
+    field: home_player_4
+    model: match
+  match.home_player_4_min:
+    aggregation: min
+    field: home_player_4
+    model: match
+  match.home_player_4_sum:
+    aggregation: sum
+    field: home_player_4
+    model: match
+  match.home_player_5_avg:
+    aggregation: avg
+    field: home_player_5
+    model: match
+  match.home_player_5_count_distinct:
+    aggregation: count_distinct
+    field: home_player_5
+    model: match
+  match.home_player_5_max:
+    aggregation: max
+    field: home_player_5
+    model: match
+  match.home_player_5_min:
+    aggregation: min
+    field: home_player_5
+    model: match
+  match.home_player_5_sum:
+    aggregation: sum
+    field: home_player_5
+    model: match
+  match.home_player_6_avg:
+    aggregation: avg
+    field: home_player_6
+    model: match
+  match.home_player_6_count_distinct:
+    aggregation: count_distinct
+    field: home_player_6
+    model: match
+  match.home_player_6_max:
+    aggregation: max
+    field: home_player_6
+    model: match
+  match.home_player_6_min:
+    aggregation: min
+    field: home_player_6
+    model: match
+  match.home_player_6_sum:
+    aggregation: sum
+    field: home_player_6
+    model: match
+  match.home_player_7_avg:
+    aggregation: avg
+    field: home_player_7
+    model: match
+  match.home_player_7_count_distinct:
+    aggregation: count_distinct
+    field: home_player_7
+    model: match
+  match.home_player_7_max:
+    aggregation: max
+    field: home_player_7
+    model: match
+  match.home_player_7_min:
+    aggregation: min
+    field: home_player_7
+    model: match
+  match.home_player_7_sum:
+    aggregation: sum
+    field: home_player_7
+    model: match
+  match.home_player_8_avg:
+    aggregation: avg
+    field: home_player_8
+    model: match
+  match.home_player_8_count_distinct:
+    aggregation: count_distinct
+    field: home_player_8
+    model: match
+  match.home_player_8_max:
+    aggregation: max
+    field: home_player_8
+    model: match
+  match.home_player_8_min:
+    aggregation: min
+    field: home_player_8
+    model: match
+  match.home_player_8_sum:
+    aggregation: sum
+    field: home_player_8
+    model: match
+  match.home_player_9_avg:
+    aggregation: avg
+    field: home_player_9
+    model: match
+  match.home_player_9_count_distinct:
+    aggregation: count_distinct
+    field: home_player_9
+    model: match
+  match.home_player_9_max:
+    aggregation: max
+    field: home_player_9
+    model: match
+  match.home_player_9_min:
+    aggregation: min
+    field: home_player_9
+    model: match
+  match.home_player_9_sum:
+    aggregation: sum
+    field: home_player_9
+    model: match
+  match.home_player_x10_avg:
+    aggregation: avg
+    field: home_player_x10
+    model: match
+  match.home_player_x10_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x10
+    model: match
+  match.home_player_x10_max:
+    aggregation: max
+    field: home_player_x10
+    model: match
+  match.home_player_x10_min:
+    aggregation: min
+    field: home_player_x10
+    model: match
+  match.home_player_x10_sum:
+    aggregation: sum
+    field: home_player_x10
+    model: match
+  match.home_player_x11_avg:
+    aggregation: avg
+    field: home_player_x11
+    model: match
+  match.home_player_x11_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x11
+    model: match
+  match.home_player_x11_max:
+    aggregation: max
+    field: home_player_x11
+    model: match
+  match.home_player_x11_min:
+    aggregation: min
+    field: home_player_x11
+    model: match
+  match.home_player_x11_sum:
+    aggregation: sum
+    field: home_player_x11
+    model: match
+  match.home_player_x1_avg:
+    aggregation: avg
+    field: home_player_x1
+    model: match
+  match.home_player_x1_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x1
+    model: match
+  match.home_player_x1_max:
+    aggregation: max
+    field: home_player_x1
+    model: match
+  match.home_player_x1_min:
+    aggregation: min
+    field: home_player_x1
+    model: match
+  match.home_player_x1_sum:
+    aggregation: sum
+    field: home_player_x1
+    model: match
+  match.home_player_x2_avg:
+    aggregation: avg
+    field: home_player_x2
+    model: match
+  match.home_player_x2_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x2
+    model: match
+  match.home_player_x2_max:
+    aggregation: max
+    field: home_player_x2
+    model: match
+  match.home_player_x2_min:
+    aggregation: min
+    field: home_player_x2
+    model: match
+  match.home_player_x2_sum:
+    aggregation: sum
+    field: home_player_x2
+    model: match
+  match.home_player_x3_avg:
+    aggregation: avg
+    field: home_player_x3
+    model: match
+  match.home_player_x3_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x3
+    model: match
+  match.home_player_x3_max:
+    aggregation: max
+    field: home_player_x3
+    model: match
+  match.home_player_x3_min:
+    aggregation: min
+    field: home_player_x3
+    model: match
+  match.home_player_x3_sum:
+    aggregation: sum
+    field: home_player_x3
+    model: match
+  match.home_player_x4_avg:
+    aggregation: avg
+    field: home_player_x4
+    model: match
+  match.home_player_x4_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x4
+    model: match
+  match.home_player_x4_max:
+    aggregation: max
+    field: home_player_x4
+    model: match
+  match.home_player_x4_min:
+    aggregation: min
+    field: home_player_x4
+    model: match
+  match.home_player_x4_sum:
+    aggregation: sum
+    field: home_player_x4
+    model: match
+  match.home_player_x5_avg:
+    aggregation: avg
+    field: home_player_x5
+    model: match
+  match.home_player_x5_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x5
+    model: match
+  match.home_player_x5_max:
+    aggregation: max
+    field: home_player_x5
+    model: match
+  match.home_player_x5_min:
+    aggregation: min
+    field: home_player_x5
+    model: match
+  match.home_player_x5_sum:
+    aggregation: sum
+    field: home_player_x5
+    model: match
+  match.home_player_x6_avg:
+    aggregation: avg
+    field: home_player_x6
+    model: match
+  match.home_player_x6_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x6
+    model: match
+  match.home_player_x6_max:
+    aggregation: max
+    field: home_player_x6
+    model: match
+  match.home_player_x6_min:
+    aggregation: min
+    field: home_player_x6
+    model: match
+  match.home_player_x6_sum:
+    aggregation: sum
+    field: home_player_x6
+    model: match
+  match.home_player_x7_avg:
+    aggregation: avg
+    field: home_player_x7
+    model: match
+  match.home_player_x7_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x7
+    model: match
+  match.home_player_x7_max:
+    aggregation: max
+    field: home_player_x7
+    model: match
+  match.home_player_x7_min:
+    aggregation: min
+    field: home_player_x7
+    model: match
+  match.home_player_x7_sum:
+    aggregation: sum
+    field: home_player_x7
+    model: match
+  match.home_player_x8_avg:
+    aggregation: avg
+    field: home_player_x8
+    model: match
+  match.home_player_x8_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x8
+    model: match
+  match.home_player_x8_max:
+    aggregation: max
+    field: home_player_x8
+    model: match
+  match.home_player_x8_min:
+    aggregation: min
+    field: home_player_x8
+    model: match
+  match.home_player_x8_sum:
+    aggregation: sum
+    field: home_player_x8
+    model: match
+  match.home_player_x9_avg:
+    aggregation: avg
+    field: home_player_x9
+    model: match
+  match.home_player_x9_count_distinct:
+    aggregation: count_distinct
+    field: home_player_x9
+    model: match
+  match.home_player_x9_max:
+    aggregation: max
+    field: home_player_x9
+    model: match
+  match.home_player_x9_min:
+    aggregation: min
+    field: home_player_x9
+    model: match
+  match.home_player_x9_sum:
+    aggregation: sum
+    field: home_player_x9
+    model: match
+  match.home_player_y10_avg:
+    aggregation: avg
+    field: home_player_y10
+    model: match
+  match.home_player_y10_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y10
+    model: match
+  match.home_player_y10_max:
+    aggregation: max
+    field: home_player_y10
+    model: match
+  match.home_player_y10_min:
+    aggregation: min
+    field: home_player_y10
+    model: match
+  match.home_player_y10_sum:
+    aggregation: sum
+    field: home_player_y10
+    model: match
+  match.home_player_y11_avg:
+    aggregation: avg
+    field: home_player_y11
+    model: match
+  match.home_player_y11_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y11
+    model: match
+  match.home_player_y11_max:
+    aggregation: max
+    field: home_player_y11
+    model: match
+  match.home_player_y11_min:
+    aggregation: min
+    field: home_player_y11
+    model: match
+  match.home_player_y11_sum:
+    aggregation: sum
+    field: home_player_y11
+    model: match
+  match.home_player_y1_avg:
+    aggregation: avg
+    field: home_player_y1
+    model: match
+  match.home_player_y1_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y1
+    model: match
+  match.home_player_y1_max:
+    aggregation: max
+    field: home_player_y1
+    model: match
+  match.home_player_y1_min:
+    aggregation: min
+    field: home_player_y1
+    model: match
+  match.home_player_y1_sum:
+    aggregation: sum
+    field: home_player_y1
+    model: match
+  match.home_player_y2_avg:
+    aggregation: avg
+    field: home_player_y2
+    model: match
+  match.home_player_y2_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y2
+    model: match
+  match.home_player_y2_max:
+    aggregation: max
+    field: home_player_y2
+    model: match
+  match.home_player_y2_min:
+    aggregation: min
+    field: home_player_y2
+    model: match
+  match.home_player_y2_sum:
+    aggregation: sum
+    field: home_player_y2
+    model: match
+  match.home_player_y3_avg:
+    aggregation: avg
+    field: home_player_y3
+    model: match
+  match.home_player_y3_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y3
+    model: match
+  match.home_player_y3_max:
+    aggregation: max
+    field: home_player_y3
+    model: match
+  match.home_player_y3_min:
+    aggregation: min
+    field: home_player_y3
+    model: match
+  match.home_player_y3_sum:
+    aggregation: sum
+    field: home_player_y3
+    model: match
+  match.home_player_y4_avg:
+    aggregation: avg
+    field: home_player_y4
+    model: match
+  match.home_player_y4_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y4
+    model: match
+  match.home_player_y4_max:
+    aggregation: max
+    field: home_player_y4
+    model: match
+  match.home_player_y4_min:
+    aggregation: min
+    field: home_player_y4
+    model: match
+  match.home_player_y4_sum:
+    aggregation: sum
+    field: home_player_y4
+    model: match
+  match.home_player_y5_avg:
+    aggregation: avg
+    field: home_player_y5
+    model: match
+  match.home_player_y5_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y5
+    model: match
+  match.home_player_y5_max:
+    aggregation: max
+    field: home_player_y5
+    model: match
+  match.home_player_y5_min:
+    aggregation: min
+    field: home_player_y5
+    model: match
+  match.home_player_y5_sum:
+    aggregation: sum
+    field: home_player_y5
+    model: match
+  match.home_player_y6_avg:
+    aggregation: avg
+    field: home_player_y6
+    model: match
+  match.home_player_y6_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y6
+    model: match
+  match.home_player_y6_max:
+    aggregation: max
+    field: home_player_y6
+    model: match
+  match.home_player_y6_min:
+    aggregation: min
+    field: home_player_y6
+    model: match
+  match.home_player_y6_sum:
+    aggregation: sum
+    field: home_player_y6
+    model: match
+  match.home_player_y7_avg:
+    aggregation: avg
+    field: home_player_y7
+    model: match
+  match.home_player_y7_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y7
+    model: match
+  match.home_player_y7_max:
+    aggregation: max
+    field: home_player_y7
+    model: match
+  match.home_player_y7_min:
+    aggregation: min
+    field: home_player_y7
+    model: match
+  match.home_player_y7_sum:
+    aggregation: sum
+    field: home_player_y7
+    model: match
+  match.home_player_y8_avg:
+    aggregation: avg
+    field: home_player_y8
+    model: match
+  match.home_player_y8_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y8
+    model: match
+  match.home_player_y8_max:
+    aggregation: max
+    field: home_player_y8
+    model: match
+  match.home_player_y8_min:
+    aggregation: min
+    field: home_player_y8
+    model: match
+  match.home_player_y8_sum:
+    aggregation: sum
+    field: home_player_y8
+    model: match
+  match.home_player_y9_avg:
+    aggregation: avg
+    field: home_player_y9
+    model: match
+  match.home_player_y9_count_distinct:
+    aggregation: count_distinct
+    field: home_player_y9
+    model: match
+  match.home_player_y9_max:
+    aggregation: max
+    field: home_player_y9
+    model: match
+  match.home_player_y9_min:
+    aggregation: min
+    field: home_player_y9
+    model: match
+  match.home_player_y9_sum:
+    aggregation: sum
+    field: home_player_y9
+    model: match
+  match.home_team_api_id_avg:
+    aggregation: avg
+    field: home_team_api_id
+    model: match
+  match.home_team_api_id_count_distinct:
+    aggregation: count_distinct
+    field: home_team_api_id
+    model: match
+  match.home_team_api_id_max:
+    aggregation: max
+    field: home_team_api_id
+    model: match
+  match.home_team_api_id_min:
+    aggregation: min
+    field: home_team_api_id
+    model: match
+  match.home_team_api_id_sum:
+    aggregation: sum
+    field: home_team_api_id
+    model: match
+  match.home_team_goal_avg:
+    aggregation: avg
+    field: home_team_goal
+    model: match
+  match.home_team_goal_count_distinct:
+    aggregation: count_distinct
+    field: home_team_goal
+    model: match
+  match.home_team_goal_max:
+    aggregation: max
+    field: home_team_goal
+    model: match
+  match.home_team_goal_min:
+    aggregation: min
+    field: home_team_goal
+    model: match
+  match.home_team_goal_sum:
+    aggregation: sum
+    field: home_team_goal
+    model: match
+  match.id_avg:
+    aggregation: avg
+    field: id
+    model: match
+  match.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: match
+  match.id_max:
+    aggregation: max
+    field: id
+    model: match
+  match.id_min:
+    aggregation: min
+    field: id
+    model: match
+  match.id_sum:
+    aggregation: sum
+    field: id
+    model: match
+  match.iwa_avg:
+    aggregation: avg
+    field: iwa
+    model: match
+  match.iwa_count_distinct:
+    aggregation: count_distinct
+    field: iwa
+    model: match
+  match.iwa_max:
+    aggregation: max
+    field: iwa
+    model: match
+  match.iwa_min:
+    aggregation: min
+    field: iwa
+    model: match
+  match.iwa_sum:
+    aggregation: sum
+    field: iwa
+    model: match
+  match.iwd_avg:
+    aggregation: avg
+    field: iwd
+    model: match
+  match.iwd_count_distinct:
+    aggregation: count_distinct
+    field: iwd
+    model: match
+  match.iwd_max:
+    aggregation: max
+    field: iwd
+    model: match
+  match.iwd_min:
+    aggregation: min
+    field: iwd
+    model: match
+  match.iwd_sum:
+    aggregation: sum
+    field: iwd
+    model: match
+  match.iwh_avg:
+    aggregation: avg
+    field: iwh
+    model: match
+  match.iwh_count_distinct:
+    aggregation: count_distinct
+    field: iwh
+    model: match
+  match.iwh_max:
+    aggregation: max
+    field: iwh
+    model: match
+  match.iwh_min:
+    aggregation: min
+    field: iwh
+    model: match
+  match.iwh_sum:
+    aggregation: sum
+    field: iwh
+    model: match
+  match.lba_avg:
+    aggregation: avg
+    field: lba
+    model: match
+  match.lba_count_distinct:
+    aggregation: count_distinct
+    field: lba
+    model: match
+  match.lba_max:
+    aggregation: max
+    field: lba
+    model: match
+  match.lba_min:
+    aggregation: min
+    field: lba
+    model: match
+  match.lba_sum:
+    aggregation: sum
+    field: lba
+    model: match
+  match.lbd_avg:
+    aggregation: avg
+    field: lbd
+    model: match
+  match.lbd_count_distinct:
+    aggregation: count_distinct
+    field: lbd
+    model: match
+  match.lbd_max:
+    aggregation: max
+    field: lbd
+    model: match
+  match.lbd_min:
+    aggregation: min
+    field: lbd
+    model: match
+  match.lbd_sum:
+    aggregation: sum
+    field: lbd
+    model: match
+  match.lbh_avg:
+    aggregation: avg
+    field: lbh
+    model: match
+  match.lbh_count_distinct:
+    aggregation: count_distinct
+    field: lbh
+    model: match
+  match.lbh_max:
+    aggregation: max
+    field: lbh
+    model: match
+  match.lbh_min:
+    aggregation: min
+    field: lbh
+    model: match
+  match.lbh_sum:
+    aggregation: sum
+    field: lbh
+    model: match
+  match.league_id_avg:
+    aggregation: avg
+    field: league_id
+    model: match
+  match.league_id_count_distinct:
+    aggregation: count_distinct
+    field: league_id
+    model: match
+  match.league_id_max:
+    aggregation: max
+    field: league_id
+    model: match
+  match.league_id_min:
+    aggregation: min
+    field: league_id
+    model: match
+  match.league_id_sum:
+    aggregation: sum
+    field: league_id
+    model: match
+  match.match_api_id_avg:
+    aggregation: avg
+    field: match_api_id
+    model: match
+  match.match_api_id_count_distinct:
+    aggregation: count_distinct
+    field: match_api_id
+    model: match
+  match.match_api_id_max:
+    aggregation: max
+    field: match_api_id
+    model: match
+  match.match_api_id_min:
+    aggregation: min
+    field: match_api_id
+    model: match
+  match.match_api_id_sum:
+    aggregation: sum
+    field: match_api_id
+    model: match
+  match.possession_count_distinct:
+    aggregation: count_distinct
+    field: possession
+    model: match
+  match.psa_avg:
+    aggregation: avg
+    field: psa
+    model: match
+  match.psa_count_distinct:
+    aggregation: count_distinct
+    field: psa
+    model: match
+  match.psa_max:
+    aggregation: max
+    field: psa
+    model: match
+  match.psa_min:
+    aggregation: min
+    field: psa
+    model: match
+  match.psa_sum:
+    aggregation: sum
+    field: psa
+    model: match
+  match.psd_avg:
+    aggregation: avg
+    field: psd
+    model: match
+  match.psd_count_distinct:
+    aggregation: count_distinct
+    field: psd
+    model: match
+  match.psd_max:
+    aggregation: max
+    field: psd
+    model: match
+  match.psd_min:
+    aggregation: min
+    field: psd
+    model: match
+  match.psd_sum:
+    aggregation: sum
+    field: psd
+    model: match
+  match.psh_avg:
+    aggregation: avg
+    field: psh
+    model: match
+  match.psh_count_distinct:
+    aggregation: count_distinct
+    field: psh
+    model: match
+  match.psh_max:
+    aggregation: max
+    field: psh
+    model: match
+  match.psh_min:
+    aggregation: min
+    field: psh
+    model: match
+  match.psh_sum:
+    aggregation: sum
+    field: psh
+    model: match
+  match.season_count_distinct:
+    aggregation: count_distinct
+    field: season
+    model: match
+  match.shotoff_count_distinct:
+    aggregation: count_distinct
+    field: shotoff
+    model: match
+  match.shoton_count_distinct:
+    aggregation: count_distinct
+    field: shoton
+    model: match
+  match.sja_avg:
+    aggregation: avg
+    field: sja
+    model: match
+  match.sja_count_distinct:
+    aggregation: count_distinct
+    field: sja
+    model: match
+  match.sja_max:
+    aggregation: max
+    field: sja
+    model: match
+  match.sja_min:
+    aggregation: min
+    field: sja
+    model: match
+  match.sja_sum:
+    aggregation: sum
+    field: sja
+    model: match
+  match.sjd_avg:
+    aggregation: avg
+    field: sjd
+    model: match
+  match.sjd_count_distinct:
+    aggregation: count_distinct
+    field: sjd
+    model: match
+  match.sjd_max:
+    aggregation: max
+    field: sjd
+    model: match
+  match.sjd_min:
+    aggregation: min
+    field: sjd
+    model: match
+  match.sjd_sum:
+    aggregation: sum
+    field: sjd
+    model: match
+  match.sjh_avg:
+    aggregation: avg
+    field: sjh
+    model: match
+  match.sjh_count_distinct:
+    aggregation: count_distinct
+    field: sjh
+    model: match
+  match.sjh_max:
+    aggregation: max
+    field: sjh
+    model: match
+  match.sjh_min:
+    aggregation: min
+    field: sjh
+    model: match
+  match.sjh_sum:
+    aggregation: sum
+    field: sjh
+    model: match
+  match.stage_avg:
+    aggregation: avg
+    field: stage
+    model: match
+  match.stage_count_distinct:
+    aggregation: count_distinct
+    field: stage
+    model: match
+  match.stage_max:
+    aggregation: max
+    field: stage
+    model: match
+  match.stage_min:
+    aggregation: min
+    field: stage
+    model: match
+  match.stage_sum:
+    aggregation: sum
+    field: stage
+    model: match
+  match.total_count:
+    aggregation: count_distinct
+    description: Number of distinct match.id (see field description)
+    field: id
+    model: match
+    synonyms:
+    - số lượng match
+    - tổng số match
+    - bao nhiêu match
+    - match
+  match.vca_avg:
+    aggregation: avg
+    field: vca
+    model: match
+  match.vca_count_distinct:
+    aggregation: count_distinct
+    field: vca
+    model: match
+  match.vca_max:
+    aggregation: max
+    field: vca
+    model: match
+  match.vca_min:
+    aggregation: min
+    field: vca
+    model: match
+  match.vca_sum:
+    aggregation: sum
+    field: vca
+    model: match
+  match.vcd_avg:
+    aggregation: avg
+    field: vcd
+    model: match
+  match.vcd_count_distinct:
+    aggregation: count_distinct
+    field: vcd
+    model: match
+  match.vcd_max:
+    aggregation: max
+    field: vcd
+    model: match
+  match.vcd_min:
+    aggregation: min
+    field: vcd
+    model: match
+  match.vcd_sum:
+    aggregation: sum
+    field: vcd
+    model: match
+  match.vch_avg:
+    aggregation: avg
+    field: vch
+    model: match
+  match.vch_count_distinct:
+    aggregation: count_distinct
+    field: vch
+    model: match
+  match.vch_max:
+    aggregation: max
+    field: vch
+    model: match
+  match.vch_min:
+    aggregation: min
+    field: vch
+    model: match
+  match.vch_sum:
+    aggregation: sum
+    field: vch
+    model: match
+  match.wha_avg:
+    aggregation: avg
+    field: wha
+    model: match
+  match.wha_count_distinct:
+    aggregation: count_distinct
+    field: wha
+    model: match
+  match.wha_max:
+    aggregation: max
+    field: wha
+    model: match
+  match.wha_min:
+    aggregation: min
+    field: wha
+    model: match
+  match.wha_sum:
+    aggregation: sum
+    field: wha
+    model: match
+  match.whd_avg:
+    aggregation: avg
+    field: whd
+    model: match
+  match.whd_count_distinct:
+    aggregation: count_distinct
+    field: whd
+    model: match
+  match.whd_max:
+    aggregation: max
+    field: whd
+    model: match
+  match.whd_min:
+    aggregation: min
+    field: whd
+    model: match
+  match.whd_sum:
+    aggregation: sum
+    field: whd
+    model: match
+  match.whh_avg:
+    aggregation: avg
+    field: whh
+    model: match
+  match.whh_count_distinct:
+    aggregation: count_distinct
+    field: whh
+    model: match
+  match.whh_max:
+    aggregation: max
+    field: whh
+    model: match
+  match.whh_min:
+    aggregation: min
+    field: whh
+    model: match
+  match.whh_sum:
+    aggregation: sum
+    field: whh
+    model: match
+  player.birthday_count_distinct:
+    aggregation: count_distinct
+    field: birthday
+    model: player
+  player.height_count_distinct:
+    aggregation: count_distinct
+    field: height
+    model: player
+  player.id_avg:
+    aggregation: avg
+    field: id
+    model: player
+  player.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: player
+  player.id_max:
+    aggregation: max
+    field: id
+    model: player
+  player.id_min:
+    aggregation: min
+    field: id
+    model: player
+  player.id_sum:
+    aggregation: sum
+    field: id
+    model: player
+  player.player_api_id_avg:
+    aggregation: avg
+    field: player_api_id
+    model: player
+  player.player_api_id_count_distinct:
+    aggregation: count_distinct
+    field: player_api_id
+    model: player
+  player.player_api_id_max:
+    aggregation: max
+    field: player_api_id
+    model: player
+  player.player_api_id_min:
+    aggregation: min
+    field: player_api_id
+    model: player
+  player.player_api_id_sum:
+    aggregation: sum
+    field: player_api_id
+    model: player
+  player.player_fifa_api_id_avg:
+    aggregation: avg
+    field: player_fifa_api_id
+    model: player
+  player.player_fifa_api_id_count_distinct:
+    aggregation: count_distinct
+    field: player_fifa_api_id
+    model: player
+  player.player_fifa_api_id_max:
+    aggregation: max
+    field: player_fifa_api_id
+    model: player
+  player.player_fifa_api_id_min:
+    aggregation: min
+    field: player_fifa_api_id
+    model: player
+  player.player_fifa_api_id_sum:
+    aggregation: sum
+    field: player_fifa_api_id
+    model: player
+  player.player_name_count_distinct:
+    aggregation: count_distinct
+    field: player_name
+    model: player
+  player.total_count:
+    aggregation: count_distinct
+    description: Number of distinct player.id (see field description)
+    field: id
+    model: player
+    synonyms:
+    - số lượng player
+    - tổng số player
+    - bao nhiêu player
+    - player
+  player.weight_avg:
+    aggregation: avg
+    field: weight
+    model: player
+  player.weight_count_distinct:
+    aggregation: count_distinct
+    field: weight
+    model: player
+  player.weight_max:
+    aggregation: max
+    field: weight
+    model: player
+  player.weight_min:
+    aggregation: min
+    field: weight
+    model: player
+  player.weight_sum:
+    aggregation: sum
+    field: weight
+    model: player
+  player_attributes.acceleration_avg:
+    aggregation: avg
+    field: acceleration
+    model: player_attributes
+  player_attributes.acceleration_count_distinct:
+    aggregation: count_distinct
+    field: acceleration
+    model: player_attributes
+  player_attributes.acceleration_max:
+    aggregation: max
+    field: acceleration
+    model: player_attributes
+  player_attributes.acceleration_min:
+    aggregation: min
+    field: acceleration
+    model: player_attributes
+  player_attributes.acceleration_sum:
+    aggregation: sum
+    field: acceleration
+    model: player_attributes
+  player_attributes.aggression_avg:
+    aggregation: avg
+    field: aggression
+    model: player_attributes
+  player_attributes.aggression_count_distinct:
+    aggregation: count_distinct
+    field: aggression
+    model: player_attributes
+  player_attributes.aggression_max:
+    aggregation: max
+    field: aggression
+    model: player_attributes
+  player_attributes.aggression_min:
+    aggregation: min
+    field: aggression
+    model: player_attributes
+  player_attributes.aggression_sum:
+    aggregation: sum
+    field: aggression
+    model: player_attributes
+  player_attributes.agility_avg:
+    aggregation: avg
+    field: agility
+    model: player_attributes
+  player_attributes.agility_count_distinct:
+    aggregation: count_distinct
+    field: agility
+    model: player_attributes
+  player_attributes.agility_max:
+    aggregation: max
+    field: agility
+    model: player_attributes
+  player_attributes.agility_min:
+    aggregation: min
+    field: agility
+    model: player_attributes
+  player_attributes.agility_sum:
+    aggregation: sum
+    field: agility
+    model: player_attributes
+  player_attributes.attacking_work_rate_count_distinct:
+    aggregation: count_distinct
+    field: attacking_work_rate
+    model: player_attributes
+  player_attributes.balance_avg:
+    aggregation: avg
+    field: balance
+    model: player_attributes
+  player_attributes.balance_count_distinct:
+    aggregation: count_distinct
+    field: balance
+    model: player_attributes
+  player_attributes.balance_max:
+    aggregation: max
+    field: balance
+    model: player_attributes
+  player_attributes.balance_min:
+    aggregation: min
+    field: balance
+    model: player_attributes
+  player_attributes.balance_sum:
+    aggregation: sum
+    field: balance
+    model: player_attributes
+  player_attributes.ball_control_avg:
+    aggregation: avg
+    field: ball_control
+    model: player_attributes
+  player_attributes.ball_control_count_distinct:
+    aggregation: count_distinct
+    field: ball_control
+    model: player_attributes
+  player_attributes.ball_control_max:
+    aggregation: max
+    field: ball_control
+    model: player_attributes
+  player_attributes.ball_control_min:
+    aggregation: min
+    field: ball_control
+    model: player_attributes
+  player_attributes.ball_control_sum:
+    aggregation: sum
+    field: ball_control
+    model: player_attributes
+  player_attributes.crossing_avg:
+    aggregation: avg
+    field: crossing
+    model: player_attributes
+  player_attributes.crossing_count_distinct:
+    aggregation: count_distinct
+    field: crossing
+    model: player_attributes
+  player_attributes.crossing_max:
+    aggregation: max
+    field: crossing
+    model: player_attributes
+  player_attributes.crossing_min:
+    aggregation: min
+    field: crossing
+    model: player_attributes
+  player_attributes.crossing_sum:
+    aggregation: sum
+    field: crossing
+    model: player_attributes
+  player_attributes.curve_avg:
+    aggregation: avg
+    field: curve
+    model: player_attributes
+  player_attributes.curve_count_distinct:
+    aggregation: count_distinct
+    field: curve
+    model: player_attributes
+  player_attributes.curve_max:
+    aggregation: max
+    field: curve
+    model: player_attributes
+  player_attributes.curve_min:
+    aggregation: min
+    field: curve
+    model: player_attributes
+  player_attributes.curve_sum:
+    aggregation: sum
+    field: curve
+    model: player_attributes
+  player_attributes.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: player_attributes
+  player_attributes.defensive_work_rate_count_distinct:
+    aggregation: count_distinct
+    field: defensive_work_rate
+    model: player_attributes
+  player_attributes.dribbling_avg:
+    aggregation: avg
+    field: dribbling
+    model: player_attributes
+  player_attributes.dribbling_count_distinct:
+    aggregation: count_distinct
+    field: dribbling
+    model: player_attributes
+  player_attributes.dribbling_max:
+    aggregation: max
+    field: dribbling
+    model: player_attributes
+  player_attributes.dribbling_min:
+    aggregation: min
+    field: dribbling
+    model: player_attributes
+  player_attributes.dribbling_sum:
+    aggregation: sum
+    field: dribbling
+    model: player_attributes
+  player_attributes.finishing_avg:
+    aggregation: avg
+    field: finishing
+    model: player_attributes
+  player_attributes.finishing_count_distinct:
+    aggregation: count_distinct
+    field: finishing
+    model: player_attributes
+  player_attributes.finishing_max:
+    aggregation: max
+    field: finishing
+    model: player_attributes
+  player_attributes.finishing_min:
+    aggregation: min
+    field: finishing
+    model: player_attributes
+  player_attributes.finishing_sum:
+    aggregation: sum
+    field: finishing
+    model: player_attributes
+  player_attributes.free_kick_accuracy_avg:
+    aggregation: avg
+    field: free_kick_accuracy
+    model: player_attributes
+  player_attributes.free_kick_accuracy_count_distinct:
+    aggregation: count_distinct
+    field: free_kick_accuracy
+    model: player_attributes
+  player_attributes.free_kick_accuracy_max:
+    aggregation: max
+    field: free_kick_accuracy
+    model: player_attributes
+  player_attributes.free_kick_accuracy_min:
+    aggregation: min
+    field: free_kick_accuracy
+    model: player_attributes
+  player_attributes.free_kick_accuracy_sum:
+    aggregation: sum
+    field: free_kick_accuracy
+    model: player_attributes
+  player_attributes.gk_diving_avg:
+    aggregation: avg
+    field: gk_diving
+    model: player_attributes
+  player_attributes.gk_diving_count_distinct:
+    aggregation: count_distinct
+    field: gk_diving
+    model: player_attributes
+  player_attributes.gk_diving_max:
+    aggregation: max
+    field: gk_diving
+    model: player_attributes
+  player_attributes.gk_diving_min:
+    aggregation: min
+    field: gk_diving
+    model: player_attributes
+  player_attributes.gk_diving_sum:
+    aggregation: sum
+    field: gk_diving
+    model: player_attributes
+  player_attributes.gk_handling_avg:
+    aggregation: avg
+    field: gk_handling
+    model: player_attributes
+  player_attributes.gk_handling_count_distinct:
+    aggregation: count_distinct
+    field: gk_handling
+    model: player_attributes
+  player_attributes.gk_handling_max:
+    aggregation: max
+    field: gk_handling
+    model: player_attributes
+  player_attributes.gk_handling_min:
+    aggregation: min
+    field: gk_handling
+    model: player_attributes
+  player_attributes.gk_handling_sum:
+    aggregation: sum
+    field: gk_handling
+    model: player_attributes
+  player_attributes.gk_kicking_avg:
+    aggregation: avg
+    field: gk_kicking
+    model: player_attributes
+  player_attributes.gk_kicking_count_distinct:
+    aggregation: count_distinct
+    field: gk_kicking
+    model: player_attributes
+  player_attributes.gk_kicking_max:
+    aggregation: max
+    field: gk_kicking
+    model: player_attributes
+  player_attributes.gk_kicking_min:
+    aggregation: min
+    field: gk_kicking
+    model: player_attributes
+  player_attributes.gk_kicking_sum:
+    aggregation: sum
+    field: gk_kicking
+    model: player_attributes
+  player_attributes.gk_positioning_avg:
+    aggregation: avg
+    field: gk_positioning
+    model: player_attributes
+  player_attributes.gk_positioning_count_distinct:
+    aggregation: count_distinct
+    field: gk_positioning
+    model: player_attributes
+  player_attributes.gk_positioning_max:
+    aggregation: max
+    field: gk_positioning
+    model: player_attributes
+  player_attributes.gk_positioning_min:
+    aggregation: min
+    field: gk_positioning
+    model: player_attributes
+  player_attributes.gk_positioning_sum:
+    aggregation: sum
+    field: gk_positioning
+    model: player_attributes
+  player_attributes.gk_reflexes_avg:
+    aggregation: avg
+    field: gk_reflexes
+    model: player_attributes
+  player_attributes.gk_reflexes_count_distinct:
+    aggregation: count_distinct
+    field: gk_reflexes
+    model: player_attributes
+  player_attributes.gk_reflexes_max:
+    aggregation: max
+    field: gk_reflexes
+    model: player_attributes
+  player_attributes.gk_reflexes_min:
+    aggregation: min
+    field: gk_reflexes
+    model: player_attributes
+  player_attributes.gk_reflexes_sum:
+    aggregation: sum
+    field: gk_reflexes
+    model: player_attributes
+  player_attributes.heading_accuracy_avg:
+    aggregation: avg
+    field: heading_accuracy
+    model: player_attributes
+  player_attributes.heading_accuracy_count_distinct:
+    aggregation: count_distinct
+    field: heading_accuracy
+    model: player_attributes
+  player_attributes.heading_accuracy_max:
+    aggregation: max
+    field: heading_accuracy
+    model: player_attributes
+  player_attributes.heading_accuracy_min:
+    aggregation: min
+    field: heading_accuracy
+    model: player_attributes
+  player_attributes.heading_accuracy_sum:
+    aggregation: sum
+    field: heading_accuracy
+    model: player_attributes
+  player_attributes.id_avg:
+    aggregation: avg
+    field: id
+    model: player_attributes
+  player_attributes.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: player_attributes
+  player_attributes.id_max:
+    aggregation: max
+    field: id
+    model: player_attributes
+  player_attributes.id_min:
+    aggregation: min
+    field: id
+    model: player_attributes
+  player_attributes.id_sum:
+    aggregation: sum
+    field: id
+    model: player_attributes
+  player_attributes.interceptions_avg:
+    aggregation: avg
+    field: interceptions
+    model: player_attributes
+  player_attributes.interceptions_count_distinct:
+    aggregation: count_distinct
+    field: interceptions
+    model: player_attributes
+  player_attributes.interceptions_max:
+    aggregation: max
+    field: interceptions
+    model: player_attributes
+  player_attributes.interceptions_min:
+    aggregation: min
+    field: interceptions
+    model: player_attributes
+  player_attributes.interceptions_sum:
+    aggregation: sum
+    field: interceptions
+    model: player_attributes
+  player_attributes.jumping_avg:
+    aggregation: avg
+    field: jumping
+    model: player_attributes
+  player_attributes.jumping_count_distinct:
+    aggregation: count_distinct
+    field: jumping
+    model: player_attributes
+  player_attributes.jumping_max:
+    aggregation: max
+    field: jumping
+    model: player_attributes
+  player_attributes.jumping_min:
+    aggregation: min
+    field: jumping
+    model: player_attributes
+  player_attributes.jumping_sum:
+    aggregation: sum
+    field: jumping
+    model: player_attributes
+  player_attributes.long_passing_avg:
+    aggregation: avg
+    field: long_passing
+    model: player_attributes
+  player_attributes.long_passing_count_distinct:
+    aggregation: count_distinct
+    field: long_passing
+    model: player_attributes
+  player_attributes.long_passing_max:
+    aggregation: max
+    field: long_passing
+    model: player_attributes
+  player_attributes.long_passing_min:
+    aggregation: min
+    field: long_passing
+    model: player_attributes
+  player_attributes.long_passing_sum:
+    aggregation: sum
+    field: long_passing
+    model: player_attributes
+  player_attributes.long_shots_avg:
+    aggregation: avg
+    field: long_shots
+    model: player_attributes
+  player_attributes.long_shots_count_distinct:
+    aggregation: count_distinct
+    field: long_shots
+    model: player_attributes
+  player_attributes.long_shots_max:
+    aggregation: max
+    field: long_shots
+    model: player_attributes
+  player_attributes.long_shots_min:
+    aggregation: min
+    field: long_shots
+    model: player_attributes
+  player_attributes.long_shots_sum:
+    aggregation: sum
+    field: long_shots
+    model: player_attributes
+  player_attributes.marking_avg:
+    aggregation: avg
+    field: marking
+    model: player_attributes
+  player_attributes.marking_count_distinct:
+    aggregation: count_distinct
+    field: marking
+    model: player_attributes
+  player_attributes.marking_max:
+    aggregation: max
+    field: marking
+    model: player_attributes
+  player_attributes.marking_min:
+    aggregation: min
+    field: marking
+    model: player_attributes
+  player_attributes.marking_sum:
+    aggregation: sum
+    field: marking
+    model: player_attributes
+  player_attributes.overall_rating_avg:
+    aggregation: avg
+    field: overall_rating
+    model: player_attributes
+  player_attributes.overall_rating_count_distinct:
+    aggregation: count_distinct
+    field: overall_rating
+    model: player_attributes
+  player_attributes.overall_rating_max:
+    aggregation: max
+    field: overall_rating
+    model: player_attributes
+  player_attributes.overall_rating_min:
+    aggregation: min
+    field: overall_rating
+    model: player_attributes
+  player_attributes.overall_rating_sum:
+    aggregation: sum
+    field: overall_rating
+    model: player_attributes
+  player_attributes.penalties_avg:
+    aggregation: avg
+    field: penalties
+    model: player_attributes
+  player_attributes.penalties_count_distinct:
+    aggregation: count_distinct
+    field: penalties
+    model: player_attributes
+  player_attributes.penalties_max:
+    aggregation: max
+    field: penalties
+    model: player_attributes
+  player_attributes.penalties_min:
+    aggregation: min
+    field: penalties
+    model: player_attributes
+  player_attributes.penalties_sum:
+    aggregation: sum
+    field: penalties
+    model: player_attributes
+  player_attributes.player_api_id_avg:
+    aggregation: avg
+    field: player_api_id
+    model: player_attributes
+  player_attributes.player_api_id_count_distinct:
+    aggregation: count_distinct
+    field: player_api_id
+    model: player_attributes
+  player_attributes.player_api_id_max:
+    aggregation: max
+    field: player_api_id
+    model: player_attributes
+  player_attributes.player_api_id_min:
+    aggregation: min
+    field: player_api_id
+    model: player_attributes
+  player_attributes.player_api_id_sum:
+    aggregation: sum
+    field: player_api_id
+    model: player_attributes
+  player_attributes.player_fifa_api_id_avg:
+    aggregation: avg
+    field: player_fifa_api_id
+    model: player_attributes
+  player_attributes.player_fifa_api_id_count_distinct:
+    aggregation: count_distinct
+    field: player_fifa_api_id
+    model: player_attributes
+  player_attributes.player_fifa_api_id_max:
+    aggregation: max
+    field: player_fifa_api_id
+    model: player_attributes
+  player_attributes.player_fifa_api_id_min:
+    aggregation: min
+    field: player_fifa_api_id
+    model: player_attributes
+  player_attributes.player_fifa_api_id_sum:
+    aggregation: sum
+    field: player_fifa_api_id
+    model: player_attributes
+  player_attributes.positioning_avg:
+    aggregation: avg
+    field: positioning
+    model: player_attributes
+  player_attributes.positioning_count_distinct:
+    aggregation: count_distinct
+    field: positioning
+    model: player_attributes
+  player_attributes.positioning_max:
+    aggregation: max
+    field: positioning
+    model: player_attributes
+  player_attributes.positioning_min:
+    aggregation: min
+    field: positioning
+    model: player_attributes
+  player_attributes.positioning_sum:
+    aggregation: sum
+    field: positioning
+    model: player_attributes
+  player_attributes.potential_avg:
+    aggregation: avg
+    field: potential
+    model: player_attributes
+  player_attributes.potential_count_distinct:
+    aggregation: count_distinct
+    field: potential
+    model: player_attributes
+  player_attributes.potential_max:
+    aggregation: max
+    field: potential
+    model: player_attributes
+  player_attributes.potential_min:
+    aggregation: min
+    field: potential
+    model: player_attributes
+  player_attributes.potential_sum:
+    aggregation: sum
+    field: potential
+    model: player_attributes
+  player_attributes.preferred_foot_count_distinct:
+    aggregation: count_distinct
+    field: preferred_foot
+    model: player_attributes
+  player_attributes.reactions_avg:
+    aggregation: avg
+    field: reactions
+    model: player_attributes
+  player_attributes.reactions_count_distinct:
+    aggregation: count_distinct
+    field: reactions
+    model: player_attributes
+  player_attributes.reactions_max:
+    aggregation: max
+    field: reactions
+    model: player_attributes
+  player_attributes.reactions_min:
+    aggregation: min
+    field: reactions
+    model: player_attributes
+  player_attributes.reactions_sum:
+    aggregation: sum
+    field: reactions
+    model: player_attributes
+  player_attributes.short_passing_avg:
+    aggregation: avg
+    field: short_passing
+    model: player_attributes
+  player_attributes.short_passing_count_distinct:
+    aggregation: count_distinct
+    field: short_passing
+    model: player_attributes
+  player_attributes.short_passing_max:
+    aggregation: max
+    field: short_passing
+    model: player_attributes
+  player_attributes.short_passing_min:
+    aggregation: min
+    field: short_passing
+    model: player_attributes
+  player_attributes.short_passing_sum:
+    aggregation: sum
+    field: short_passing
+    model: player_attributes
+  player_attributes.shot_power_avg:
+    aggregation: avg
+    field: shot_power
+    model: player_attributes
+  player_attributes.shot_power_count_distinct:
+    aggregation: count_distinct
+    field: shot_power
+    model: player_attributes
+  player_attributes.shot_power_max:
+    aggregation: max
+    field: shot_power
+    model: player_attributes
+  player_attributes.shot_power_min:
+    aggregation: min
+    field: shot_power
+    model: player_attributes
+  player_attributes.shot_power_sum:
+    aggregation: sum
+    field: shot_power
+    model: player_attributes
+  player_attributes.sliding_tackle_avg:
+    aggregation: avg
+    field: sliding_tackle
+    model: player_attributes
+  player_attributes.sliding_tackle_count_distinct:
+    aggregation: count_distinct
+    field: sliding_tackle
+    model: player_attributes
+  player_attributes.sliding_tackle_max:
+    aggregation: max
+    field: sliding_tackle
+    model: player_attributes
+  player_attributes.sliding_tackle_min:
+    aggregation: min
+    field: sliding_tackle
+    model: player_attributes
+  player_attributes.sliding_tackle_sum:
+    aggregation: sum
+    field: sliding_tackle
+    model: player_attributes
+  player_attributes.sprint_speed_avg:
+    aggregation: avg
+    field: sprint_speed
+    model: player_attributes
+  player_attributes.sprint_speed_count_distinct:
+    aggregation: count_distinct
+    field: sprint_speed
+    model: player_attributes
+  player_attributes.sprint_speed_max:
+    aggregation: max
+    field: sprint_speed
+    model: player_attributes
+  player_attributes.sprint_speed_min:
+    aggregation: min
+    field: sprint_speed
+    model: player_attributes
+  player_attributes.sprint_speed_sum:
+    aggregation: sum
+    field: sprint_speed
+    model: player_attributes
+  player_attributes.stamina_avg:
+    aggregation: avg
+    field: stamina
+    model: player_attributes
+  player_attributes.stamina_count_distinct:
+    aggregation: count_distinct
+    field: stamina
+    model: player_attributes
+  player_attributes.stamina_max:
+    aggregation: max
+    field: stamina
+    model: player_attributes
+  player_attributes.stamina_min:
+    aggregation: min
+    field: stamina
+    model: player_attributes
+  player_attributes.stamina_sum:
+    aggregation: sum
+    field: stamina
+    model: player_attributes
+  player_attributes.standing_tackle_avg:
+    aggregation: avg
+    field: standing_tackle
+    model: player_attributes
+  player_attributes.standing_tackle_count_distinct:
+    aggregation: count_distinct
+    field: standing_tackle
+    model: player_attributes
+  player_attributes.standing_tackle_max:
+    aggregation: max
+    field: standing_tackle
+    model: player_attributes
+  player_attributes.standing_tackle_min:
+    aggregation: min
+    field: standing_tackle
+    model: player_attributes
+  player_attributes.standing_tackle_sum:
+    aggregation: sum
+    field: standing_tackle
+    model: player_attributes
+  player_attributes.strength_avg:
+    aggregation: avg
+    field: strength
+    model: player_attributes
+  player_attributes.strength_count_distinct:
+    aggregation: count_distinct
+    field: strength
+    model: player_attributes
+  player_attributes.strength_max:
+    aggregation: max
+    field: strength
+    model: player_attributes
+  player_attributes.strength_min:
+    aggregation: min
+    field: strength
+    model: player_attributes
+  player_attributes.strength_sum:
+    aggregation: sum
+    field: strength
+    model: player_attributes
+  player_attributes.total_count:
+    aggregation: count_distinct
+    description: Number of distinct player_attributes.id (see field description)
+    field: id
+    model: player_attributes
+    synonyms:
+    - số lượng player_attributes
+    - tổng số player_attributes
+    - bao nhiêu player_attributes
+    - player_attributes
+  player_attributes.vision_avg:
+    aggregation: avg
+    field: vision
+    model: player_attributes
+  player_attributes.vision_count_distinct:
+    aggregation: count_distinct
+    field: vision
+    model: player_attributes
+  player_attributes.vision_max:
+    aggregation: max
+    field: vision
+    model: player_attributes
+  player_attributes.vision_min:
+    aggregation: min
+    field: vision
+    model: player_attributes
+  player_attributes.vision_sum:
+    aggregation: sum
+    field: vision
+    model: player_attributes
+  player_attributes.volleys_avg:
+    aggregation: avg
+    field: volleys
+    model: player_attributes
+  player_attributes.volleys_count_distinct:
+    aggregation: count_distinct
+    field: volleys
+    model: player_attributes
+  player_attributes.volleys_max:
+    aggregation: max
+    field: volleys
+    model: player_attributes
+  player_attributes.volleys_min:
+    aggregation: min
+    field: volleys
+    model: player_attributes
+  player_attributes.volleys_sum:
+    aggregation: sum
+    field: volleys
+    model: player_attributes
+  team.id_avg:
+    aggregation: avg
+    field: id
+    model: team
+  team.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: team
+  team.id_max:
+    aggregation: max
+    field: id
+    model: team
+  team.id_min:
+    aggregation: min
+    field: id
+    model: team
+  team.id_sum:
+    aggregation: sum
+    field: id
+    model: team
+  team.team_api_id_avg:
+    aggregation: avg
+    field: team_api_id
+    model: team
+  team.team_api_id_count_distinct:
+    aggregation: count_distinct
+    field: team_api_id
+    model: team
+  team.team_api_id_max:
+    aggregation: max
+    field: team_api_id
+    model: team
+  team.team_api_id_min:
+    aggregation: min
+    field: team_api_id
+    model: team
+  team.team_api_id_sum:
+    aggregation: sum
+    field: team_api_id
+    model: team
+  team.team_fifa_api_id_avg:
+    aggregation: avg
+    field: team_fifa_api_id
+    model: team
+  team.team_fifa_api_id_count_distinct:
+    aggregation: count_distinct
+    field: team_fifa_api_id
+    model: team
+  team.team_fifa_api_id_max:
+    aggregation: max
+    field: team_fifa_api_id
+    model: team
+  team.team_fifa_api_id_min:
+    aggregation: min
+    field: team_fifa_api_id
+    model: team
+  team.team_fifa_api_id_sum:
+    aggregation: sum
+    field: team_fifa_api_id
+    model: team
+  team.team_long_name_count_distinct:
+    aggregation: count_distinct
+    field: team_long_name
+    model: team
+  team.team_short_name_count_distinct:
+    aggregation: count_distinct
+    field: team_short_name
+    model: team
+  team.total_count:
+    aggregation: count_distinct
+    description: Number of distinct team.id (see field description)
+    field: id
+    model: team
+    synonyms:
+    - số lượng team
+    - tổng số team
+    - bao nhiêu team
+    - team
+  team_attributes.buildupplaydribbling_avg:
+    aggregation: avg
+    field: buildupplaydribbling
+    model: team_attributes
+  team_attributes.buildupplaydribbling_count_distinct:
+    aggregation: count_distinct
+    field: buildupplaydribbling
+    model: team_attributes
+  team_attributes.buildupplaydribbling_max:
+    aggregation: max
+    field: buildupplaydribbling
+    model: team_attributes
+  team_attributes.buildupplaydribbling_min:
+    aggregation: min
+    field: buildupplaydribbling
+    model: team_attributes
+  team_attributes.buildupplaydribbling_sum:
+    aggregation: sum
+    field: buildupplaydribbling
+    model: team_attributes
+  team_attributes.buildupplaydribblingclass_count_distinct:
+    aggregation: count_distinct
+    field: buildupplaydribblingclass
+    model: team_attributes
+  team_attributes.buildupplaypassing_avg:
+    aggregation: avg
+    field: buildupplaypassing
+    model: team_attributes
+  team_attributes.buildupplaypassing_count_distinct:
+    aggregation: count_distinct
+    field: buildupplaypassing
+    model: team_attributes
+  team_attributes.buildupplaypassing_max:
+    aggregation: max
+    field: buildupplaypassing
+    model: team_attributes
+  team_attributes.buildupplaypassing_min:
+    aggregation: min
+    field: buildupplaypassing
+    model: team_attributes
+  team_attributes.buildupplaypassing_sum:
+    aggregation: sum
+    field: buildupplaypassing
+    model: team_attributes
+  team_attributes.buildupplaypassingclass_count_distinct:
+    aggregation: count_distinct
+    field: buildupplaypassingclass
+    model: team_attributes
+  team_attributes.buildupplaypositioningclass_count_distinct:
+    aggregation: count_distinct
+    field: buildupplaypositioningclass
+    model: team_attributes
+  team_attributes.buildupplayspeed_avg:
+    aggregation: avg
+    field: buildupplayspeed
+    model: team_attributes
+  team_attributes.buildupplayspeed_count_distinct:
+    aggregation: count_distinct
+    field: buildupplayspeed
+    model: team_attributes
+  team_attributes.buildupplayspeed_max:
+    aggregation: max
+    field: buildupplayspeed
+    model: team_attributes
+  team_attributes.buildupplayspeed_min:
+    aggregation: min
+    field: buildupplayspeed
+    model: team_attributes
+  team_attributes.buildupplayspeed_sum:
+    aggregation: sum
+    field: buildupplayspeed
+    model: team_attributes
+  team_attributes.buildupplayspeedclass_count_distinct:
+    aggregation: count_distinct
+    field: buildupplayspeedclass
+    model: team_attributes
+  team_attributes.chancecreationcrossing_avg:
+    aggregation: avg
+    field: chancecreationcrossing
+    model: team_attributes
+  team_attributes.chancecreationcrossing_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationcrossing
+    model: team_attributes
+  team_attributes.chancecreationcrossing_max:
+    aggregation: max
+    field: chancecreationcrossing
+    model: team_attributes
+  team_attributes.chancecreationcrossing_min:
+    aggregation: min
+    field: chancecreationcrossing
+    model: team_attributes
+  team_attributes.chancecreationcrossing_sum:
+    aggregation: sum
+    field: chancecreationcrossing
+    model: team_attributes
+  team_attributes.chancecreationcrossingclass_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationcrossingclass
+    model: team_attributes
+  team_attributes.chancecreationpassing_avg:
+    aggregation: avg
+    field: chancecreationpassing
+    model: team_attributes
+  team_attributes.chancecreationpassing_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationpassing
+    model: team_attributes
+  team_attributes.chancecreationpassing_max:
+    aggregation: max
+    field: chancecreationpassing
+    model: team_attributes
+  team_attributes.chancecreationpassing_min:
+    aggregation: min
+    field: chancecreationpassing
+    model: team_attributes
+  team_attributes.chancecreationpassing_sum:
+    aggregation: sum
+    field: chancecreationpassing
+    model: team_attributes
+  team_attributes.chancecreationpassingclass_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationpassingclass
+    model: team_attributes
+  team_attributes.chancecreationpositioningclass_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationpositioningclass
+    model: team_attributes
+  team_attributes.chancecreationshooting_avg:
+    aggregation: avg
+    field: chancecreationshooting
+    model: team_attributes
+  team_attributes.chancecreationshooting_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationshooting
+    model: team_attributes
+  team_attributes.chancecreationshooting_max:
+    aggregation: max
+    field: chancecreationshooting
+    model: team_attributes
+  team_attributes.chancecreationshooting_min:
+    aggregation: min
+    field: chancecreationshooting
+    model: team_attributes
+  team_attributes.chancecreationshooting_sum:
+    aggregation: sum
+    field: chancecreationshooting
+    model: team_attributes
+  team_attributes.chancecreationshootingclass_count_distinct:
+    aggregation: count_distinct
+    field: chancecreationshootingclass
+    model: team_attributes
+  team_attributes.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: team_attributes
+  team_attributes.defenceaggression_avg:
+    aggregation: avg
+    field: defenceaggression
+    model: team_attributes
+  team_attributes.defenceaggression_count_distinct:
+    aggregation: count_distinct
+    field: defenceaggression
+    model: team_attributes
+  team_attributes.defenceaggression_max:
+    aggregation: max
+    field: defenceaggression
+    model: team_attributes
+  team_attributes.defenceaggression_min:
+    aggregation: min
+    field: defenceaggression
+    model: team_attributes
+  team_attributes.defenceaggression_sum:
+    aggregation: sum
+    field: defenceaggression
+    model: team_attributes
+  team_attributes.defenceaggressionclass_count_distinct:
+    aggregation: count_distinct
+    field: defenceaggressionclass
+    model: team_attributes
+  team_attributes.defencedefenderlineclass_count_distinct:
+    aggregation: count_distinct
+    field: defencedefenderlineclass
+    model: team_attributes
+  team_attributes.defencepressure_avg:
+    aggregation: avg
+    field: defencepressure
+    model: team_attributes
+  team_attributes.defencepressure_count_distinct:
+    aggregation: count_distinct
+    field: defencepressure
+    model: team_attributes
+  team_attributes.defencepressure_max:
+    aggregation: max
+    field: defencepressure
+    model: team_attributes
+  team_attributes.defencepressure_min:
+    aggregation: min
+    field: defencepressure
+    model: team_attributes
+  team_attributes.defencepressure_sum:
+    aggregation: sum
+    field: defencepressure
+    model: team_attributes
+  team_attributes.defencepressureclass_count_distinct:
+    aggregation: count_distinct
+    field: defencepressureclass
+    model: team_attributes
+  team_attributes.defenceteamwidth_avg:
+    aggregation: avg
+    field: defenceteamwidth
+    model: team_attributes
+  team_attributes.defenceteamwidth_count_distinct:
+    aggregation: count_distinct
+    field: defenceteamwidth
+    model: team_attributes
+  team_attributes.defenceteamwidth_max:
+    aggregation: max
+    field: defenceteamwidth
+    model: team_attributes
+  team_attributes.defenceteamwidth_min:
+    aggregation: min
+    field: defenceteamwidth
+    model: team_attributes
+  team_attributes.defenceteamwidth_sum:
+    aggregation: sum
+    field: defenceteamwidth
+    model: team_attributes
+  team_attributes.defenceteamwidthclass_count_distinct:
+    aggregation: count_distinct
+    field: defenceteamwidthclass
+    model: team_attributes
+  team_attributes.id_avg:
+    aggregation: avg
+    field: id
+    model: team_attributes
+  team_attributes.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: team_attributes
+  team_attributes.id_max:
+    aggregation: max
+    field: id
+    model: team_attributes
+  team_attributes.id_min:
+    aggregation: min
+    field: id
+    model: team_attributes
+  team_attributes.id_sum:
+    aggregation: sum
+    field: id
+    model: team_attributes
+  team_attributes.team_api_id_avg:
+    aggregation: avg
+    field: team_api_id
+    model: team_attributes
+  team_attributes.team_api_id_count_distinct:
+    aggregation: count_distinct
+    field: team_api_id
+    model: team_attributes
+  team_attributes.team_api_id_max:
+    aggregation: max
+    field: team_api_id
+    model: team_attributes
+  team_attributes.team_api_id_min:
+    aggregation: min
+    field: team_api_id
+    model: team_attributes
+  team_attributes.team_api_id_sum:
+    aggregation: sum
+    field: team_api_id
+    model: team_attributes
+  team_attributes.team_fifa_api_id_avg:
+    aggregation: avg
+    field: team_fifa_api_id
+    model: team_attributes
+  team_attributes.team_fifa_api_id_count_distinct:
+    aggregation: count_distinct
+    field: team_fifa_api_id
+    model: team_attributes
+  team_attributes.team_fifa_api_id_max:
+    aggregation: max
+    field: team_fifa_api_id
+    model: team_attributes
+  team_attributes.team_fifa_api_id_min:
+    aggregation: min
+    field: team_fifa_api_id
+    model: team_attributes
+  team_attributes.team_fifa_api_id_sum:
+    aggregation: sum
+    field: team_fifa_api_id
+    model: team_attributes
+  team_attributes.total_count:
+    aggregation: count_distinct
+    description: Number of distinct team_attributes.id (see field description)
+    field: id
+    model: team_attributes
+    synonyms:
+    - số lượng team_attributes
+    - tổng số team_attributes
+    - bao nhiêu team_attributes
+    - team_attributes
+models:
+  country:
+    fields:
+      id:
+        column: id
+        description: the unique id for countries
+        type: integer
+      name:
+        column: name
+        description: country name
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: country
+  league:
+    fields:
+      belgium_jupiler_league:
+        calculated: true
+        column: name
+        description: League named 'Belgium Jupiler League'.
+        expression: '{name} = ''Belgium Jupiler League'''
+        type: boolean
+      country_id:
+        column: country_id
+        description: the unique id for countries
+        display_name: country id
+        type: integer
+      id:
+        column: id
+        description: the unique id for leagues
+        type: integer
+      name:
+        column: name
+        description: league name
+        type: string
+      poland_league:
+        calculated: true
+        column: name
+        description: League named 'Poland'.
+        expression: '{name} = ''Poland'''
+        type: boolean
+      scotland_premier_league:
+        calculated: true
+        column: name
+        description: League named 'Scotland Premier League'.
+        expression: '{name} = ''Scotland Premier League'''
+        type: boolean
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: league
+  match:
+    fields:
+      away_player_1:
+        column: away_player_1
+        type: integer
+      away_player_10:
+        column: away_player_10
+        type: integer
+      away_player_11:
+        column: away_player_11
+        type: integer
+      away_player_2:
+        column: away_player_2
+        type: integer
+      away_player_3:
+        column: away_player_3
+        type: integer
+      away_player_4:
+        column: away_player_4
+        type: integer
+      away_player_5:
+        column: away_player_5
+        type: integer
+      away_player_6:
+        column: away_player_6
+        type: integer
+      away_player_7:
+        column: away_player_7
+        type: integer
+      away_player_8:
+        column: away_player_8
+        type: integer
+      away_player_9:
+        column: away_player_9
+        type: integer
+      away_player_x1:
+        column: away_player_x1
+        type: integer
+      away_player_x10:
+        column: away_player_x10
+        type: integer
+      away_player_x11:
+        column: away_player_x11
+        type: integer
+      away_player_x2:
+        column: away_player_x2
+        type: integer
+      away_player_x3:
+        column: away_player_x3
+        type: integer
+      away_player_x4:
+        column: away_player_x4
+        type: integer
+      away_player_x5:
+        column: away_player_x5
+        type: integer
+      away_player_x6:
+        column: away_player_x6
+        type: integer
+      away_player_x7:
+        column: away_player_x7
+        type: integer
+      away_player_x8:
+        column: away_player_x8
+        type: integer
+      away_player_x9:
+        column: away_player_x9
+        type: integer
+      away_player_y1:
+        column: away_player_y1
+        type: integer
+      away_player_y10:
+        column: away_player_y10
+        type: integer
+      away_player_y11:
+        column: away_player_y11
+        type: integer
+      away_player_y2:
+        column: away_player_y2
+        type: integer
+      away_player_y3:
+        column: away_player_y3
+        type: integer
+      away_player_y4:
+        column: away_player_y4
+        type: integer
+      away_player_y5:
+        column: away_player_y5
+        type: integer
+      away_player_y6:
+        column: away_player_y6
+        type: integer
+      away_player_y7:
+        column: away_player_y7
+        type: integer
+      away_player_y8:
+        column: away_player_y8
+        type: integer
+      away_player_y9:
+        column: away_player_y9
+        type: integer
+      away_team_api_id:
+        column: away_team_api_id
+        description: the id of the away team api
+        display_name: away team api id
+        type: integer
+      away_team_goal:
+        column: away_team_goal
+        description: the goal of the away team
+        display_name: away team goal
+        type: integer
+      b365a:
+        column: b365a
+        type: number
+      b365d:
+        column: b365d
+        type: number
+      b365h:
+        column: b365h
+        type: number
+      bsa:
+        column: bsa
+        type: number
+      bsd:
+        column: bsd
+        type: number
+      bsh:
+        column: bsh
+        type: number
+      bwa:
+        column: bwa
+        type: number
+      bwd:
+        column: bwd
+        type: number
+      bwh:
+        column: bwh
+        type: number
+      card:
+        column: card
+        description: the cards given in the match
+        type: string
+      corner:
+        column: corner
+        description: Ball goes out of play for a corner kick in the match
+        type: string
+      country_id:
+        column: country_id
+        description: country id
+        display_name: country id
+        type: integer
+      cross:
+        column: cross
+        description: Balls sent into the opposition team's area from a wide position
+          in the match
+        type: string
+      date:
+        column: date
+        description: 'the date of the match. Values: e.g. 2008-08-17 00:00:00'
+        type: string
+      date_2008_09_24:
+        calculated: true
+        column: date
+        description: Match on September 24, 2008.
+        expression: '{date} LIKE ''2008-09-24%'''
+        type: boolean
+      date_april_2009:
+        calculated: true
+        column: date
+        description: Match in April 2009.
+        expression: SUBSTR({date}, 1, 7) = '2009-04'
+        type: boolean
+      foulcommit:
+        column: foulcommit
+        description: the fouls occurred in the match
+        display_name: foul commit
+        type: string
+      gba:
+        column: gba
+        type: number
+      gbd:
+        column: gbd
+        type: number
+      gbh:
+        column: gbh
+        type: number
+      goal:
+        column: goal
+        description: the goal of the match
+        type: string
+      home_player_1:
+        column: home_player_1
+        type: integer
+      home_player_10:
+        column: home_player_10
+        type: integer
+      home_player_11:
+        column: home_player_11
+        type: integer
+      home_player_2:
+        column: home_player_2
+        type: integer
+      home_player_3:
+        column: home_player_3
+        type: integer
+      home_player_4:
+        column: home_player_4
+        type: integer
+      home_player_5:
+        column: home_player_5
+        type: integer
+      home_player_6:
+        column: home_player_6
+        type: integer
+      home_player_7:
+        column: home_player_7
+        type: integer
+      home_player_8:
+        column: home_player_8
+        type: integer
+      home_player_9:
+        column: home_player_9
+        type: integer
+      home_player_x1:
+        column: home_player_x1
+        type: integer
+      home_player_x10:
+        column: home_player_x10
+        type: integer
+      home_player_x11:
+        column: home_player_x11
+        type: integer
+      home_player_x2:
+        column: home_player_x2
+        type: integer
+      home_player_x3:
+        column: home_player_x3
+        type: integer
+      home_player_x4:
+        column: home_player_x4
+        type: integer
+      home_player_x5:
+        column: home_player_x5
+        type: integer
+      home_player_x6:
+        column: home_player_x6
+        type: integer
+      home_player_x7:
+        column: home_player_x7
+        type: integer
+      home_player_x8:
+        column: home_player_x8
+        type: integer
+      home_player_x9:
+        column: home_player_x9
+        type: integer
+      home_player_y1:
+        column: home_player_y1
+        type: integer
+      home_player_y10:
+        column: home_player_y10
+        type: integer
+      home_player_y11:
+        column: home_player_y11
+        type: integer
+      home_player_y2:
+        column: home_player_y2
+        type: integer
+      home_player_y3:
+        column: home_player_y3
+        type: integer
+      home_player_y4:
+        column: home_player_y4
+        type: integer
+      home_player_y5:
+        column: home_player_y5
+        type: integer
+      home_player_y6:
+        column: home_player_y6
+        type: integer
+      home_player_y7:
+        column: home_player_y7
+        type: integer
+      home_player_y8:
+        column: home_player_y8
+        type: integer
+      home_player_y9:
+        column: home_player_y9
+        type: integer
+      home_team_api_id:
+        column: home_team_api_id
+        description: the id of the home team api
+        display_name: home team api id
+        type: integer
+      home_team_goal:
+        column: home_team_goal
+        description: the goal of the home team
+        display_name: home team goal
+        type: integer
+      id:
+        column: id
+        description: the unique id for matches
+        type: integer
+      iwa:
+        column: iwa
+        type: number
+      iwd:
+        column: iwd
+        type: number
+      iwh:
+        column: iwh
+        type: number
+      lba:
+        column: lba
+        type: number
+      lbd:
+        column: lbd
+        type: number
+      lbh:
+        column: lbh
+        type: number
+      league_id:
+        column: league_id
+        description: league id
+        display_name: league id
+        type: integer
+      match_api_id:
+        column: match_api_id
+        description: the id of the match api
+        display_name: match api id
+        type: integer
+      possession:
+        column: possession
+        description: The duration from a player taking over the ball in the match
+        type: string
+      psa:
+        column: psa
+        type: number
+      psd:
+        column: psd
+        type: number
+      psh:
+        column: psh
+        type: number
+      season:
+        column: season
+        description: the season of the match
+        type: string
+      season_2008_2009:
+        calculated: true
+        column: season
+        description: Match in the 2008/2009 season.
+        expression: '{season} = ''2008/2009'''
+        type: boolean
+      season_2009_2010:
+        calculated: true
+        column: season
+        description: Match in the 2009/2010 season.
+        expression: '{season} = ''2009/2010'''
+        type: boolean
+      season_2010_2011:
+        calculated: true
+        column: season
+        description: Match in the 2010/2011 season.
+        expression: '{season} = ''2010/2011'''
+        type: boolean
+      season_2015_2016:
+        calculated: true
+        column: season
+        description: Match in the 2015/2016 season.
+        expression: '{season} = ''2015/2016'''
+        type: boolean
+      shotoff:
+        column: shotoff
+        description: the shot off goal of the match, which is the opposite of shot
+          on
+        display_name: shot off
+        type: string
+      shoton:
+        column: shoton
+        description: "the shot on goal of the match. Values: commonsense reasoning:\
+          \ \nA shot on goal is a shot that enters the goal or would have entered\
+          \ the goal if it had not been blocked by the goalkeeper or another defensive\
+          \ player"
+        display_name: shot on
+        type: string
+      sja:
+        column: sja
+        type: number
+      sjd:
+        column: sjd
+        type: number
+      sjh:
+        column: sjh
+        type: number
+      stage:
+        column: stage
+        description: the stage of the match
+        type: integer
+      vca:
+        column: vca
+        type: number
+      vcd:
+        column: vcd
+        type: number
+      vch:
+        column: vch
+        type: number
+      wha:
+        column: wha
+        type: number
+      whd:
+        column: whd
+        type: number
+      whh:
+        column: whh
+        type: number
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: match
+  player:
+    fields:
+      birthday:
+        column: birthday
+        description: "the player's birthday. Values: e.g. 1992-02-29 00:00:00 \ncommonsense\
+          \ reasoning: \nPlayer A is older than player B means that A's birthday is\
+          \ earlier than B's"
+        type: string
+      birthday_after_1990:
+        calculated: true
+        column: birthday
+        description: Player born after 1990.
+        expression: '{birthday} > ''1990'''
+        type: boolean
+      height:
+        column: height
+        description: the player's height
+        type: string
+      id:
+        column: id
+        description: the unique id for players
+        type: integer
+      player_api_id:
+        column: player_api_id
+        description: the id of the player api
+        display_name: player api id
+        type: integer
+      player_fifa_api_id:
+        column: player_fifa_api_id
+        description: the id of the player fifa api
+        display_name: player federation international football association api id
+        type: integer
+      player_name:
+        column: player_name
+        description: player name
+        display_name: player name
+        type: string
+      player_name_aaron_appindangoye:
+        calculated: true
+        column: player_name
+        description: Player named Aaron Appindangoye.
+        expression: '{player_name} = ''Aaron Appindangoye'''
+        type: boolean
+      player_name_aaron_mooy:
+        calculated: true
+        column: player_name
+        description: Player named Aaron Mooy.
+        expression: '{player_name} = ''Aaron Mooy'''
+        type: boolean
+      player_name_aaron_prefix:
+        calculated: true
+        column: player_name
+        description: Player name starts with 'Aaron'.
+        expression: '{player_name} LIKE ''Aaron%'''
+        type: boolean
+      player_name_abdou_diallo:
+        calculated: true
+        column: player_name
+        description: Player named Abdou Diallo.
+        expression: '{player_name} = ''Abdou Diallo'''
+        type: boolean
+      player_name_ariel_borysiuk:
+        calculated: true
+        column: player_name
+        description: Player named Ariel Borysiuk.
+        expression: '{player_name} = ''Ariel Borysiuk'''
+        type: boolean
+      player_name_francesco_migliore:
+        calculated: true
+        column: player_name
+        description: Player named Francesco Migliore.
+        expression: '{player_name} = ''Francesco Migliore'''
+        type: boolean
+      player_name_jordan_bowery:
+        calculated: true
+        column: player_name
+        description: Player named Jordan Bowery.
+        expression: '{player_name} = ''Jordan Bowery'''
+        type: boolean
+      player_name_kevin_constant:
+        calculated: true
+        column: player_name
+        description: Player named Kevin Constant.
+        expression: '{player_name} = ''Kevin Constant'''
+        type: boolean
+      player_name_landon_donovan:
+        calculated: true
+        column: player_name
+        description: Player named Landon Donovan.
+        expression: '{player_name} = ''Landon Donovan'''
+        type: boolean
+      player_name_marko_arnautovic:
+        calculated: true
+        column: player_name
+        description: Player named Marko Arnautovic.
+        expression: '{player_name} = ''Marko Arnautovic'''
+        type: boolean
+      player_name_paulin_puel:
+        calculated: true
+        column: player_name
+        description: Player named Paulin Puel.
+        expression: '{player_name} = ''Paulin Puel'''
+        type: boolean
+      player_name_pietro_marino:
+        calculated: true
+        column: player_name
+        description: Player named Pietro Marino.
+        expression: '{player_name} = ''Pietro Marino'''
+        type: boolean
+      weight:
+        column: weight
+        description: the player's weight
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: player
+  player_attributes:
+    fields:
+      acceleration:
+        column: acceleration
+        description: 'the player''s acceleration score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      aggression:
+        column: aggression
+        description: 'the player''s aggression score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      agility:
+        column: agility
+        description: 'the player''s agility. Values: 0-100 which is calculated by
+          FIFA'
+        type: integer
+      attacking_work_rate:
+        column: attacking_work_rate
+        description: "the player's attacking work rate. Values: commonsense reasoning:\
+          \ \n\x95 high: implies that the player is going to be in all of your attack\
+          \ moves\n\x95 medium: implies that the player will select the attack actions\
+          \ he will join in\n\x95 low: remain in his position while the team attacks"
+        display_name: attacking work rate
+        type: string
+      attacking_work_rate_high:
+        calculated: true
+        column: attacking_work_rate
+        description: Player has high attacking work rate.
+        expression: '{attacking_work_rate} = ''high'''
+        type: boolean
+      balance:
+        column: balance
+        description: 'the player''s balance score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      ball_control:
+        column: ball_control
+        description: 'the player''s ball control score. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: ball control
+        type: integer
+      crossing:
+        column: crossing
+        description: "the player's crossing score. Values: commonsense reasoning:\
+          \ \nCross is a long pass into the opponent's goal towards the header of\
+          \ sixth-yard teammate.\n The crossing score is between 0-100 which measures\
+          \ the tendency/frequency of crosses in the box.\n Higher potential score\
+          \ means that the player performs better in crossing actions"
+        type: integer
+      curve:
+        column: curve
+        description: 'the player''s curve score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      date:
+        column: date
+        description: 'date. Values: e.g. 2016-02-18 00:00:00'
+        type: string
+      date_2015_05_01:
+        calculated: true
+        column: date
+        description: Player attributes recorded on 2015-05-01.
+        expression: '{date} LIKE ''2015-05-01%'''
+        type: boolean
+      date_2016_02_04:
+        calculated: true
+        column: date
+        description: Player attributes recorded on 2016-02-04.
+        expression: '{date} LIKE ''2016-02-04%'''
+        type: boolean
+      date_2016_06_23:
+        calculated: true
+        column: date
+        description: Player attributes recorded on 2016-06-23.
+        expression: '{date} LIKE ''2016-06-23%'''
+        type: boolean
+      date_between_2007_02_22_and_2016_04_21:
+        calculated: true
+        column: date
+        description: Player attributes recorded between 2007-02-22 and 2016-04-21
+          inclusive.
+        expression: SUBSTR({date}, 1, 10) BETWEEN '2007-02-22' AND '2016-04-21'
+        type: boolean
+      defensive_work_rate:
+        column: defensive_work_rate
+        description: "the player's defensive work rate. Values: commonsense reasoning:\
+          \ \n\x95 high: remain in his position and defense while the team attacks\
+          \ \n\x95 medium: implies that the player will select the defensive actions\
+          \ he will join in\n\x95 low: implies that the player is going to be in all\
+          \ of your attack moves instead of defensing"
+        type: string
+      defensive_work_rate_high:
+        calculated: true
+        column: defensive_work_rate
+        description: Player has high defensive work rate.
+        expression: '{defensive_work_rate} = ''high'''
+        type: boolean
+      dribbling:
+        column: dribbling
+        description: 'the player''s dribbling score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      dribbling_gt_70:
+        calculated: true
+        column: dribbling
+        description: Player dribbling score is over 70.
+        expression: '{dribbling} > 70'
+        type: boolean
+      finishing:
+        column: finishing
+        description: 'the player''s finishing rate. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      free_kick_accuracy:
+        column: free_kick_accuracy
+        description: 'the player''s free kick accuracy. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: free kick accuracy
+        type: integer
+      gk_diving:
+        column: gk_diving
+        description: 'the player''s goalkeep diving score. Values: 0-100 which is
+          calculated by FIFA'
+        display_name: goalkeep diving
+        type: integer
+      gk_handling:
+        column: gk_handling
+        description: 'the player''s goalkeep diving score. Values: 0-100 which is
+          calculated by FIFA'
+        display_name: goalkeep handling
+        type: integer
+      gk_kicking:
+        column: gk_kicking
+        description: 'the player''s goalkeep kicking score. Values: 0-100 which is
+          calculated by FIFA'
+        display_name: goalkeep kicking
+        type: integer
+      gk_positioning:
+        column: gk_positioning
+        description: 'the player''s goalkeep positioning score. Values: 0-100 which
+          is calculated by FIFA'
+        display_name: goalkeep positioning
+        type: integer
+      gk_reflexes:
+        column: gk_reflexes
+        description: 'the player''s goalkeep reflexes score. Values: 0-100 which is
+          calculated by FIFA'
+        display_name: goalkeep reflexes
+        type: integer
+      heading_accuracy:
+        column: heading_accuracy
+        description: 'the player''s heading accuracy. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: heading accuracy
+        type: integer
+      id:
+        column: id
+        description: the unique id for players
+        type: integer
+      interceptions:
+        column: interceptions
+        description: 'the player''s interceptions score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      jumping:
+        column: jumping
+        description: 'the player''s jumping score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      long_passing:
+        column: long_passing
+        description: 'the player''s long passing score. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: long passing
+        type: integer
+      long_shots:
+        column: long_shots
+        description: 'the player''s long shots score. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: long shots
+        type: integer
+      marking:
+        column: marking
+        description: 'the player''s markingscore. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      overall_rating:
+        column: overall_rating
+        description: "the overall rating of the player. Values: commonsense reasoning:\
+          \ \nThe rating is between 0-100 which is calculated by FIFA.\n Higher overall\
+          \ rating means the player has a stronger overall strength"
+        type: integer
+      overall_rating_77:
+        calculated: true
+        column: overall_rating
+        description: Player overall rating is 77.
+        expression: '{overall_rating} = 77'
+        type: boolean
+      penalties:
+        column: penalties
+        description: 'the player''s penalties score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      player_api_id:
+        column: player_api_id
+        description: the id of the player api
+        display_name: player api id
+        type: integer
+      player_fifa_api_id:
+        column: player_fifa_api_id
+        description: the id of the player fifa api
+        display_name: player federation international football association api id
+        type: integer
+      positioning:
+        column: positioning
+        description: "the player's \npositioning score. Values: 0-100 which is calculated\
+          \ by FIFA"
+        type: integer
+      potential:
+        column: potential
+        description: "potential of the player. Values: commonsense reasoning: \nThe\
+          \ potential score is between 0-100 which is calculated by FIFA.\n Higher\
+          \ potential score means that the player has more potential"
+        type: integer
+      preferred_foot:
+        column: preferred_foot
+        description: 'the player''s preferred foot when attacking. Values: right/
+          left'
+        display_name: preferred foot
+        type: string
+      preferred_foot_left:
+        calculated: true
+        column: preferred_foot
+        description: Player prefers left foot.
+        expression: '{preferred_foot} = ''left'''
+        type: boolean
+      reactions:
+        column: reactions
+        description: 'the player''s reactions score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      short_passing:
+        column: short_passing
+        description: 'the player''s short passing score. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: short passing
+        type: integer
+      shot_power:
+        column: shot_power
+        description: 'the player''s shot power. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: shot power
+        type: integer
+      sliding_tackle:
+        column: sliding_tackle
+        description: 'the player''s sliding tackle score. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: sliding tackle
+        type: integer
+      sprint_speed:
+        column: sprint_speed
+        description: 'the player''s sprint speed. Values: 0-100 which is calculated
+          by FIFA'
+        display_name: sprint speed
+        type: integer
+      sprint_speed_ge_97:
+        calculated: true
+        column: sprint_speed
+        description: Player sprint speed is at least 97.
+        expression: '{sprint_speed} >= 97'
+        type: boolean
+      stamina:
+        column: stamina
+        description: 'the player''s stamina score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      standing_tackle:
+        column: standing_tackle
+        description: 'the player''s standing tackle score. Values: 0-100 which is
+          calculated by FIFA'
+        display_name: standing tackle
+        type: integer
+      strength:
+        column: strength
+        description: 'the player''s strength score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      vision:
+        column: vision
+        description: 'the player''s vision score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      volleys:
+        column: volleys
+        description: 'the player''s volley score. Values: 0-100 which is calculated
+          by FIFA'
+        type: integer
+      volleys_gt_70:
+        calculated: true
+        column: volleys
+        description: Player volley score is over 70.
+        expression: '{volleys} > 70'
+        type: boolean
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: player_attributes
+  team:
+    fields:
+      id:
+        column: id
+        description: the unique id for teams
+        type: integer
+      team_api_id:
+        column: team_api_id
+        description: the id of the team api
+        display_name: team api id
+        type: integer
+      team_fifa_api_id:
+        column: team_fifa_api_id
+        description: the id of the team fifa api
+        display_name: team federation international football association api id
+        type: integer
+      team_long_name:
+        column: team_long_name
+        description: the team's long name
+        display_name: team long name
+        type: string
+      team_long_name_fc_lorient:
+        calculated: true
+        column: team_long_name
+        description: Team with long name 'FC Lorient'.
+        expression: '{team_long_name} = ''FC Lorient'''
+        type: boolean
+      team_long_name_hannover_96:
+        calculated: true
+        column: team_long_name
+        description: Team with long name 'Hannover 96'.
+        expression: '{team_long_name} = ''Hannover 96'''
+        type: boolean
+      team_long_name_ksv_cercle_brugge:
+        calculated: true
+        column: team_long_name
+        description: Team with long name 'KSV Cercle Brugge'.
+        expression: '{team_long_name} = ''KSV Cercle Brugge'''
+        type: boolean
+      team_short_name:
+        column: team_short_name
+        description: the team's short name
+        display_name: team short name
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: team
+  team_attributes:
+    fields:
+      buildupplaydribbling:
+        column: buildupplaydribbling
+        description: the tendency/ frequency of dribbling
+        display_name: build Up Play Dribbling
+        type: integer
+      buildupplaydribblingclass:
+        column: buildupplaydribblingclass
+        description: "the dribbling class. Values: commonsense reasoning: \n\x95 Little:\
+          \ 1-33\n\x95 Normal: 34-66\n\x95 Lots: 66-100"
+        display_name: build Up Play Dribbling Class
+        type: string
+      buildupplaypassing:
+        column: buildupplaypassing
+        description: affects passing distance and support from teammates
+        display_name: build Up Play Passing
+        type: integer
+      buildupplaypassingclass:
+        column: buildupplaypassingclass
+        description: "the passing class. Values: commonsense reasoning: \n\x95 Short:\
+          \ 1-33\n\x95 Mixed: 34-66\n\x95 Long: 66-100"
+        display_name: build Up Play Passing Class
+        type: string
+      buildupplaypositioningclass:
+        column: buildupplaypositioningclass
+        description: 'A team''s freedom of movement in the 1st two thirds of the pitch.
+          Values: Organised / Free Form'
+        display_name: build Up Play Positioning Class
+        type: string
+      buildupplayspeed:
+        column: buildupplayspeed
+        description: 'the speed in which attacks are put together. Values: the score
+          which is between 1-00 to measure the team''s attack speed'
+        display_name: build Up Play Speed
+        type: integer
+      buildupplayspeed_between_50_60:
+        calculated: true
+        column: buildupplayspeed
+        description: Team build-up play speed is between 50 and 60 (exclusive).
+        expression: '{buildupplayspeed} > 50 AND {buildupplayspeed} < 60'
+        type: boolean
+      buildupplayspeedclass:
+        column: buildupplayspeedclass
+        description: "the speed class. Values: commonsense reasoning: \n\x95 Slow:\
+          \ 1-33\n\x95 Balanced: 34-66\n\x95 Fast: 66-100"
+        display_name: build Up Play Speed Class
+        type: string
+      chance_creation_passing_safe:
+        calculated: true
+        column: chancecreationpassingclass
+        description: Team has safe chance creation passing class.
+        expression: '{chancecreationpassingclass} = ''Safe'''
+        type: boolean
+      chancecreationcrossing:
+        column: chancecreationcrossing
+        description: The tendency / frequency of crosses into the box
+        display_name: chance Creation Crossing
+        type: integer
+      chancecreationcrossingclass:
+        column: chancecreationcrossingclass
+        description: "the chance creation crossing class. Values: commonsense reasoning:\
+          \ \n\x95 Little: 1-33\n\x95 Normal: 34-66\n\x95 Lots: 66-100"
+        display_name: chance Creation Crossing Class
+        type: string
+      chancecreationpassing:
+        column: chancecreationpassing
+        description: Amount of risk in pass decision and run support
+        display_name: chance Creation Passing
+        type: integer
+      chancecreationpassingclass:
+        column: chancecreationpassingclass
+        description: "the chance creation passing class. Values: commonsense reasoning:\
+          \ \n\x95 Safe: 1-33\n\x95 Normal: 34-66\n\x95 Risky: 66-100"
+        display_name: chance Creation Passing Class
+        type: string
+      chancecreationpositioningclass:
+        column: chancecreationpositioningclass
+        description: "A team\x92s freedom of movement in the final third of the pitch.\
+          \ Values: Organised / Free Form"
+        display_name: chance Creation Positioning Class
+        type: string
+      chancecreationshooting:
+        column: chancecreationshooting
+        description: The tendency / frequency of shots taken
+        display_name: chance Creation Shooting
+        type: integer
+      chancecreationshootingclass:
+        column: chancecreationshootingclass
+        description: "the chance creation shooting class. Values: commonsense reasoning:\
+          \ \n\x95 Little: 1-33\n\x95 Normal: 34-66\n\x95 Lots: 66-100"
+        display_name: chance Creation Shooting Class
+        type: string
+      date:
+        column: date
+        description: 'Date. Values: e.g. 2010-02-22 00:00:00'
+        type: string
+      date_2010_02_22:
+        calculated: true
+        column: date
+        description: Team attributes recorded on 2010-02-22.
+        expression: '{date} LIKE ''2010-02-22%'''
+        type: boolean
+      date_2015_09_10:
+        calculated: true
+        column: date
+        description: Team attributes recorded on 2015-09-10.
+        expression: '{date} LIKE ''2015-09-10%'''
+        type: boolean
+      defenceaggression:
+        column: defenceaggression
+        description: "Affect the team\x92s approach to tackling the ball possessor"
+        display_name: defence Aggression
+        type: integer
+      defenceaggressionclass:
+        column: defenceaggressionclass
+        description: "the defence aggression class. Values: commonsense reasoning:\
+          \ \n\x95 Contain: 1-33\n\x95 Press: 34-66\n\x95 Double: 66-100"
+        display_name: defence Aggression Class
+        type: string
+      defencedefenderlineclass:
+        column: defencedefenderlineclass
+        description: 'Affects the shape and strategy of the defence. Values: Cover/
+          Offside Trap'
+        display_name: defence Defender Line Class
+        type: string
+      defencepressure:
+        column: defencepressure
+        description: Affects how high up the pitch the team will start pressuring
+        display_name: defence Pressure
+        type: integer
+      defencepressureclass:
+        column: defencepressureclass
+        description: "the defence pressure class. Values: commonsense reasoning: \n\
+          \x95 Deep: 1-33\n\x95 Medium: 34-66\n\x95 High: 66-100"
+        display_name: defence Pressure Class
+        type: string
+      defenceteamwidth:
+        column: defenceteamwidth
+        description: Affects how much the team will shift to the ball side
+        display_name: defence Team Width
+        type: integer
+      defenceteamwidthclass:
+        column: defenceteamwidthclass
+        description: "the defence team width class. Values: commonsense reasoning:\
+          \ \n\x95 Narrow: 1-33\n\x95 Normal: 34-66\n\x95 Wide: 66-100"
+        display_name: defence Team Width Class
+        type: string
+      id:
+        column: id
+        description: the unique id for teams
+        type: integer
+      team_api_id:
+        column: team_api_id
+        description: the id of the team api
+        display_name: team api id
+        type: integer
+      team_fifa_api_id:
+        column: team_fifa_api_id
+        description: the id of the team fifa api
+        display_name: team federation international football association api id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: team_attributes
+relationships:
+- cardinality: one_to_one
+  from_fields:
+  - country_id
+  from_model: league
+  name: league_country_id_to_country_id
+  to_fields:
+  - id
+  to_model: country
+- cardinality: many_to_one
+  from_fields:
+  - away_player_1
+  from_model: match
+  name: match_away_player_1_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_10
+  from_model: match
+  name: match_away_player_10_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_11
+  from_model: match
+  name: match_away_player_11_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_2
+  from_model: match
+  name: match_away_player_2_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_3
+  from_model: match
+  name: match_away_player_3_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_4
+  from_model: match
+  name: match_away_player_4_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_5
+  from_model: match
+  name: match_away_player_5_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_6
+  from_model: match
+  name: match_away_player_6_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_7
+  from_model: match
+  name: match_away_player_7_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_8
+  from_model: match
+  name: match_away_player_8_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_player_9
+  from_model: match
+  name: match_away_player_9_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - away_team_api_id
+  from_model: match
+  name: match_away_team_api_id_to_team_team_api_id
+  to_fields:
+  - team_api_id
+  to_model: team
+- cardinality: many_to_one
+  from_fields:
+  - home_player_1
+  from_model: match
+  name: match_home_player_1_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_10
+  from_model: match
+  name: match_home_player_10_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_11
+  from_model: match
+  name: match_home_player_11_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_2
+  from_model: match
+  name: match_home_player_2_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_3
+  from_model: match
+  name: match_home_player_3_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_4
+  from_model: match
+  name: match_home_player_4_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_5
+  from_model: match
+  name: match_home_player_5_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_6
+  from_model: match
+  name: match_home_player_6_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_7
+  from_model: match
+  name: match_home_player_7_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_8
+  from_model: match
+  name: match_home_player_8_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_player_9
+  from_model: match
+  name: match_home_player_9_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - home_team_api_id
+  from_model: match
+  name: match_home_team_api_id_to_team_team_api_id
+  to_fields:
+  - team_api_id
+  to_model: team
+- cardinality: many_to_one
+  from_fields:
+  - player_api_id
+  from_model: player_attributes
+  name: player_attributes_player_api_id_to_player_player_api_id
+  to_fields:
+  - player_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - player_fifa_api_id
+  from_model: player_attributes
+  name: player_attributes_player_fifa_api_id_to_player_player_fifa_api_id
+  to_fields:
+  - player_fifa_api_id
+  to_model: player
+- cardinality: many_to_one
+  from_fields:
+  - team_api_id
+  from_model: team_attributes
+  name: team_attributes_team_api_id_to_team_team_api_id
+  to_fields:
+  - team_api_id
+  to_model: team
+- cardinality: many_to_many
+  from_fields:
+  - team_fifa_api_id
+  from_model: team_attributes
+  name: team_attributes_team_fifa_api_id_to_team_team_fifa_api_id
+  to_fields:
+  - team_fifa_api_id
+  to_model: team
+schema_version: 1
+views: {}

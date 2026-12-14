@@ -1,0 +1,337 @@
+metrics:
+  atom.atom_id_count_distinct:
+    aggregation: count_distinct
+    field: atom_id
+    model: atom
+  atom.element_count_distinct:
+    aggregation: count_distinct
+    field: element
+    model: atom
+  atom.molecule_id_count_distinct:
+    aggregation: count_distinct
+    field: molecule_id
+    model: atom
+  atom.total_count:
+    aggregation: count_distinct
+    field: atom_id
+    model: atom
+    synonyms:
+    - số lượng atom
+    - tổng số atom
+    - bao nhiêu atom
+    - atom
+  bond.bond_id_count_distinct:
+    aggregation: count_distinct
+    field: bond_id
+    model: bond
+  bond.bond_type_count_distinct:
+    aggregation: count_distinct
+    field: bond_type
+    model: bond
+  bond.molecule_id_count_distinct:
+    aggregation: count_distinct
+    field: molecule_id
+    model: bond
+  bond.total_count:
+    aggregation: count_distinct
+    field: bond_id
+    model: bond
+    synonyms:
+    - số lượng bond
+    - tổng số bond
+    - bao nhiêu bond
+    - bond
+  connected.atom_id2_count_distinct:
+    aggregation: count_distinct
+    field: atom_id2
+    model: connected
+  connected.atom_id_count_distinct:
+    aggregation: count_distinct
+    field: atom_id
+    model: connected
+  connected.bond_id_count_distinct:
+    aggregation: count_distinct
+    field: bond_id
+    model: connected
+  molecule.label_count_distinct:
+    aggregation: count_distinct
+    field: label
+    model: molecule
+  molecule.molecule_id_count_distinct:
+    aggregation: count_distinct
+    field: molecule_id
+    model: molecule
+  molecule.total_count:
+    aggregation: count_distinct
+    field: molecule_id
+    model: molecule
+    synonyms:
+    - số lượng molecule
+    - tổng số molecule
+    - bao nhiêu molecule
+    - molecule
+models:
+  atom:
+    fields:
+      atom_19:
+        calculated: true
+        column: atom_id
+        description: Atom with atom_id like 'TR%_19'.
+        expression: '{atom_id} LIKE ''TR%_19'''
+        type: boolean
+      atom_21_to_25:
+        calculated: true
+        column: atom_id
+        description: Atom number between 21 and 25 (substr(atom_id,7,2) between '21'
+          and '25').
+        expression: SUBSTR({atom_id}, 7, 2) BETWEEN '21' AND '25'
+        type: boolean
+      atom_id:
+        column: atom_id
+        type: string
+      carbon_atom:
+        calculated: true
+        column: element
+        description: Atom is carbon if element = 'c'.
+        expression: '{element} = ''c'''
+        type: boolean
+      chlorine_atom:
+        calculated: true
+        column: element
+        description: Atom is chlorine if element = 'cl'.
+        expression: '{element} = ''cl'''
+        type: boolean
+      element:
+        column: element
+        type: string
+      fluorine_atom:
+        calculated: true
+        column: element
+        description: Atom is fluorine if element = 'f'.
+        expression: '{element} = ''f'''
+        type: boolean
+      fourth_atom:
+        calculated: true
+        column: atom_id
+        description: Atom is the 4th atom of its molecule (substr(atom_id,7,1) = '4').
+        expression: SUBSTR({atom_id}, 7, 1) = '4'
+        type: boolean
+      hydrogen_atom:
+        calculated: true
+        column: element
+        description: Atom is hydrogen if element = 'h'.
+        expression: '{element} = ''h'''
+        type: boolean
+      iodine_atom:
+        calculated: true
+        column: element
+        description: Atom is iodine if element = 'i'.
+        expression: '{element} = ''i'''
+        type: boolean
+      molecule_id:
+        column: molecule_id
+        type: string
+      nitrogen_atom:
+        calculated: true
+        column: element
+        description: Atom is nitrogen if element = 'n'.
+        expression: '{element} = ''n'''
+        type: boolean
+      phosphorus_atom:
+        calculated: true
+        column: element
+        description: Atom is phosphorus if element = 'p'.
+        expression: '{element} = ''p'''
+        type: boolean
+      sulfur_atom:
+        calculated: true
+        column: element
+        description: Atom is sulfur if element = 's'.
+        expression: '{element} = ''s'''
+        type: boolean
+      unconnected_atom:
+        calculated: true
+        column: atom_id
+        description: Atom that does not bond with other atoms (atom_id not in connected
+          table).
+        expression: '{atom_id} NOT IN (SELECT atom_id FROM connected)'
+        type: boolean
+    primary_key:
+    - atom_id
+    source:
+      schema: public
+      table: atom
+  bond:
+    fields:
+      bond_TR004_8_9:
+        calculated: true
+        column: bond_id
+        description: Bond with bond_id = 'TR004_8_9'.
+        expression: '{bond_id} = ''TR004_8_9'''
+        type: boolean
+      bond_id:
+        column: bond_id
+        type: string
+      bond_type:
+        column: bond_type
+        type: string
+      double_bond:
+        calculated: true
+        column: bond_type
+        description: Bond is a double bond if bond_type = '='.
+        expression: '{bond_type} = ''='''
+        type: boolean
+      molecule_id:
+        column: molecule_id
+        type: string
+      single_bond:
+        calculated: true
+        column: bond_type
+        description: Bond is a single bond if bond_type = '-'.
+        expression: '{bond_type} = ''-'''
+        type: boolean
+      triple_bond:
+        calculated: true
+        column: bond_type
+        description: Bond is a triple bond if bond_type = '#'.
+        expression: '{bond_type} = ''#'''
+        type: boolean
+    primary_key:
+    - bond_id
+    source:
+      schema: public
+      table: bond
+  connected:
+    fields:
+      atom_id:
+        column: atom_id
+        type: string
+      atom_id2:
+        column: atom_id2
+        type: string
+      bond_id:
+        column: bond_id
+        type: string
+    primary_key:
+    - atom_id
+    - atom_id2
+    source:
+      schema: public
+      table: connected
+  molecule:
+    fields:
+      carcinogenic_molecule:
+        calculated: true
+        column: label
+        description: Molecule is carcinogenic if label = '+'.
+        expression: '{label} = ''+'''
+        type: boolean
+      label:
+        column: label
+        type: string
+      molecule_TR000:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR000'.
+        expression: '{molecule_id} = ''TR000'''
+        type: boolean
+      molecule_TR004:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR004'.
+        expression: '{molecule_id} = ''TR004'''
+        type: boolean
+      molecule_TR008:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR008'.
+        expression: '{molecule_id} = ''TR008'''
+        type: boolean
+      molecule_TR009:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR009'.
+        expression: '{molecule_id} = ''TR009'''
+        type: boolean
+      molecule_TR010:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR010'.
+        expression: '{molecule_id} = ''TR010'''
+        type: boolean
+      molecule_TR060:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR060'.
+        expression: '{molecule_id} = ''TR060'''
+        type: boolean
+      molecule_TR206:
+        calculated: true
+        column: molecule_id
+        description: Molecule with molecule_id = 'TR206'.
+        expression: '{molecule_id} = ''TR206'''
+        type: boolean
+      molecule_id:
+        column: molecule_id
+        type: string
+      molecule_more_than_5_atoms:
+        calculated: true
+        column: molecule_id
+        description: Molecule consists of more than 5 atoms.
+        expression: (SELECT COUNT(*) FROM atom WHERE atom.molecule_id = {molecule_id})
+          > 5
+        type: boolean
+      non_carcinogenic_molecule:
+        calculated: true
+        column: label
+        description: Molecule is non-carcinogenic if label = '-'.
+        expression: '{label} = ''-'''
+        type: boolean
+    primary_key:
+    - molecule_id
+    source:
+      schema: public
+      table: molecule
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - molecule_id
+  from_model: atom
+  name: atom_molecule_id_to_molecule_molecule_id
+  to_fields:
+  - molecule_id
+  to_model: molecule
+- cardinality: many_to_one
+  from_fields:
+  - molecule_id
+  from_model: bond
+  name: bond_molecule_id_to_molecule_molecule_id
+  to_fields:
+  - molecule_id
+  to_model: molecule
+- cardinality: many_to_one
+  from_fields:
+  - atom_id
+  from_model: connected
+  name: connected_atom_id_to_atom_atom_id
+  to_fields:
+  - atom_id
+  to_model: atom
+- cardinality: many_to_one
+  from_fields:
+  - atom_id2
+  from_model: connected
+  name: connected_atom_id2_to_atom_atom_id
+  to_fields:
+  - atom_id
+  to_model: atom
+- cardinality: many_to_one
+  from_fields:
+  - bond_id
+  from_model: connected
+  name: connected_bond_id_to_bond_bond_id
+  to_fields:
+  - bond_id
+  to_model: bond
+schema_version: 1
+views: {}

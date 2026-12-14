@@ -1,0 +1,441 @@
+{
+ "metrics": [
+  {
+   "name": "away_team_wins",
+   "model": "match",
+   "description": "Number of matches where the away team won (away goals greater than home goals).",
+   "aggregation": "count",
+   "filters": [
+    {
+     "field": "away_team_goal",
+     "operator": "gt",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "name": "average_home_team_goal",
+   "model": "match",
+   "description": "Average number of goals scored by the home team per match.",
+   "expression": "SUM({home_team_goal}) * 1.0 / NULLIF(COUNT(DISTINCT {id}), 0)"
+  },
+  {
+   "name": "average_away_team_goal",
+   "model": "match",
+   "description": "Average number of goals scored by the away team per match.",
+   "expression": "SUM({away_team_goal}) * 1.0 / NULLIF(COUNT(DISTINCT {id}), 0)"
+  },
+  {
+   "name": "average_overall_rating",
+   "model": "player_attributes",
+   "description": "Average overall rating of players.",
+   "aggregation": "avg",
+   "field": "overall_rating"
+  },
+  {
+   "name": "average_finishing",
+   "model": "player_attributes",
+   "description": "Average finishing score of players.",
+   "aggregation": "avg",
+   "field": "finishing"
+  },
+  {
+   "name": "average_ball_control",
+   "model": "player_attributes",
+   "description": "Average ball control score of players.",
+   "aggregation": "avg",
+   "field": "ball_control"
+  },
+  {
+   "name": "average_long_shots",
+   "model": "player_attributes",
+   "description": "Average number of long shots per player.",
+   "expression": "SUM({long_shots}) * 1.0 / NULLIF(COUNT({player_fifa_api_id}), 0)"
+  },
+  {
+   "name": "average_buildupplaypassing",
+   "model": "team_attributes",
+   "description": "Average build-up play passing score across teams.",
+   "aggregation": "avg",
+   "field": "buildupplaypassing"
+  },
+  {
+   "name": "max_height",
+   "model": "player",
+   "description": "Maximum height among players.",
+   "aggregation": "max",
+   "field": "height"
+  },
+  {
+   "name": "min_height",
+   "model": "player",
+   "description": "Minimum height among players.",
+   "aggregation": "min",
+   "field": "height"
+  },
+  {
+   "name": "max_weight",
+   "model": "player",
+   "description": "Maximum weight among players.",
+   "aggregation": "max",
+   "field": "weight"
+  },
+  {
+   "name": "max_crossing",
+   "model": "player_attributes",
+   "description": "Maximum crossing score among players.",
+   "aggregation": "max",
+   "field": "crossing"
+  },
+  {
+   "name": "max_overall_rating",
+   "model": "player_attributes",
+   "description": "Maximum overall rating among players.",
+   "aggregation": "max",
+   "field": "overall_rating"
+  },
+  {
+   "name": "total_goals",
+   "model": "match",
+   "description": "Total goals scored in matches (home plus away).",
+   "expression": "SUM({home_team_goal} + {away_team_goal})"
+  },
+  {
+   "name": "match_count",
+   "model": "match",
+   "description": "Number of matches.",
+   "aggregation": "count"
+  },
+  {
+   "name": "league_match_count",
+   "model": "match",
+   "description": "Number of matches per league.",
+   "aggregation": "count",
+   "field": "league_id"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "scotland_premier_league",
+   "model": "league",
+   "description": "League named 'Scotland Premier League'.",
+   "type": "boolean",
+   "expression": "{name} = 'Scotland Premier League'"
+  },
+  {
+   "name": "season_2009_2010",
+   "model": "match",
+   "description": "Match in the 2009/2010 season.",
+   "type": "boolean",
+   "expression": "{season} = '2009/2010'"
+  },
+  {
+   "name": "season_2015_2016",
+   "model": "match",
+   "description": "Match in the 2015/2016 season.",
+   "type": "boolean",
+   "expression": "{season} = '2015/2016'"
+  },
+  {
+   "name": "season_2008_2009",
+   "model": "match",
+   "description": "Match in the 2008/2009 season.",
+   "type": "boolean",
+   "expression": "{season} = '2008/2009'"
+  },
+  {
+   "name": "season_2010_2011",
+   "model": "match",
+   "description": "Match in the 2010/2011 season.",
+   "type": "boolean",
+   "expression": "{season} = '2010/2011'"
+  },
+  {
+   "name": "belgium_jupiler_league",
+   "model": "league",
+   "description": "League named 'Belgium Jupiler League'.",
+   "type": "boolean",
+   "expression": "{name} = 'Belgium Jupiler League'"
+  },
+  {
+   "name": "poland_league",
+   "model": "league",
+   "description": "League named 'Poland'.",
+   "type": "boolean",
+   "expression": "{name} = 'Poland'"
+  },
+  {
+   "name": "preferred_foot_left",
+   "model": "player_attributes",
+   "description": "Player prefers left foot.",
+   "type": "boolean",
+   "expression": "{preferred_foot} = 'left'"
+  },
+  {
+   "name": "defensive_work_rate_high",
+   "model": "player_attributes",
+   "description": "Player has high defensive work rate.",
+   "type": "boolean",
+   "expression": "{defensive_work_rate} = 'high'"
+  },
+  {
+   "name": "attacking_work_rate_high",
+   "model": "player_attributes",
+   "description": "Player has high attacking work rate.",
+   "type": "boolean",
+   "expression": "{attacking_work_rate} = 'high'"
+  },
+  {
+   "name": "chance_creation_passing_safe",
+   "model": "team_attributes",
+   "description": "Team has safe chance creation passing class.",
+   "type": "boolean",
+   "expression": "{chancecreationpassingclass} = 'Safe'"
+  },
+  {
+   "name": "sprint_speed_ge_97",
+   "model": "player_attributes",
+   "description": "Player sprint speed is at least 97.",
+   "type": "boolean",
+   "expression": "{sprint_speed} >= 97"
+  },
+  {
+   "name": "volleys_gt_70",
+   "model": "player_attributes",
+   "description": "Player volley score is over 70.",
+   "type": "boolean",
+   "expression": "{volleys} > 70"
+  },
+  {
+   "name": "dribbling_gt_70",
+   "model": "player_attributes",
+   "description": "Player dribbling score is over 70.",
+   "type": "boolean",
+   "expression": "{dribbling} > 70"
+  },
+  {
+   "name": "overall_rating_77",
+   "model": "player_attributes",
+   "description": "Player overall rating is 77.",
+   "type": "boolean",
+   "expression": "{overall_rating} = 77"
+  },
+  {
+   "name": "buildupplayspeed_between_50_60",
+   "model": "team_attributes",
+   "description": "Team build-up play speed is between 50 and 60 (exclusive).",
+   "type": "boolean",
+   "expression": "{buildupplayspeed} > 50 AND {buildupplayspeed} < 60"
+  },
+  {
+   "name": "birth_year_1986_before",
+   "model": "player",
+   "description": "Player born before the year 1986.",
+   "type": "boolean",
+   "expression": "strftime('%Y', {birthday}) < '1986'"
+  },
+  {
+   "name": "birth_year_between_1987_1992",
+   "model": "player",
+   "description": "Player born between 1987 and 1992 inclusive.",
+   "type": "boolean",
+   "expression": "strftime('%Y', {birthday}) BETWEEN '1987' AND '1992'"
+  },
+  {
+   "name": "birth_year_1970_month_10",
+   "model": "player",
+   "description": "Player born in October 1970.",
+   "type": "boolean",
+   "expression": "strftime('%Y-%m', {birthday}) = '1970-10'"
+  },
+  {
+   "name": "birthday_after_1990",
+   "model": "player",
+   "description": "Player born after 1990.",
+   "type": "boolean",
+   "expression": "{birthday} > '1990'"
+  },
+  {
+   "name": "player_name_aaron_prefix",
+   "model": "player",
+   "description": "Player name starts with 'Aaron'.",
+   "type": "boolean",
+   "expression": "{player_name} LIKE 'Aaron%'"
+  },
+  {
+   "name": "player_name_marko_arnautovic",
+   "model": "player",
+   "description": "Player named Marko Arnautovic.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Marko Arnautovic'"
+  },
+  {
+   "name": "player_name_landon_donovan",
+   "model": "player",
+   "description": "Player named Landon Donovan.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Landon Donovan'"
+  },
+  {
+   "name": "player_name_jordan_bowery",
+   "model": "player",
+   "description": "Player named Jordan Bowery.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Jordan Bowery'"
+  },
+  {
+   "name": "player_name_pietro_marino",
+   "model": "player",
+   "description": "Player named Pietro Marino.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Pietro Marino'"
+  },
+  {
+   "name": "player_name_aaron_mooy",
+   "model": "player",
+   "description": "Player named Aaron Mooy.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Aaron Mooy'"
+  },
+  {
+   "name": "player_name_francesco_migliore",
+   "model": "player",
+   "description": "Player named Francesco Migliore.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Francesco Migliore'"
+  },
+  {
+   "name": "player_name_kevin_constant",
+   "model": "player",
+   "description": "Player named Kevin Constant.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Kevin Constant'"
+  },
+  {
+   "name": "player_name_abdou_diallo",
+   "model": "player",
+   "description": "Player named Abdou Diallo.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Abdou Diallo'"
+  },
+  {
+   "name": "player_name_aaron_appindangoye",
+   "model": "player",
+   "description": "Player named Aaron Appindangoye.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Aaron Appindangoye'"
+  },
+  {
+   "name": "player_name_ariel_borysiuk",
+   "model": "player",
+   "description": "Player named Ariel Borysiuk.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Ariel Borysiuk'"
+  },
+  {
+   "name": "player_name_paulin_puel",
+   "model": "player",
+   "description": "Player named Paulin Puel.",
+   "type": "boolean",
+   "expression": "{player_name} = 'Paulin Puel'"
+  },
+  {
+   "name": "team_long_name_fc_lorient",
+   "model": "team",
+   "description": "Team with long name 'FC Lorient'.",
+   "type": "boolean",
+   "expression": "{team_long_name} = 'FC Lorient'"
+  },
+  {
+   "name": "team_long_name_hannover_96",
+   "model": "team",
+   "description": "Team with long name 'Hannover 96'.",
+   "type": "boolean",
+   "expression": "{team_long_name} = 'Hannover 96'"
+  },
+  {
+   "name": "team_long_name_ksv_cercle_brugge",
+   "model": "team",
+   "description": "Team with long name 'KSV Cercle Brugge'.",
+   "type": "boolean",
+   "expression": "{team_long_name} = 'KSV Cercle Brugge'"
+  },
+  {
+   "name": "date_2008_09_24",
+   "model": "match",
+   "description": "Match on September 24, 2008.",
+   "type": "boolean",
+   "expression": "{date} LIKE '2008-09-24%'"
+  },
+  {
+   "name": "date_2016_06_23",
+   "model": "player_attributes",
+   "description": "Player attributes recorded on 2016-06-23.",
+   "type": "boolean",
+   "expression": "{date} LIKE '2016-06-23%'"
+  },
+  {
+   "name": "date_2016_02_04",
+   "model": "player_attributes",
+   "description": "Player attributes recorded on 2016-02-04.",
+   "type": "boolean",
+   "expression": "{date} LIKE '2016-02-04%'"
+  },
+  {
+   "name": "date_2015_05_01",
+   "model": "player_attributes",
+   "description": "Player attributes recorded on 2015-05-01.",
+   "type": "boolean",
+   "expression": "{date} LIKE '2015-05-01%'"
+  },
+  {
+   "name": "date_2010_02_22",
+   "model": "team_attributes",
+   "description": "Team attributes recorded on 2010-02-22.",
+   "type": "boolean",
+   "expression": "{date} LIKE '2010-02-22%'"
+  },
+  {
+   "name": "date_2015_09_10",
+   "model": "team_attributes",
+   "description": "Team attributes recorded on 2015-09-10.",
+   "type": "boolean",
+   "expression": "{date} LIKE '2015-09-10%'"
+  },
+  {
+   "name": "date_april_2009",
+   "model": "match",
+   "description": "Match in April 2009.",
+   "type": "boolean",
+   "expression": "SUBSTR({date}, 1, 7) = '2009-04'"
+  },
+  {
+   "name": "date_year_2011",
+   "model": "player_attributes",
+   "description": "Player attributes recorded in year 2011.",
+   "type": "boolean",
+   "expression": "strftime('%Y', {date}) = '2011'"
+  },
+  {
+   "name": "date_year_2012",
+   "model": "team_attributes",
+   "description": "Team attributes recorded in year 2012.",
+   "type": "boolean",
+   "expression": "strftime('%Y', {date}) = '2012'"
+  },
+  {
+   "name": "date_between_2013_2015",
+   "model": "player_attributes",
+   "description": "Player attributes recorded between 2013 and 2015 inclusive.",
+   "type": "boolean",
+   "expression": "strftime('%Y', {date}) BETWEEN '2013' AND '2015'"
+  },
+  {
+   "name": "date_between_2007_02_22_and_2016_04_21",
+   "model": "player_attributes",
+   "description": "Player attributes recorded between 2007-02-22 and 2016-04-21 inclusive.",
+   "type": "boolean",
+   "expression": "SUBSTR({date}, 1, 10) BETWEEN '2007-02-22' AND '2016-04-21'"
+  }
+ ]
+}

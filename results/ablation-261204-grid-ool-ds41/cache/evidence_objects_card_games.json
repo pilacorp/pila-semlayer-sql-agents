@@ -1,0 +1,372 @@
+{
+ "metrics": [
+  {
+   "name": "percentage_story_spotlight_french",
+   "model": "cards",
+   "description": "Percentage of French Story Spotlight cards among all Story Spotlight cards",
+   "expression": "COUNT(CASE WHEN {language} = 'French' AND {isstoryspotlight} = 1 THEN {id} END) * 100.0 / NULLIF(COUNT(CASE WHEN {isstoryspotlight} = 1 THEN {id} END), 0)"
+  },
+  {
+   "name": "percentage_no_content_warning_commander_legal",
+   "model": "cards",
+   "description": "Percentage of cards without content warning among commander-legal cards",
+   "expression": "COUNT(CASE WHEN {hascontentwarning} = 0 THEN {id} END) * 100.0 / NULLIF(COUNT({id}), 0)",
+   "filters": [
+    {
+     "field": "format",
+     "operator": "eq",
+     "value": "commander"
+    },
+    {
+     "field": "status",
+     "operator": "eq",
+     "value": "legal"
+    }
+   ]
+  },
+  {
+   "name": "percentage_french_unknown_power",
+   "model": "cards",
+   "description": "Percentage of French cards among cards with unknown power",
+   "expression": "COUNT(CASE WHEN {language} = 'French' AND ({power} IS NULL OR {power} = '*') THEN {id} END) * 100.0 / NULLIF(COUNT(CASE WHEN {power} IS NULL OR {power} = '*' THEN {id} END), 0)"
+  },
+  {
+   "name": "percentage_incredibly_powerful_coldsnap",
+   "model": "cards",
+   "description": "Percentage of incredibly powerful cards (foil and non-foil IDs present) in Coldsnap set",
+   "expression": "SUM(CASE WHEN {cardkingdomfoilid} IS NOT NULL AND {cardkingdomid} IS NOT NULL THEN 1 ELSE 0 END) * 100.0 / NULLIF(SUM(CASE WHEN {name} = 'Coldsnap' THEN 1 ELSE 0 END), 0)"
+  },
+  {
+   "name": "percentage_chinese_simplified",
+   "model": "foreign_data",
+   "description": "Percentage of Chinese Simplified language entries",
+   "expression": "SUM(CASE WHEN {language} = 'Chinese Simplified' THEN {id} ELSE 0 END) * 100.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "percentage_story_spotlight_no_textbox",
+   "model": "cards",
+   "description": "Percentage of Story Spotlight cards that do not have a text box",
+   "expression": "SUM(CASE WHEN {isstoryspotlight} = 1 AND {istextless} = 0 THEN 1 ELSE 0 END) * 100.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "percentage_converted_mana_cost_7_coldsnap",
+   "model": "cards",
+   "description": "Percentage of Coldsnap cards with converted mana cost 7",
+   "expression": "SUM(CASE WHEN {convertedmanacost} = 7 THEN 1 ELSE 0 END) * 100.0 / NULLIF(SUM({convertedmanacost}), 0)"
+  },
+  {
+   "name": "max_banned_count",
+   "model": "legalities",
+   "description": "Maximum number of banned statuses per format",
+   "expression": "MAX(COUNT(CASE WHEN {status} = 'Banned' THEN 1 END))"
+  },
+  {
+   "name": "percentage_borderless",
+   "model": "cards",
+   "description": "Percentage of borderless cards",
+   "expression": "COUNT(CASE WHEN {bordercolor} = 'borderless' THEN {id} END) * 100.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "percentage_textless_normal_layout",
+   "model": "cards",
+   "description": "Percentage of textless cards with normal layout among all textless cards",
+   "expression": "COUNT(CASE WHEN {istextless} = 1 AND {layout} = 'normal' THEN {id} END) * 100.0 / NULLIF(COUNT(CASE WHEN {istextless} = 1 THEN {id} END), 0)"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "story_spotlight_card",
+   "model": "cards",
+   "description": "Card that is a Story Spotlight",
+   "type": "boolean",
+   "expression": "{isstoryspotlight} = 1"
+  },
+  {
+   "name": "french_language",
+   "model": "foreign_data",
+   "description": "French language",
+   "type": "boolean",
+   "expression": "{language} = 'French'"
+  },
+  {
+   "name": "no_content_warning",
+   "model": "cards",
+   "description": "Card does not have a content warning",
+   "type": "boolean",
+   "expression": "{hascontentwarning} = 0"
+  },
+  {
+   "name": "unknown_power",
+   "model": "cards",
+   "description": "Card has unknown power (null or '*')",
+   "type": "boolean",
+   "expression": "{power} IS NULL OR {power} = '*'"
+  },
+  {
+   "name": "coldsnap_set",
+   "model": "sets",
+   "description": "Card set Coldsnap",
+   "type": "boolean",
+   "expression": "{name} = 'Coldsnap'"
+  },
+  {
+   "name": "artist_jeremy_jarvis_aaron_miller_chippy",
+   "model": "cards",
+   "description": "Artist is Jeremy Jarvis, Aaron Miller, or Chippy",
+   "type": "boolean",
+   "expression": "{artist} IN ('Jeremy Jarvis', 'Aaron Miller', 'Chippy')"
+  },
+  {
+   "name": "incredibly_powerful_foil",
+   "model": "cards",
+   "description": "Card is incredibly powerful (has both cardKingdomFoilId and cardKingdomId)",
+   "type": "boolean",
+   "expression": "{cardkingdomfoilid} IS NOT NULL AND {cardkingdomid} IS NOT NULL"
+  },
+  {
+   "name": "hour_of_devastation_set",
+   "model": "sets",
+   "description": "Set Hour of Devastation",
+   "type": "boolean",
+   "expression": "{name} = 'Hour of Devastation'"
+  },
+  {
+   "name": "legal_card",
+   "model": "legalities",
+   "description": "Card is legal in a format",
+   "type": "boolean",
+   "expression": "{status} = 'Legal'"
+  },
+  {
+   "name": "mythic_rarity",
+   "model": "cards",
+   "description": "Card has mythic rarity",
+   "type": "boolean",
+   "expression": "{rarity} = 'mythic'"
+  },
+  {
+   "name": "banned_card",
+   "model": "legalities",
+   "description": "Card is banned in a format",
+   "type": "boolean",
+   "expression": "{status} = 'Banned'"
+  },
+  {
+   "name": "gladiator_format",
+   "model": "legalities",
+   "description": "Format is gladiator",
+   "type": "boolean",
+   "expression": "{format} = 'gladiator'"
+  },
+  {
+   "name": "artifact_type",
+   "model": "cards",
+   "description": "Card has Artifact type",
+   "type": "boolean",
+   "expression": "{types} = 'Artifact'"
+  },
+  {
+   "name": "no_multiple_faces",
+   "model": "cards",
+   "description": "Card does not have multiple faces (side is null)",
+   "type": "boolean",
+   "expression": "{side} IS NULL"
+  },
+  {
+   "name": "vintage_format",
+   "model": "legalities",
+   "description": "Format is vintage",
+   "type": "boolean",
+   "expression": "{format} = 'vintage'"
+  },
+  {
+   "name": "commander_format",
+   "model": "legalities",
+   "description": "Format is commander",
+   "type": "boolean",
+   "expression": "{format} = 'commander'"
+  },
+  {
+   "name": "legal_for_commander",
+   "model": "legalities",
+   "description": "Card is legal in commander format",
+   "type": "boolean",
+   "expression": "{format} = 'commander' AND {status} = 'Legal'"
+  },
+  {
+   "name": "promotional_printing",
+   "model": "cards",
+   "description": "Card is a promotional printing",
+   "type": "boolean",
+   "expression": "{ispromo} = 1"
+  },
+  {
+   "name": "chinese_simplified_language",
+   "model": "foreign_data",
+   "description": "Chinese Simplified language",
+   "type": "boolean",
+   "expression": "{language} = 'Chinese Simplified'"
+  },
+  {
+   "name": "artifact_original_type",
+   "model": "cards",
+   "description": "Card original type is Artifact",
+   "type": "boolean",
+   "expression": "{originaltype} = 'Artifact'"
+  },
+  {
+   "name": "black_color",
+   "model": "cards",
+   "description": "Card color is black",
+   "type": "boolean",
+   "expression": "{colors} = 'B'"
+  },
+  {
+   "name": "foreign_language",
+   "model": "foreign_data",
+   "description": "Card is in a foreign language",
+   "type": "boolean",
+   "expression": "{language} IS NOT NULL"
+  },
+  {
+   "name": "story_spotlight_no_textbox",
+   "model": "cards",
+   "description": "Story Spotlight card that does not have a text box",
+   "type": "boolean",
+   "expression": "{isstoryspotlight} = 1 AND {istextless} = 0"
+  },
+  {
+   "name": "contains_triggered_ability",
+   "model": "cards",
+   "description": "Card text contains 'triggered ability'",
+   "type": "boolean",
+   "expression": "{text} LIKE '%triggered ability%'"
+  },
+  {
+   "name": "black_border_color",
+   "model": "cards",
+   "description": "Card border color is black",
+   "type": "boolean",
+   "expression": "{bordercolor} = 'black'"
+  },
+  {
+   "name": "italian_language",
+   "model": "foreign_data",
+   "description": "Italian language",
+   "type": "boolean",
+   "expression": "{language} = 'Italian'"
+  },
+  {
+   "name": "ancestors_chosen_card",
+   "model": "cards",
+   "description": "Card named Ancestor's Chosen",
+   "type": "boolean",
+   "expression": "{name} = 'Ancestor''s Chosen'"
+  },
+  {
+   "name": "korean_language",
+   "model": "foreign_data",
+   "description": "Korean language",
+   "type": "boolean",
+   "expression": "{language} = 'Korean'"
+  },
+  {
+   "name": "angel_of_mercy_card",
+   "model": "cards",
+   "description": "Card named Angel of Mercy",
+   "type": "boolean",
+   "expression": "{name} = 'Angel of Mercy'"
+  },
+  {
+   "name": "available_on_mtgo",
+   "model": "sets",
+   "description": "Set is available on Magic: The Gathering Online",
+   "type": "boolean",
+   "expression": "{mtgocode} IS NOT NULL"
+  },
+  {
+   "name": "adarkar_valkyrie_card",
+   "model": "cards",
+   "description": "Card named Adarkar Valkyrie",
+   "type": "boolean",
+   "expression": "{name} = 'Adarkar Valkyrie'"
+  },
+  {
+   "name": "foreign_only",
+   "model": "sets",
+   "description": "Set is only available outside the United States",
+   "type": "boolean",
+   "expression": "{isforeignonly} = 1"
+  },
+  {
+   "name": "converted_mana_cost_gt_5",
+   "model": "cards",
+   "description": "Converted mana cost higher than 5",
+   "type": "boolean",
+   "expression": "{convertedmanacost} > 5"
+  },
+  {
+   "name": "converted_mana_cost_7",
+   "model": "cards",
+   "description": "Converted mana cost of 7",
+   "type": "boolean",
+   "expression": "{convertedmanacost} = 7"
+  },
+  {
+   "name": "play_format",
+   "model": "legalities",
+   "description": "Play format",
+   "type": "string",
+   "expression": "{format}"
+  },
+  {
+   "name": "no_japanese_translation",
+   "model": "set_translations",
+   "description": "Set does not have Japanese translation",
+   "type": "boolean",
+   "expression": "{language} NOT LIKE '%Japanese%'"
+  },
+  {
+   "name": "has_korean_translation",
+   "model": "set_translations",
+   "description": "Set has Korean translation",
+   "type": "boolean",
+   "expression": "{language} = 'Korean'"
+  },
+  {
+   "name": "frame_style",
+   "model": "cards",
+   "description": "Frame style",
+   "type": "string",
+   "expression": "{frameversion}"
+  },
+  {
+   "name": "allen_williams_artist",
+   "model": "cards",
+   "description": "Card artist is Allen Williams",
+   "type": "boolean",
+   "expression": "{artist} = 'Allen Williams'"
+  },
+  {
+   "name": "borderless",
+   "model": "cards",
+   "description": "Card is borderless",
+   "type": "boolean",
+   "expression": "{bordercolor} = 'borderless'"
+  },
+  {
+   "name": "textless",
+   "model": "cards",
+   "description": "Card does not have a text box",
+   "type": "boolean",
+   "expression": "{istextless} = 1"
+  },
+  {
+   "name": "a_pedra_fellwar_card",
+   "model": "cards",
+   "description": "Card named A Pedra Fellwar",
+   "type": "boolean",
+   "expression": "{name} = 'A Pedra Fellwar'"
+  }
+ ]
+}

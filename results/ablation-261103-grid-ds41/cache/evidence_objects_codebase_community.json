@@ -1,0 +1,160 @@
+{
+ "metrics": [
+  {
+   "name": "average_score",
+   "model": "posts",
+   "description": "Average score of posts",
+   "aggregation": "avg",
+   "field": "score"
+  },
+  {
+   "name": "average_view_count",
+   "model": "posts",
+   "description": "Average view count of posts",
+   "aggregation": "avg",
+   "field": "viewcount"
+  },
+  {
+   "name": "first_vote_date",
+   "model": "votes",
+   "description": "Earliest vote creation date",
+   "aggregation": "min",
+   "field": "creationdate"
+  },
+  {
+   "name": "first_badge_date",
+   "model": "badges",
+   "description": "Earliest badge date",
+   "aggregation": "min",
+   "field": "date"
+  },
+  {
+   "name": "max_view_count",
+   "model": "posts",
+   "description": "Maximum view count of posts",
+   "aggregation": "max",
+   "field": "viewcount"
+  },
+  {
+   "name": "latest_comment_date",
+   "model": "comments",
+   "description": "Most recent comment creation date",
+   "aggregation": "max",
+   "field": "creationdate"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "elder_user",
+   "model": "users",
+   "description": "User age greater than 65",
+   "type": "boolean",
+   "expression": "{age} > 65"
+  },
+  {
+   "name": "high_score_post",
+   "model": "posts",
+   "description": "Post score greater than or equal to 20",
+   "type": "boolean",
+   "expression": "{score} >= 20"
+  },
+  {
+   "name": "user_3025",
+   "model": "users",
+   "description": "User with id 3025",
+   "type": "boolean",
+   "expression": "{id} = 3025"
+  },
+  {
+   "name": "comment_at_specific_time",
+   "model": "comments",
+   "description": "Comment created at 2014/4/23 20:29:39.0",
+   "type": "boolean",
+   "expression": "{creationdate} = '2014/4/23 20:29:39.0'"
+  },
+  {
+   "name": "vote_6347",
+   "model": "votes",
+   "description": "Vote with id 6347",
+   "type": "boolean",
+   "expression": "{id} = 6347"
+  },
+  {
+   "name": "score_17_post",
+   "model": "posts",
+   "description": "Post with score 17",
+   "type": "boolean",
+   "expression": "{score} = 17"
+  },
+  {
+   "name": "humor_tagged_post",
+   "model": "posts",
+   "description": "Post tagged with humor",
+   "type": "boolean",
+   "expression": "{tags} LIKE '%<humor>%'"
+  },
+  {
+   "name": "no_comments_post",
+   "model": "posts",
+   "description": "Post with zero comments",
+   "type": "boolean",
+   "expression": "{commentcount} = 0"
+  },
+  {
+   "name": "chl_user",
+   "model": "users",
+   "description": "User with display name 'chl'",
+   "type": "boolean",
+   "expression": "{displayname} = 'chl'"
+  },
+  {
+   "name": "favorite_count_4_or_more",
+   "model": "posts",
+   "description": "Post with favorite count >= 4",
+   "type": "boolean",
+   "expression": "{favoritecount} >= 4"
+  },
+  {
+   "name": "uk_location",
+   "model": "users",
+   "description": "User located in United Kingdom",
+   "type": "boolean",
+   "expression": "{location} = 'United Kingdom'"
+  },
+  {
+   "name": "harvey_motulsky_user",
+   "model": "users",
+   "description": "User with display name 'Harvey Motulsky'",
+   "type": "boolean",
+   "expression": "{displayname} = 'Harvey Motulsky'"
+  },
+  {
+   "name": "computer_game_datasets_post",
+   "model": "posts",
+   "description": "Post with text 'Computer Game Datasets'",
+   "type": "boolean",
+   "expression": "{body} = 'Computer Game Datasets'"
+  },
+  {
+   "name": "sample_tag",
+   "model": "tags",
+   "description": "Tag named 'sample'",
+   "type": "boolean",
+   "expression": "{tagname} = 'sample'"
+  },
+  {
+   "name": "fine_you_win_comment",
+   "model": "comments",
+   "description": "Comment with text 'fine, you win :)'",
+   "type": "boolean",
+   "expression": "{text} = 'fine, you win :)'"
+  },
+  {
+   "name": "one_comment_post",
+   "model": "posts",
+   "description": "Post with exactly 1 comment",
+   "type": "boolean",
+   "expression": "{commentcount} = 1"
+  }
+ ]
+}

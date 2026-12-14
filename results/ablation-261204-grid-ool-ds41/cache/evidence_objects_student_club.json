@@ -1,0 +1,113 @@
+{
+ "metrics": [
+  {
+   "name": "spend_to_budget_ratio",
+   "model": "budget",
+   "description": "Ratio of spent to budget amount",
+   "expression": "SUM({spent}) * 1.0 / NULLIF(SUM({amount}), 0)"
+  },
+  {
+   "name": "yearly_kickoff_amount_share",
+   "model": "budget",
+   "description": "Share of budget amount for Yearly Kickoff event relative to total budget amount",
+   "expression": "SUM(CASE WHEN {link_to_event} = 'Yearly Kickoff' THEN {amount} ELSE 0 END) * 1.0 / NULLIF(SUM({amount}), 0)"
+  },
+  {
+   "name": "yearly_kickoff_cost_share",
+   "model": "expense",
+   "description": "Percentage of total expense cost attributable to Yearly Kickoff event",
+   "expression": "SUM(CASE WHEN {link_to_event} = 'Yearly Kickoff' THEN {cost} ELSE 0 END) * 100.0 / NULLIF(SUM({cost}), 0)"
+  },
+  {
+   "name": "spent_difference_2019_2020",
+   "model": "budget",
+   "description": "Difference in total spent between 2019 and 2020 events",
+   "expression": "SUM(CASE WHEN YEAR({event_date}) = 2019 THEN {spent} ELSE 0 END) - SUM(CASE WHEN YEAR({event_date}) = 2020 THEN {spent} ELSE 0 END)"
+  },
+  {
+   "name": "members_with_50_amount_percentage",
+   "model": "income",
+   "description": "Percentage of income records with amount equal to 50 among all members",
+   "expression": "COUNT(CASE WHEN {amount} = 50 THEN 1 END) * 100.0 / NULLIF(COUNT({link_to_member}), 0)"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "full_name",
+   "model": "member",
+   "description": "Full name of a member combining first and last name",
+   "type": "string",
+   "expression": "{first_name} || ' ' || {last_name}"
+  },
+  {
+   "name": "expense_month",
+   "model": "expense",
+   "description": "Month extracted from expense date",
+   "type": "number",
+   "expression": "CAST(SUBSTR({expense_date}, 5, 2) AS INTEGER)"
+  },
+  {
+   "name": "event_year",
+   "model": "event",
+   "description": "Year extracted from event date",
+   "type": "number",
+   "expression": "CAST(SUBSTR({event_date}, 1, 4) AS INTEGER)"
+  },
+  {
+   "name": "advertisement_budget",
+   "model": "budget",
+   "description": "Budget category is Advertisement",
+   "type": "boolean",
+   "expression": "{category} = 'Advertisement'"
+  },
+  {
+   "name": "meeting_event",
+   "model": "event",
+   "description": "Event type is Meeting",
+   "type": "boolean",
+   "expression": "{type} = 'Meeting'"
+  },
+  {
+   "name": "approved_expense",
+   "model": "expense",
+   "description": "Expense is approved",
+   "type": "boolean",
+   "expression": "{approved} = 'True'"
+  },
+  {
+   "name": "closed_event",
+   "model": "event",
+   "description": "Event status is Closed",
+   "type": "boolean",
+   "expression": "{status} = 'Closed'"
+  },
+  {
+   "name": "game_event",
+   "model": "event",
+   "description": "Event type is Game",
+   "type": "boolean",
+   "expression": "{type} = 'Game'"
+  },
+  {
+   "name": "guest_speaker_event",
+   "model": "event",
+   "description": "Event type is Guest Speaker",
+   "type": "boolean",
+   "expression": "{type} = 'Guest Speaker'"
+  },
+  {
+   "name": "zero_budget_spent",
+   "model": "budget",
+   "description": "Budget spent is zero",
+   "type": "boolean",
+   "expression": "{spent} = 0"
+  },
+  {
+   "name": "medium_tshirt_member",
+   "model": "member",
+   "description": "Member with position Member and t-shirt size Medium",
+   "type": "boolean",
+   "expression": "{position} = 'Member' AND {t_shirt_size} = 'Medium'"
+  }
+ ]
+}

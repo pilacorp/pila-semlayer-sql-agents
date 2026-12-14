@@ -1,0 +1,343 @@
+{
+ "metrics": [
+  {
+   "name": "percentage_fastest_lap_speed_change",
+   "model": "results",
+   "description": "Percentage change in fastest lap speed between race 853 and race 854",
+   "expression": "(MAX(CASE WHEN {raceid} = 853 THEN {fastestlapspeed} END) - MAX(CASE WHEN {raceid} = 854 THEN {fastestlapspeed} END)) * 100.0 / NULLIF(MAX(CASE WHEN {raceid} = 853 THEN {fastestlapspeed} END), 0)"
+  },
+  {
+   "name": "hamilton_win_percentage",
+   "model": "results",
+   "description": "Percentage of Hamilton's races where he finished position > 1",
+   "expression": "COUNT(CASE WHEN {position} > 1 THEN {raceid} END) * 100.0 / NULLIF(COUNT({raceid}), 0)",
+   "filters": [
+    {
+     "field": "driverid",
+     "operator": "in",
+     "value": "SELECT driverid FROM drivers WHERE surname = 'Hamilton'"
+    }
+   ]
+  },
+  {
+   "name": "percentage_faster_than_champion",
+   "model": "results",
+   "description": "How much faster a driver is compared to the champion, as a percentage",
+   "expression": "(({milliseconds} - champion_time) * 100.0) / NULLIF(last_driver_time, 0)"
+  },
+  {
+   "name": "race_completion_percentage_2007_2009",
+   "model": "results",
+   "description": "Percentage of race entries completed (time not null) from 2007 to 2009",
+   "expression": "COUNT(CASE WHEN {time} IS NOT NULL THEN {driverid} END) * 100.0 / NULLIF(COUNT({driverid}), 0)",
+   "filters": [
+    {
+     "field": "raceid",
+     "operator": "in",
+     "value": "SELECT raceid FROM races WHERE year BETWEEN 2007 AND 2009"
+    }
+   ]
+  },
+  {
+   "name": "percentage_drivers_born_before_1985_with_laps_gt_50",
+   "model": "results",
+   "description": "Percentage of drivers born before 1985 who completed more than 50 laps, among drivers in races from 2000 to 2005",
+   "expression": "COUNT(CASE WHEN YEAR(dob) < 1985 AND {laps} > 50 THEN {driverid} END) * 100.0 / NULLIF(COUNT({driverid}), 0)",
+   "filters": [
+    {
+     "field": "raceid",
+     "operator": "in",
+     "value": "SELECT raceid FROM races WHERE year BETWEEN 2000 AND 2005"
+    }
+   ]
+  },
+  {
+   "name": "percentage_races_in_germany_for_european_gp",
+   "model": "races",
+   "description": "Percentage of European Grand Prix races held in Germany",
+   "expression": "COUNT(CASE WHEN {circuitid} IN (SELECT circuitid FROM circuits WHERE country = 'Germany') THEN {raceid} END) * 100.0 / NULLIF(COUNT({raceid}), 0)",
+   "filters": [
+    {
+     "field": "name",
+     "operator": "eq",
+     "value": "European Grand Prix"
+    }
+   ]
+  },
+  {
+   "name": "average_fastest_lap_speed",
+   "model": "results",
+   "description": "Average fastest lap speed",
+   "aggregation": "avg",
+   "field": "fastestlapspeed"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "paul_di_resta",
+   "model": "drivers",
+   "description": "Driver Paul di Resta",
+   "type": "boolean",
+   "expression": "{forename} = 'Paul' AND {surname} = 'di Resta'"
+  },
+  {
+   "name": "race_number",
+   "model": "results",
+   "description": "Race identifier",
+   "type": "number",
+   "expression": "{raceid}"
+  },
+  {
+   "name": "since_2010",
+   "model": "races",
+   "description": "Year 2010 or later",
+   "type": "boolean",
+   "expression": "{year} >= 2010"
+  },
+  {
+   "name": "from_2007_to_2009",
+   "model": "races",
+   "description": "Year between 2007 and 2009 inclusive",
+   "type": "boolean",
+   "expression": "{year} BETWEEN 2007 AND 2009"
+  },
+  {
+   "name": "finished_the_game",
+   "model": "results",
+   "description": "Driver finished the race (time is not null)",
+   "type": "boolean",
+   "expression": "{time} IS NOT NULL"
+  },
+  {
+   "name": "before_year_1975",
+   "model": "races",
+   "description": "Year before 1975",
+   "type": "boolean",
+   "expression": "{year} < 1975"
+  },
+  {
+   "name": "born_before_1985",
+   "model": "drivers",
+   "description": "Driver born before 1985",
+   "type": "boolean",
+   "expression": "YEAR({dob}) < 1985"
+  },
+  {
+   "name": "in_2000_to_2005",
+   "model": "races",
+   "description": "Year between 2000 and 2005 inclusive",
+   "type": "boolean",
+   "expression": "{year} BETWEEN 2000 AND 2005"
+  },
+  {
+   "name": "constructor_reference_name",
+   "model": "constructors",
+   "description": "Constructor reference name",
+   "type": "string",
+   "expression": "{constructorref}"
+  },
+  {
+   "name": "website",
+   "model": "constructors",
+   "description": "Constructor website URL",
+   "type": "string",
+   "expression": "{url}"
+  },
+  {
+   "name": "ranked_1st_in_3rd_qualifying",
+   "model": "qualifying",
+   "description": "Ranked 1st in the 3rd qualifying session",
+   "type": "boolean",
+   "expression": "{position} = 1"
+  },
+  {
+   "name": "year_2008",
+   "model": "races",
+   "description": "Year 2008",
+   "type": "boolean",
+   "expression": "{year} = 2008"
+  },
+  {
+   "name": "full_name_of_racer",
+   "model": "drivers",
+   "description": "Full name of the driver (forename and surname)",
+   "type": "string",
+   "expression": "{forename} || ' ' || {surname}"
+  },
+  {
+   "name": "shortest_lap_time",
+   "model": "laptimes",
+   "description": "Shortest lap time",
+   "type": "number",
+   "expression": "{milliseconds}"
+  },
+  {
+   "name": "lap_record",
+   "model": "laptimes",
+   "description": "Fastest lap time recorded",
+   "type": "number",
+   "expression": "{milliseconds}"
+  },
+  {
+   "name": "lap_time_0_0m_ss",
+   "model": "qualifying",
+   "description": "Lap time in format M:SS (e.g., 0:0M:SS)",
+   "type": "boolean",
+   "expression": "{q3} LIKE 'M:SS%'"
+  },
+  {
+   "name": "introduction_website_of_drivers",
+   "model": "drivers",
+   "description": "Driver introduction website URL",
+   "type": "string",
+   "expression": "{url}"
+  },
+  {
+   "name": "in_1983_07_16",
+   "model": "races",
+   "description": "Race date is 1983-07-16",
+   "type": "boolean",
+   "expression": "{date} = '1983-07-16'"
+  },
+  {
+   "name": "european_grand_prix",
+   "model": "races",
+   "description": "European Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'European Grand Prix'"
+  },
+  {
+   "name": "spanish_grand_prix",
+   "model": "races",
+   "description": "Spanish Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Spanish Grand Prix'"
+  },
+  {
+   "name": "lap_time_less_than_02_00",
+   "model": "laptimes",
+   "description": "Lap time less than 2 minutes (120 seconds)",
+   "type": "boolean",
+   "expression": "{milliseconds} < 120000"
+  },
+  {
+   "name": "born_in_1971",
+   "model": "drivers",
+   "description": "Driver born in 1971",
+   "type": "boolean",
+   "expression": "YEAR({dob}) = 1971"
+  },
+  {
+   "name": "has_fastest_lap_time",
+   "model": "results",
+   "description": "Driver has a fastest lap time recorded",
+   "type": "boolean",
+   "expression": "{fastestlaptime} IS NOT NULL"
+  },
+  {
+   "name": "date_of_birth",
+   "model": "drivers",
+   "description": "Driver date of birth",
+   "type": "string",
+   "expression": "{dob}"
+  },
+  {
+   "name": "germany",
+   "model": "circuits",
+   "description": "Country is Germany",
+   "type": "boolean",
+   "expression": "{country} = 'Germany'"
+  },
+  {
+   "name": "coordinate_position",
+   "model": "circuits",
+   "description": "Circuit location coordinates (latitude, longitude)",
+   "type": "string",
+   "expression": "{lat} || ',' || {lng}"
+  },
+  {
+   "name": "australian_grand_prix",
+   "model": "races",
+   "description": "Australian Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Australian Grand Prix'"
+  },
+  {
+   "name": "abu_dhabi_grand_prix",
+   "model": "races",
+   "description": "Abu Dhabi Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Abu Dhabi Grand Prix'"
+  },
+  {
+   "name": "malaysian_grand_prix",
+   "model": "races",
+   "description": "Malaysian Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Malaysian Grand Prix'"
+  },
+  {
+   "name": "in_september_2005",
+   "model": "races",
+   "description": "Race held in September 2005",
+   "type": "boolean",
+   "expression": "MONTH({date}) = 9 AND YEAR({date}) = 2005"
+  },
+  {
+   "name": "lewis_hamilton",
+   "model": "drivers",
+   "description": "Driver Lewis Hamilton",
+   "type": "boolean",
+   "expression": "{forename} = 'Lewis' AND {surname} = 'Hamilton'"
+  },
+  {
+   "name": "japanese",
+   "model": "constructors",
+   "description": "Constructor nationality is Japanese",
+   "type": "boolean",
+   "expression": "{nationality} = 'Japanese'"
+  },
+  {
+   "name": "in_2009",
+   "model": "races",
+   "description": "Year 2009",
+   "type": "boolean",
+   "expression": "{year} = 2009"
+  },
+  {
+   "name": "disqualified",
+   "model": "results",
+   "description": "Driver was disqualified",
+   "type": "boolean",
+   "expression": "{statusid} = 2"
+  },
+  {
+   "name": "finisher",
+   "model": "results",
+   "description": "Driver finished the race (time is not null)",
+   "type": "boolean",
+   "expression": "{time} IS NOT NULL"
+  },
+  {
+   "name": "race_no",
+   "model": "results",
+   "description": "Race identifier",
+   "type": "number",
+   "expression": "{raceid}"
+  },
+  {
+   "name": "raceid_50_to_100",
+   "model": "results",
+   "description": "Race ID between 50 and 100 exclusive",
+   "type": "boolean",
+   "expression": "{raceid} > 50 AND {raceid} < 100"
+  },
+  {
+   "name": "austria",
+   "model": "circuits",
+   "description": "Country is Austria",
+   "type": "boolean",
+   "expression": "{country} = 'Austria'"
+  }
+ ]
+}

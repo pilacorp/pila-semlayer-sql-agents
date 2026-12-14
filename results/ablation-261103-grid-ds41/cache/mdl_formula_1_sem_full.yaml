@@ -1,0 +1,2311 @@
+metrics:
+  circuits.alt_avg:
+    aggregation: avg
+    field: alt
+    model: circuits
+  circuits.alt_count_distinct:
+    aggregation: count_distinct
+    field: alt
+    model: circuits
+  circuits.alt_max:
+    aggregation: max
+    field: alt
+    model: circuits
+  circuits.alt_min:
+    aggregation: min
+    field: alt
+    model: circuits
+  circuits.alt_sum:
+    aggregation: sum
+    field: alt
+    model: circuits
+  circuits.circuitid_avg:
+    aggregation: avg
+    field: circuitid
+    model: circuits
+  circuits.circuitid_count_distinct:
+    aggregation: count_distinct
+    field: circuitid
+    model: circuits
+  circuits.circuitid_max:
+    aggregation: max
+    field: circuitid
+    model: circuits
+  circuits.circuitid_min:
+    aggregation: min
+    field: circuitid
+    model: circuits
+  circuits.circuitid_sum:
+    aggregation: sum
+    field: circuitid
+    model: circuits
+  circuits.circuitref_count_distinct:
+    aggregation: count_distinct
+    field: circuitref
+    model: circuits
+  circuits.country_count_distinct:
+    aggregation: count_distinct
+    field: country
+    model: circuits
+  circuits.lat_avg:
+    aggregation: avg
+    field: lat
+    model: circuits
+  circuits.lat_count_distinct:
+    aggregation: count_distinct
+    field: lat
+    model: circuits
+  circuits.lat_max:
+    aggregation: max
+    field: lat
+    model: circuits
+  circuits.lat_min:
+    aggregation: min
+    field: lat
+    model: circuits
+  circuits.lat_sum:
+    aggregation: sum
+    field: lat
+    model: circuits
+  circuits.lng_avg:
+    aggregation: avg
+    field: lng
+    model: circuits
+  circuits.lng_count_distinct:
+    aggregation: count_distinct
+    field: lng
+    model: circuits
+  circuits.lng_max:
+    aggregation: max
+    field: lng
+    model: circuits
+  circuits.lng_min:
+    aggregation: min
+    field: lng
+    model: circuits
+  circuits.lng_sum:
+    aggregation: sum
+    field: lng
+    model: circuits
+  circuits.location_count_distinct:
+    aggregation: count_distinct
+    field: location
+    model: circuits
+  circuits.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: circuits
+  circuits.total_count:
+    aggregation: count_distinct
+    description: Number of distinct circuits.circuitid (see field description)
+    field: circuitid
+    model: circuits
+    synonyms:
+    - số lượng circuits
+    - tổng số circuits
+    - bao nhiêu circuits
+    - circuits
+  circuits.url_count_distinct:
+    aggregation: count_distinct
+    field: url
+    model: circuits
+  constructorresults.constructorid_avg:
+    aggregation: avg
+    field: constructorid
+    model: constructorresults
+  constructorresults.constructorid_count_distinct:
+    aggregation: count_distinct
+    field: constructorid
+    model: constructorresults
+  constructorresults.constructorid_max:
+    aggregation: max
+    field: constructorid
+    model: constructorresults
+  constructorresults.constructorid_min:
+    aggregation: min
+    field: constructorid
+    model: constructorresults
+  constructorresults.constructorid_sum:
+    aggregation: sum
+    field: constructorid
+    model: constructorresults
+  constructorresults.constructorresultsid_avg:
+    aggregation: avg
+    field: constructorresultsid
+    model: constructorresults
+  constructorresults.constructorresultsid_count_distinct:
+    aggregation: count_distinct
+    field: constructorresultsid
+    model: constructorresults
+  constructorresults.constructorresultsid_max:
+    aggregation: max
+    field: constructorresultsid
+    model: constructorresults
+  constructorresults.constructorresultsid_min:
+    aggregation: min
+    field: constructorresultsid
+    model: constructorresults
+  constructorresults.constructorresultsid_sum:
+    aggregation: sum
+    field: constructorresultsid
+    model: constructorresults
+  constructorresults.max_constructor_points:
+    aggregation: max
+    description: Maximum points scored by a constructor
+    field: points
+    model: constructorresults
+  constructorresults.points_avg:
+    aggregation: avg
+    field: points
+    model: constructorresults
+  constructorresults.points_count_distinct:
+    aggregation: count_distinct
+    field: points
+    model: constructorresults
+  constructorresults.points_max:
+    aggregation: max
+    field: points
+    model: constructorresults
+  constructorresults.points_min:
+    aggregation: min
+    field: points
+    model: constructorresults
+  constructorresults.points_sum:
+    aggregation: sum
+    field: points
+    model: constructorresults
+  constructorresults.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: constructorresults
+  constructorresults.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: constructorresults
+  constructorresults.raceid_max:
+    aggregation: max
+    field: raceid
+    model: constructorresults
+  constructorresults.raceid_min:
+    aggregation: min
+    field: raceid
+    model: constructorresults
+  constructorresults.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: constructorresults
+  constructorresults.status_count_distinct:
+    aggregation: count_distinct
+    field: status
+    model: constructorresults
+  constructorresults.total_count:
+    aggregation: count_distinct
+    description: Number of distinct constructorresults.constructorresultsid (see field
+      description)
+    field: constructorresultsid
+    model: constructorresults
+    synonyms:
+    - số lượng constructorresults
+    - tổng số constructorresults
+    - bao nhiêu constructorresults
+    - constructorresults
+  constructors.constructorid_avg:
+    aggregation: avg
+    field: constructorid
+    model: constructors
+  constructors.constructorid_count_distinct:
+    aggregation: count_distinct
+    field: constructorid
+    model: constructors
+  constructors.constructorid_max:
+    aggregation: max
+    field: constructorid
+    model: constructors
+  constructors.constructorid_min:
+    aggregation: min
+    field: constructorid
+    model: constructors
+  constructors.constructorid_sum:
+    aggregation: sum
+    field: constructorid
+    model: constructors
+  constructors.constructorref_count_distinct:
+    aggregation: count_distinct
+    field: constructorref
+    model: constructors
+  constructors.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: constructors
+  constructors.nationality_count_distinct:
+    aggregation: count_distinct
+    field: nationality
+    model: constructors
+  constructors.total_count:
+    aggregation: count_distinct
+    description: Number of distinct constructors.constructorid (see field description)
+    field: constructorid
+    model: constructors
+    synonyms:
+    - số lượng constructors
+    - tổng số constructors
+    - bao nhiêu constructors
+    - constructors
+  constructors.url_count_distinct:
+    aggregation: count_distinct
+    field: url
+    model: constructors
+  constructorstandings.constructorid_avg:
+    aggregation: avg
+    field: constructorid
+    model: constructorstandings
+  constructorstandings.constructorid_count_distinct:
+    aggregation: count_distinct
+    field: constructorid
+    model: constructorstandings
+  constructorstandings.constructorid_max:
+    aggregation: max
+    field: constructorid
+    model: constructorstandings
+  constructorstandings.constructorid_min:
+    aggregation: min
+    field: constructorid
+    model: constructorstandings
+  constructorstandings.constructorid_sum:
+    aggregation: sum
+    field: constructorid
+    model: constructorstandings
+  constructorstandings.constructorstandingsid_avg:
+    aggregation: avg
+    field: constructorstandingsid
+    model: constructorstandings
+  constructorstandings.constructorstandingsid_count_distinct:
+    aggregation: count_distinct
+    field: constructorstandingsid
+    model: constructorstandings
+  constructorstandings.constructorstandingsid_max:
+    aggregation: max
+    field: constructorstandingsid
+    model: constructorstandings
+  constructorstandings.constructorstandingsid_min:
+    aggregation: min
+    field: constructorstandingsid
+    model: constructorstandings
+  constructorstandings.constructorstandingsid_sum:
+    aggregation: sum
+    field: constructorstandingsid
+    model: constructorstandings
+  constructorstandings.max_points_constructorstandings:
+    aggregation: max
+    description: Maximum points in constructor standings
+    field: points
+    model: constructorstandings
+  constructorstandings.points_avg:
+    aggregation: avg
+    field: points
+    model: constructorstandings
+  constructorstandings.points_count_distinct:
+    aggregation: count_distinct
+    field: points
+    model: constructorstandings
+  constructorstandings.points_max:
+    aggregation: max
+    field: points
+    model: constructorstandings
+  constructorstandings.points_min:
+    aggregation: min
+    field: points
+    model: constructorstandings
+  constructorstandings.points_sum:
+    aggregation: sum
+    field: points
+    model: constructorstandings
+  constructorstandings.position_avg:
+    aggregation: avg
+    field: position
+    model: constructorstandings
+  constructorstandings.position_count_distinct:
+    aggregation: count_distinct
+    field: position
+    model: constructorstandings
+  constructorstandings.position_max:
+    aggregation: max
+    field: position
+    model: constructorstandings
+  constructorstandings.position_min:
+    aggregation: min
+    field: position
+    model: constructorstandings
+  constructorstandings.position_sum:
+    aggregation: sum
+    field: position
+    model: constructorstandings
+  constructorstandings.positiontext_count_distinct:
+    aggregation: count_distinct
+    field: positiontext
+    model: constructorstandings
+  constructorstandings.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: constructorstandings
+  constructorstandings.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: constructorstandings
+  constructorstandings.raceid_max:
+    aggregation: max
+    field: raceid
+    model: constructorstandings
+  constructorstandings.raceid_min:
+    aggregation: min
+    field: raceid
+    model: constructorstandings
+  constructorstandings.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: constructorstandings
+  constructorstandings.total_count:
+    aggregation: count_distinct
+    description: Number of distinct constructorstandings.constructorstandingsid (see
+      field description)
+    field: constructorstandingsid
+    model: constructorstandings
+    synonyms:
+    - số lượng constructorstandings
+    - tổng số constructorstandings
+    - bao nhiêu constructorstandings
+    - constructorstandings
+  constructorstandings.wins_avg:
+    aggregation: avg
+    field: wins
+    model: constructorstandings
+  constructorstandings.wins_count_distinct:
+    aggregation: count_distinct
+    field: wins
+    model: constructorstandings
+  constructorstandings.wins_max:
+    aggregation: max
+    field: wins
+    model: constructorstandings
+  constructorstandings.wins_min:
+    aggregation: min
+    field: wins
+    model: constructorstandings
+  constructorstandings.wins_sum:
+    aggregation: sum
+    field: wins
+    model: constructorstandings
+  drivers.code_count_distinct:
+    aggregation: count_distinct
+    field: code
+    model: drivers
+  drivers.dob_count_distinct:
+    aggregation: count_distinct
+    field: dob
+    model: drivers
+  drivers.driverid_avg:
+    aggregation: avg
+    field: driverid
+    model: drivers
+  drivers.driverid_count_distinct:
+    aggregation: count_distinct
+    field: driverid
+    model: drivers
+  drivers.driverid_max:
+    aggregation: max
+    field: driverid
+    model: drivers
+  drivers.driverid_min:
+    aggregation: min
+    field: driverid
+    model: drivers
+  drivers.driverid_sum:
+    aggregation: sum
+    field: driverid
+    model: drivers
+  drivers.driverref_count_distinct:
+    aggregation: count_distinct
+    field: driverref
+    model: drivers
+  drivers.forename_count_distinct:
+    aggregation: count_distinct
+    field: forename
+    model: drivers
+  drivers.max_dob:
+    aggregation: max
+    description: Maximum date of birth (youngest driver)
+    field: dob
+    model: drivers
+  drivers.max_dob_drivers:
+    aggregation: max
+    description: Maximum date of birth (youngest racer)
+    field: dob
+    model: drivers
+  drivers.min_year_dob:
+    aggregation: count
+    description: Minimum year of birth (oldest driver)
+    expression: MIN(CAST(SUBSTR({dob}, 1, 4) AS INTEGER))
+    model: drivers
+  drivers.nationality_count_distinct:
+    aggregation: count_distinct
+    field: nationality
+    model: drivers
+  drivers.number_avg:
+    aggregation: avg
+    field: number
+    model: drivers
+  drivers.number_count_distinct:
+    aggregation: count_distinct
+    field: number
+    model: drivers
+  drivers.number_max:
+    aggregation: max
+    field: number
+    model: drivers
+  drivers.number_min:
+    aggregation: min
+    field: number
+    model: drivers
+  drivers.number_sum:
+    aggregation: sum
+    field: number
+    model: drivers
+  drivers.surname_count_distinct:
+    aggregation: count_distinct
+    field: surname
+    model: drivers
+  drivers.total_count:
+    aggregation: count_distinct
+    description: Number of distinct drivers.driverid (see field description)
+    field: driverid
+    model: drivers
+    synonyms:
+    - số lượng drivers
+    - tổng số drivers
+    - bao nhiêu drivers
+    - drivers
+  drivers.url_count_distinct:
+    aggregation: count_distinct
+    field: url
+    model: drivers
+  driverstandings.driverid_avg:
+    aggregation: avg
+    field: driverid
+    model: driverstandings
+  driverstandings.driverid_count_distinct:
+    aggregation: count_distinct
+    field: driverid
+    model: driverstandings
+  driverstandings.driverid_max:
+    aggregation: max
+    field: driverid
+    model: driverstandings
+  driverstandings.driverid_min:
+    aggregation: min
+    field: driverid
+    model: driverstandings
+  driverstandings.driverid_sum:
+    aggregation: sum
+    field: driverid
+    model: driverstandings
+  driverstandings.driverstandingsid_avg:
+    aggregation: avg
+    field: driverstandingsid
+    model: driverstandings
+  driverstandings.driverstandingsid_count_distinct:
+    aggregation: count_distinct
+    field: driverstandingsid
+    model: driverstandings
+  driverstandings.driverstandingsid_max:
+    aggregation: max
+    field: driverstandingsid
+    model: driverstandings
+  driverstandings.driverstandingsid_min:
+    aggregation: min
+    field: driverstandingsid
+    model: driverstandings
+  driverstandings.driverstandingsid_sum:
+    aggregation: sum
+    field: driverstandingsid
+    model: driverstandings
+  driverstandings.points_avg:
+    aggregation: avg
+    field: points
+    model: driverstandings
+  driverstandings.points_count_distinct:
+    aggregation: count_distinct
+    field: points
+    model: driverstandings
+  driverstandings.points_max:
+    aggregation: max
+    field: points
+    model: driverstandings
+  driverstandings.points_min:
+    aggregation: min
+    field: points
+    model: driverstandings
+  driverstandings.points_sum:
+    aggregation: sum
+    field: points
+    model: driverstandings
+  driverstandings.position_avg:
+    aggregation: avg
+    field: position
+    model: driverstandings
+  driverstandings.position_count_distinct:
+    aggregation: count_distinct
+    field: position
+    model: driverstandings
+  driverstandings.position_max:
+    aggregation: max
+    field: position
+    model: driverstandings
+  driverstandings.position_min:
+    aggregation: min
+    field: position
+    model: driverstandings
+  driverstandings.position_sum:
+    aggregation: sum
+    field: position
+    model: driverstandings
+  driverstandings.positiontext_count_distinct:
+    aggregation: count_distinct
+    field: positiontext
+    model: driverstandings
+  driverstandings.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: driverstandings
+  driverstandings.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: driverstandings
+  driverstandings.raceid_max:
+    aggregation: max
+    field: raceid
+    model: driverstandings
+  driverstandings.raceid_min:
+    aggregation: min
+    field: raceid
+    model: driverstandings
+  driverstandings.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: driverstandings
+  driverstandings.total_count:
+    aggregation: count_distinct
+    description: Number of distinct driverstandings.driverstandingsid (see field description)
+    field: driverstandingsid
+    model: driverstandings
+    synonyms:
+    - số lượng driverstandings
+    - tổng số driverstandings
+    - bao nhiêu driverstandings
+    - driverstandings
+  driverstandings.wins_avg:
+    aggregation: avg
+    field: wins
+    model: driverstandings
+  driverstandings.wins_count_distinct:
+    aggregation: count_distinct
+    field: wins
+    model: driverstandings
+  driverstandings.wins_max:
+    aggregation: max
+    field: wins
+    model: driverstandings
+  driverstandings.wins_min:
+    aggregation: min
+    field: wins
+    model: driverstandings
+  driverstandings.wins_sum:
+    aggregation: sum
+    field: wins
+    model: driverstandings
+  laptimes.avg_lap_time:
+    aggregation: avg
+    description: Average lap time in milliseconds
+    field: milliseconds
+    model: laptimes
+  laptimes.driverid_avg:
+    aggregation: avg
+    field: driverid
+    model: laptimes
+  laptimes.driverid_count_distinct:
+    aggregation: count_distinct
+    field: driverid
+    model: laptimes
+  laptimes.driverid_max:
+    aggregation: max
+    field: driverid
+    model: laptimes
+  laptimes.driverid_min:
+    aggregation: min
+    field: driverid
+    model: laptimes
+  laptimes.driverid_sum:
+    aggregation: sum
+    field: driverid
+    model: laptimes
+  laptimes.lap_avg:
+    aggregation: avg
+    field: lap
+    model: laptimes
+  laptimes.lap_count_distinct:
+    aggregation: count_distinct
+    field: lap
+    model: laptimes
+  laptimes.lap_max:
+    aggregation: max
+    field: lap
+    model: laptimes
+  laptimes.lap_min:
+    aggregation: min
+    field: lap
+    model: laptimes
+  laptimes.lap_sum:
+    aggregation: sum
+    field: lap
+    model: laptimes
+  laptimes.milliseconds_avg:
+    aggregation: avg
+    field: milliseconds
+    model: laptimes
+  laptimes.milliseconds_count_distinct:
+    aggregation: count_distinct
+    field: milliseconds
+    model: laptimes
+  laptimes.milliseconds_max:
+    aggregation: max
+    field: milliseconds
+    model: laptimes
+  laptimes.milliseconds_min:
+    aggregation: min
+    field: milliseconds
+    model: laptimes
+  laptimes.milliseconds_sum:
+    aggregation: sum
+    field: milliseconds
+    model: laptimes
+  laptimes.min_milliseconds:
+    aggregation: min
+    description: Minimum lap time in milliseconds
+    field: milliseconds
+    model: laptimes
+  laptimes.position_avg:
+    aggregation: avg
+    field: position
+    model: laptimes
+  laptimes.position_count_distinct:
+    aggregation: count_distinct
+    field: position
+    model: laptimes
+  laptimes.position_max:
+    aggregation: max
+    field: position
+    model: laptimes
+  laptimes.position_min:
+    aggregation: min
+    field: position
+    model: laptimes
+  laptimes.position_sum:
+    aggregation: sum
+    field: position
+    model: laptimes
+  laptimes.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: laptimes
+  laptimes.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: laptimes
+  laptimes.raceid_max:
+    aggregation: max
+    field: raceid
+    model: laptimes
+  laptimes.raceid_min:
+    aggregation: min
+    field: raceid
+    model: laptimes
+  laptimes.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: laptimes
+  laptimes.time_count_distinct:
+    aggregation: count_distinct
+    field: time
+    model: laptimes
+  pitstops.driverid_avg:
+    aggregation: avg
+    field: driverid
+    model: pitstops
+  pitstops.driverid_count_distinct:
+    aggregation: count_distinct
+    field: driverid
+    model: pitstops
+  pitstops.driverid_max:
+    aggregation: max
+    field: driverid
+    model: pitstops
+  pitstops.driverid_min:
+    aggregation: min
+    field: driverid
+    model: pitstops
+  pitstops.driverid_sum:
+    aggregation: sum
+    field: driverid
+    model: pitstops
+  pitstops.duration_count_distinct:
+    aggregation: count_distinct
+    field: duration
+    model: pitstops
+  pitstops.lap_avg:
+    aggregation: avg
+    field: lap
+    model: pitstops
+  pitstops.lap_count_distinct:
+    aggregation: count_distinct
+    field: lap
+    model: pitstops
+  pitstops.lap_max:
+    aggregation: max
+    field: lap
+    model: pitstops
+  pitstops.lap_min:
+    aggregation: min
+    field: lap
+    model: pitstops
+  pitstops.lap_sum:
+    aggregation: sum
+    field: lap
+    model: pitstops
+  pitstops.milliseconds_avg:
+    aggregation: avg
+    field: milliseconds
+    model: pitstops
+  pitstops.milliseconds_count_distinct:
+    aggregation: count_distinct
+    field: milliseconds
+    model: pitstops
+  pitstops.milliseconds_max:
+    aggregation: max
+    field: milliseconds
+    model: pitstops
+  pitstops.milliseconds_min:
+    aggregation: min
+    field: milliseconds
+    model: pitstops
+  pitstops.milliseconds_sum:
+    aggregation: sum
+    field: milliseconds
+    model: pitstops
+  pitstops.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: pitstops
+  pitstops.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: pitstops
+  pitstops.raceid_max:
+    aggregation: max
+    field: raceid
+    model: pitstops
+  pitstops.raceid_min:
+    aggregation: min
+    field: raceid
+    model: pitstops
+  pitstops.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: pitstops
+  pitstops.stop_avg:
+    aggregation: avg
+    field: stop
+    model: pitstops
+  pitstops.stop_count_distinct:
+    aggregation: count_distinct
+    field: stop
+    model: pitstops
+  pitstops.stop_max:
+    aggregation: max
+    field: stop
+    model: pitstops
+  pitstops.stop_min:
+    aggregation: min
+    field: stop
+    model: pitstops
+  pitstops.stop_sum:
+    aggregation: sum
+    field: stop
+    model: pitstops
+  pitstops.time_count_distinct:
+    aggregation: count_distinct
+    field: time
+    model: pitstops
+  qualifying.constructorid_avg:
+    aggregation: avg
+    field: constructorid
+    model: qualifying
+  qualifying.constructorid_count_distinct:
+    aggregation: count_distinct
+    field: constructorid
+    model: qualifying
+  qualifying.constructorid_max:
+    aggregation: max
+    field: constructorid
+    model: qualifying
+  qualifying.constructorid_min:
+    aggregation: min
+    field: constructorid
+    model: qualifying
+  qualifying.constructorid_sum:
+    aggregation: sum
+    field: constructorid
+    model: qualifying
+  qualifying.driverid_avg:
+    aggregation: avg
+    field: driverid
+    model: qualifying
+  qualifying.driverid_count_distinct:
+    aggregation: count_distinct
+    field: driverid
+    model: qualifying
+  qualifying.driverid_max:
+    aggregation: max
+    field: driverid
+    model: qualifying
+  qualifying.driverid_min:
+    aggregation: min
+    field: driverid
+    model: qualifying
+  qualifying.driverid_sum:
+    aggregation: sum
+    field: driverid
+    model: qualifying
+  qualifying.max_q1:
+    aggregation: max
+    description: Maximum value of the first qualifying period
+    field: q1
+    model: qualifying
+  qualifying.min_q2:
+    aggregation: min
+    description: Minimum value of the second qualifying period
+    field: q2
+    model: qualifying
+  qualifying.number_avg:
+    aggregation: avg
+    field: number
+    model: qualifying
+  qualifying.number_count_distinct:
+    aggregation: count_distinct
+    field: number
+    model: qualifying
+  qualifying.number_max:
+    aggregation: max
+    field: number
+    model: qualifying
+  qualifying.number_min:
+    aggregation: min
+    field: number
+    model: qualifying
+  qualifying.number_sum:
+    aggregation: sum
+    field: number
+    model: qualifying
+  qualifying.position_avg:
+    aggregation: avg
+    field: position
+    model: qualifying
+  qualifying.position_count_distinct:
+    aggregation: count_distinct
+    field: position
+    model: qualifying
+  qualifying.position_max:
+    aggregation: max
+    field: position
+    model: qualifying
+  qualifying.position_min:
+    aggregation: min
+    field: position
+    model: qualifying
+  qualifying.position_sum:
+    aggregation: sum
+    field: position
+    model: qualifying
+  qualifying.q1_count_distinct:
+    aggregation: count_distinct
+    field: q1
+    model: qualifying
+  qualifying.q2_count_distinct:
+    aggregation: count_distinct
+    field: q2
+    model: qualifying
+  qualifying.q3_count_distinct:
+    aggregation: count_distinct
+    field: q3
+    model: qualifying
+  qualifying.qualifyid_avg:
+    aggregation: avg
+    field: qualifyid
+    model: qualifying
+  qualifying.qualifyid_count_distinct:
+    aggregation: count_distinct
+    field: qualifyid
+    model: qualifying
+  qualifying.qualifyid_max:
+    aggregation: max
+    field: qualifyid
+    model: qualifying
+  qualifying.qualifyid_min:
+    aggregation: min
+    field: qualifyid
+    model: qualifying
+  qualifying.qualifyid_sum:
+    aggregation: sum
+    field: qualifyid
+    model: qualifying
+  qualifying.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: qualifying
+  qualifying.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: qualifying
+  qualifying.raceid_max:
+    aggregation: max
+    field: raceid
+    model: qualifying
+  qualifying.raceid_min:
+    aggregation: min
+    field: raceid
+    model: qualifying
+  qualifying.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: qualifying
+  qualifying.total_count:
+    aggregation: count_distinct
+    description: Number of distinct qualifying.qualifyid (see field description)
+    field: qualifyid
+    model: qualifying
+    synonyms:
+    - số lượng qualifying
+    - tổng số qualifying
+    - bao nhiêu qualifying
+    - qualifying
+  races.circuitid_avg:
+    aggregation: avg
+    field: circuitid
+    model: races
+  races.circuitid_count_distinct:
+    aggregation: count_distinct
+    field: circuitid
+    model: races
+  races.circuitid_max:
+    aggregation: max
+    field: circuitid
+    model: races
+  races.circuitid_min:
+    aggregation: min
+    field: circuitid
+    model: races
+  races.circuitid_sum:
+    aggregation: sum
+    field: circuitid
+    model: races
+  races.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: races
+  races.min_year:
+    aggregation: min
+    description: Minimum year (first race)
+    field: year
+    model: races
+  races.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: races
+  races.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: races
+  races.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: races
+  races.raceid_max:
+    aggregation: max
+    field: raceid
+    model: races
+  races.raceid_min:
+    aggregation: min
+    field: raceid
+    model: races
+  races.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: races
+  races.round_avg:
+    aggregation: avg
+    field: round
+    model: races
+  races.round_count_distinct:
+    aggregation: count_distinct
+    field: round
+    model: races
+  races.round_max:
+    aggregation: max
+    field: round
+    model: races
+  races.round_min:
+    aggregation: min
+    field: round
+    model: races
+  races.round_sum:
+    aggregation: sum
+    field: round
+    model: races
+  races.time_count_distinct:
+    aggregation: count_distinct
+    field: time
+    model: races
+  races.total_count:
+    aggregation: count_distinct
+    description: Number of distinct races.raceid (see field description)
+    field: raceid
+    model: races
+    synonyms:
+    - số lượng races
+    - tổng số races
+    - bao nhiêu races
+    - races
+  races.url_count_distinct:
+    aggregation: count_distinct
+    field: url
+    model: races
+  races.year_avg:
+    aggregation: avg
+    field: year
+    model: races
+  races.year_count_distinct:
+    aggregation: count_distinct
+    field: year
+    model: races
+  races.year_max:
+    aggregation: max
+    field: year
+    model: races
+  races.year_min:
+    aggregation: min
+    field: year
+    model: races
+  races.year_sum:
+    aggregation: sum
+    field: year
+    model: races
+  results.constructorid_avg:
+    aggregation: avg
+    field: constructorid
+    model: results
+  results.constructorid_count_distinct:
+    aggregation: count_distinct
+    field: constructorid
+    model: results
+  results.constructorid_max:
+    aggregation: max
+    field: constructorid
+    model: results
+  results.constructorid_min:
+    aggregation: min
+    field: constructorid
+    model: results
+  results.constructorid_sum:
+    aggregation: sum
+    field: constructorid
+    model: results
+  results.count_statusid_3:
+    aggregation: count
+    description: Number of accidents (statusid = 3)
+    field: resultid
+    filters:
+    - field: statusid
+      operator: eq
+      value: 3
+    model: results
+  results.driverid_avg:
+    aggregation: avg
+    field: driverid
+    model: results
+  results.driverid_count_distinct:
+    aggregation: count_distinct
+    field: driverid
+    model: results
+  results.driverid_max:
+    aggregation: max
+    field: driverid
+    model: results
+  results.driverid_min:
+    aggregation: min
+    field: driverid
+    model: results
+  results.driverid_sum:
+    aggregation: sum
+    field: driverid
+    model: results
+  results.fastestlap_avg:
+    aggregation: avg
+    field: fastestlap
+    model: results
+  results.fastestlap_count_distinct:
+    aggregation: count_distinct
+    field: fastestlap
+    model: results
+  results.fastestlap_max:
+    aggregation: max
+    field: fastestlap
+    model: results
+  results.fastestlap_min:
+    aggregation: min
+    field: fastestlap
+    model: results
+  results.fastestlap_sum:
+    aggregation: sum
+    field: fastestlap
+    model: results
+  results.fastestlapspeed_count_distinct:
+    aggregation: count_distinct
+    field: fastestlapspeed
+    model: results
+  results.fastestlaptime_count_distinct:
+    aggregation: count_distinct
+    field: fastestlaptime
+    model: results
+  results.grid_avg:
+    aggregation: avg
+    field: grid
+    model: results
+  results.grid_count_distinct:
+    aggregation: count_distinct
+    field: grid
+    model: results
+  results.grid_max:
+    aggregation: max
+    field: grid
+    model: results
+  results.grid_min:
+    aggregation: min
+    field: grid
+    model: results
+  results.grid_sum:
+    aggregation: sum
+    field: grid
+    model: results
+  results.laps_avg:
+    aggregation: avg
+    field: laps
+    model: results
+  results.laps_count_distinct:
+    aggregation: count_distinct
+    field: laps
+    model: results
+  results.laps_max:
+    aggregation: max
+    field: laps
+    model: results
+  results.laps_min:
+    aggregation: min
+    field: laps
+    model: results
+  results.laps_sum:
+    aggregation: sum
+    field: laps
+    model: results
+  results.max_fastest_lap_speed:
+    aggregation: max
+    description: Maximum fastest lap speed
+    field: fastestlapspeed
+    model: results
+  results.max_points:
+    aggregation: max
+    description: Maximum points scored
+    field: points
+    model: results
+  results.max_points_results:
+    aggregation: max
+    description: Maximum points in results
+    field: points
+    model: results
+  results.milliseconds_avg:
+    aggregation: avg
+    field: milliseconds
+    model: results
+  results.milliseconds_count_distinct:
+    aggregation: count_distinct
+    field: milliseconds
+    model: results
+  results.milliseconds_max:
+    aggregation: max
+    field: milliseconds
+    model: results
+  results.milliseconds_min:
+    aggregation: min
+    field: milliseconds
+    model: results
+  results.milliseconds_sum:
+    aggregation: sum
+    field: milliseconds
+    model: results
+  results.number_avg:
+    aggregation: avg
+    field: number
+    model: results
+  results.number_count_distinct:
+    aggregation: count_distinct
+    field: number
+    model: results
+  results.number_max:
+    aggregation: max
+    field: number
+    model: results
+  results.number_min:
+    aggregation: min
+    field: number
+    model: results
+  results.number_sum:
+    aggregation: sum
+    field: number
+    model: results
+  results.points_avg:
+    aggregation: avg
+    field: points
+    model: results
+  results.points_count_distinct:
+    aggregation: count_distinct
+    field: points
+    model: results
+  results.points_max:
+    aggregation: max
+    field: points
+    model: results
+  results.points_min:
+    aggregation: min
+    field: points
+    model: results
+  results.points_sum:
+    aggregation: sum
+    field: points
+    model: results
+  results.position_avg:
+    aggregation: avg
+    field: position
+    model: results
+  results.position_count_distinct:
+    aggregation: count_distinct
+    field: position
+    model: results
+  results.position_max:
+    aggregation: max
+    field: position
+    model: results
+  results.position_min:
+    aggregation: min
+    field: position
+    model: results
+  results.position_sum:
+    aggregation: sum
+    field: position
+    model: results
+  results.positionorder_avg:
+    aggregation: avg
+    field: positionorder
+    model: results
+  results.positionorder_count_distinct:
+    aggregation: count_distinct
+    field: positionorder
+    model: results
+  results.positionorder_max:
+    aggregation: max
+    field: positionorder
+    model: results
+  results.positionorder_min:
+    aggregation: min
+    field: positionorder
+    model: results
+  results.positionorder_sum:
+    aggregation: sum
+    field: positionorder
+    model: results
+  results.positiontext_count_distinct:
+    aggregation: count_distinct
+    field: positiontext
+    model: results
+  results.raceid_avg:
+    aggregation: avg
+    field: raceid
+    model: results
+  results.raceid_count_distinct:
+    aggregation: count_distinct
+    field: raceid
+    model: results
+  results.raceid_max:
+    aggregation: max
+    field: raceid
+    model: results
+  results.raceid_min:
+    aggregation: min
+    field: raceid
+    model: results
+  results.raceid_sum:
+    aggregation: sum
+    field: raceid
+    model: results
+  results.rank_avg:
+    aggregation: avg
+    field: rank
+    model: results
+  results.rank_count_distinct:
+    aggregation: count_distinct
+    field: rank
+    model: results
+  results.rank_max:
+    aggregation: max
+    field: rank
+    model: results
+  results.rank_min:
+    aggregation: min
+    field: rank
+    model: results
+  results.rank_sum:
+    aggregation: sum
+    field: rank
+    model: results
+  results.resultid_avg:
+    aggregation: avg
+    field: resultid
+    model: results
+  results.resultid_count_distinct:
+    aggregation: count_distinct
+    field: resultid
+    model: results
+  results.resultid_max:
+    aggregation: max
+    field: resultid
+    model: results
+  results.resultid_min:
+    aggregation: min
+    field: resultid
+    model: results
+  results.resultid_sum:
+    aggregation: sum
+    field: resultid
+    model: results
+  results.statusid_avg:
+    aggregation: avg
+    field: statusid
+    model: results
+  results.statusid_count_distinct:
+    aggregation: count_distinct
+    field: statusid
+    model: results
+  results.statusid_max:
+    aggregation: max
+    field: statusid
+    model: results
+  results.statusid_min:
+    aggregation: min
+    field: statusid
+    model: results
+  results.statusid_sum:
+    aggregation: sum
+    field: statusid
+    model: results
+  results.time_count_distinct:
+    aggregation: count_distinct
+    field: time
+    model: results
+  results.total_count:
+    aggregation: count_distinct
+    description: Number of distinct results.resultid (see field description)
+    field: resultid
+    model: results
+    synonyms:
+    - số lượng results
+    - tổng số results
+    - bao nhiêu results
+    - results
+  seasons.total_count:
+    aggregation: count_distinct
+    description: Number of distinct seasons.year (see field description)
+    field: year
+    model: seasons
+    synonyms:
+    - số lượng seasons
+    - tổng số seasons
+    - bao nhiêu seasons
+    - seasons
+  seasons.url_count_distinct:
+    aggregation: count_distinct
+    field: url
+    model: seasons
+  seasons.year_avg:
+    aggregation: avg
+    field: year
+    model: seasons
+  seasons.year_count_distinct:
+    aggregation: count_distinct
+    field: year
+    model: seasons
+  seasons.year_max:
+    aggregation: max
+    field: year
+    model: seasons
+  seasons.year_min:
+    aggregation: min
+    field: year
+    model: seasons
+  seasons.year_sum:
+    aggregation: sum
+    field: year
+    model: seasons
+  status.status_count_distinct:
+    aggregation: count_distinct
+    field: status
+    model: status
+  status.statusid_avg:
+    aggregation: avg
+    field: statusid
+    model: status
+  status.statusid_count_distinct:
+    aggregation: count_distinct
+    field: statusid
+    model: status
+  status.statusid_max:
+    aggregation: max
+    field: statusid
+    model: status
+  status.statusid_min:
+    aggregation: min
+    field: statusid
+    model: status
+  status.statusid_sum:
+    aggregation: sum
+    field: statusid
+    model: status
+  status.total_count:
+    aggregation: count_distinct
+    description: Number of distinct status.statusid (see field description)
+    field: statusid
+    model: status
+    synonyms:
+    - số lượng status
+    - tổng số status
+    - bao nhiêu status
+    - status
+models:
+  circuits:
+    fields:
+      alt:
+        column: alt
+        description: 'Values: not useful'
+        type: integer
+      australia_country:
+        calculated: true
+        column: country
+        description: Circuit in Australia
+        expression: '{country} = ''Australia'''
+        type: boolean
+      circuitid:
+        column: circuitid
+        description: unique identification number of the circuit
+        display_name: circuit Id
+        type: integer
+      circuitref:
+        column: circuitref
+        description: circuit reference name
+        display_name: circuit reference name
+        type: string
+      country:
+        column: country
+        description: country of circuit
+        type: string
+      lat:
+        column: lat
+        description: latitude of location of circuit
+        display_name: latitude
+        type: number
+      lng:
+        column: lng
+        description: "longitude of location of circuit. Values: commonsense evidence:\
+          \ \nLocation coordinates: (lat, lng)"
+        display_name: longitude
+        type: number
+      location:
+        column: location
+        description: location of circuit
+        type: string
+      marina_bay_street_circuit:
+        calculated: true
+        column: name
+        description: Marina Bay Street Circuit
+        expression: '{name} = ''Marina Bay Street Circuit'''
+        type: boolean
+      melbourne_location:
+        calculated: true
+        column: location
+        description: Circuit in Melbourne
+        expression: '{location} = ''Melbourne'''
+        type: boolean
+      name:
+        column: name
+        description: full name of circuit
+        type: string
+      silverstone_circuit:
+        calculated: true
+        column: name
+        description: Silverstone Circuit
+        expression: '{name} = ''Silverstone Circuit'''
+        type: boolean
+      url:
+        column: url
+        description: url
+        type: string
+    primary_key:
+    - circuitid
+    source:
+      schema: public
+      table: circuits
+  constructorresults:
+    fields:
+      constructorid:
+        column: constructorid
+        description: constructor id
+        display_name: constructor Id
+        type: integer
+      constructorresultsid:
+        column: constructorresultsid
+        description: constructor Results Id
+        display_name: constructor Results Id
+        type: integer
+      points:
+        column: points
+        description: points
+        type: number
+      raceid:
+        column: raceid
+        description: race id
+        display_name: race Id
+        type: integer
+      status:
+        column: status
+        description: status
+        type: string
+    primary_key:
+    - constructorresultsid
+    source:
+      schema: public
+      table: constructorresults
+  constructors:
+    fields:
+      british_nationality:
+        calculated: true
+        column: nationality
+        description: British nationality
+        expression: '{nationality} = ''British'''
+        type: boolean
+      constructorid:
+        column: constructorid
+        description: the unique identification number identifying constructors
+        display_name: constructor Id
+        type: integer
+      constructorref:
+        column: constructorref
+        description: Constructor Reference name
+        display_name: Constructor Reference name
+        type: string
+      name:
+        column: name
+        description: full name of the constructor
+        type: string
+      nationality:
+        column: nationality
+        description: nationality of the constructor
+        type: string
+      url:
+        column: url
+        description: 'the introduction website of the constructor. Values: commonsense
+          evidence: How to find out the detailed introduction of the constructor:
+          through its url'
+        type: string
+    primary_key:
+    - constructorid
+    source:
+      schema: public
+      table: constructors
+  constructorstandings:
+    fields:
+      constructorid:
+        column: constructorid
+        description: id number identifying which id
+        display_name: constructor id
+        type: integer
+      constructorstandingsid:
+        column: constructorstandingsid
+        description: unique identification of the constructor standing records
+        display_name: constructor Standings Id
+        type: integer
+      points:
+        column: points
+        description: how many points acquired in each race
+        type: number
+      position:
+        column: position
+        description: position or track of circuits
+        type: integer
+      positiontext:
+        column: positiontext
+        description: 'Values: same with position, not quite useful'
+        display_name: position text
+        type: string
+      raceid:
+        column: raceid
+        description: id number identifying which races
+        display_name: race id
+        type: integer
+      wins:
+        column: wins
+        description: wins
+        type: integer
+    primary_key:
+    - constructorstandingsid
+    source:
+      schema: public
+      table: constructorstandings
+  drivers:
+    fields:
+      american_nationality:
+        calculated: true
+        column: nationality
+        description: American nationality
+        expression: '{nationality} = ''American'''
+        type: boolean
+      code:
+        column: code
+        description: 'abbreviated code for drivers. Values: if "null" or empty, it
+          means it doesn''t have code'
+        type: string
+      dob:
+        column: dob
+        description: date of birth
+        display_name: date of birth
+        type: string
+      driverid:
+        column: driverid
+        description: the unique identification number identifying each driver
+        display_name: driver ID
+        type: integer
+      driverref:
+        column: driverref
+        description: driver reference name
+        display_name: driver reference name
+        type: string
+      forename:
+        column: forename
+        description: forename
+        type: string
+      full_name:
+        calculated: true
+        column: forename
+        description: Full name of the driver (forename + surname)
+        expression: '{forename} || '' '' || {surname}'
+        type: string
+      nationality:
+        column: nationality
+        description: nationality of drivers
+        type: string
+      number:
+        column: number
+        description: number
+        type: integer
+      surname:
+        column: surname
+        description: surname
+        type: string
+      url:
+        column: url
+        description: the introduction website of the drivers
+        type: string
+    primary_key:
+    - driverid
+    source:
+      schema: public
+      table: drivers
+  driverstandings:
+    fields:
+      driverid:
+        column: driverid
+        description: id number identifying which drivers
+        type: integer
+      driverstandingsid:
+        column: driverstandingsid
+        description: the unique identification number identifying driver standing
+          records
+        display_name: driver Standings Id
+        type: integer
+      points:
+        column: points
+        description: how many points acquired in each race
+        type: number
+      position:
+        column: position
+        description: position or track of circuits
+        type: integer
+      positiontext:
+        column: positiontext
+        description: 'Values: same with position, not quite useful'
+        display_name: position text
+        type: string
+      raceid:
+        column: raceid
+        description: id number identifying which races
+        display_name: constructor Reference name
+        type: integer
+      wins:
+        column: wins
+        description: wins
+        type: integer
+    primary_key:
+    - driverstandingsid
+    source:
+      schema: public
+      table: driverstandings
+  laptimes:
+    fields:
+      driverid:
+        column: driverid
+        description: the identification number identifying each driver
+        display_name: driver ID
+        type: integer
+      lap:
+        column: lap
+        description: lap number
+        type: integer
+      milliseconds:
+        column: milliseconds
+        description: milliseconds
+        type: integer
+      position:
+        column: position
+        description: position or track of circuits
+        type: integer
+      raceid:
+        column: raceid
+        description: the identification number identifying race
+        display_name: race ID
+        type: integer
+      time:
+        column: time
+        description: 'lap time. Values: in minutes / seconds /'
+        type: string
+    primary_key:
+    - raceid
+    - driverid
+    - lap
+    source:
+      schema: public
+      table: laptimes
+  pitstops:
+    fields:
+      driverid:
+        column: driverid
+        description: the identification number identifying each driver
+        display_name: driver ID
+        type: integer
+      duration:
+        column: duration
+        description: 'duration time. Values: seconds/'
+        type: string
+      lap:
+        column: lap
+        description: lap number
+        type: integer
+      milliseconds:
+        column: milliseconds
+        description: milliseconds
+        type: integer
+      raceid:
+        column: raceid
+        description: the identification number identifying race
+        display_name: race ID
+        type: integer
+      stop:
+        column: stop
+        description: stop number
+        type: integer
+      time:
+        column: time
+        description: 'time. Values: exact time'
+        type: string
+    primary_key:
+    - raceid
+    - driverid
+    - stop
+    source:
+      schema: public
+      table: pitstops
+  qualifying:
+    fields:
+      constructorid:
+        column: constructorid
+        description: constructor Id
+        display_name: constructor id
+        type: integer
+      driverid:
+        column: driverid
+        description: the identification number identifying each driver
+        display_name: driver Id
+        type: integer
+      number:
+        column: number
+        description: number
+        type: integer
+      position:
+        column: position
+        description: position or track of circuit
+        type: integer
+      q1:
+        column: q1
+        description: "time in qualifying 1. Values: in minutes / seconds / ... \n\
+          commonsense evidence: \nQ1 lap times determine pole position and the order\
+          \ of the front 10 positions on the grid. The slowest driver in Q1 starts\
+          \ 10th, the next starts ninth and so on. \nAll 20 F1 drivers participate\
+          \ in the first period, called Q1, with each trying to set the fastest time\
+          \ possible. Those in the top 15 move on to the next period of qualifying,\
+          \ called Q2. The five slowest drivers are eliminated and will start the\
+          \ race in the last five positions on the grid"
+        display_name: qualifying 1
+        type: string
+      q2:
+        column: q2
+        description: "time in qualifying 2. Values: in minutes / seconds / ... \n\
+          commonsense evidence: \nonly top 15 in the q1 has the record of q2 \nQ2\
+          \ is slightly shorter but follows the same format. Drivers try to put down\
+          \ their best times to move on to Q1 as one of the 10 fastest cars. The five\
+          \ outside of the top 10 are eliminated and start the race from 11th to 15th\
+          \ based on their best lap time"
+        display_name: qualifying 2
+        type: string
+      q3:
+        column: q3
+        description: "time in qualifying 3. Values: in minutes / seconds / ... \n\
+          commonsense evidence: \nonly top 10 in the q2 has the record of q3"
+        display_name: qualifying 3
+        type: string
+      qualifyid:
+        column: qualifyid
+        description: "the unique identification number identifying qualifying. Values:\
+          \ How does F1 Sprint qualifying work? Sprint qualifying is essentially a\
+          \ short-form Grand Prix \x96 a race that is one-third the number of laps\
+          \ of the main event on Sunday. However, the drivers are battling for positions\
+          \ on the grid for the start of Sunday's race"
+        display_name: qualify Id
+        type: integer
+      raceid:
+        column: raceid
+        description: the identification number identifying each race
+        display_name: race Id
+        type: integer
+    primary_key:
+    - qualifyid
+    source:
+      schema: public
+      table: qualifying
+  races:
+    fields:
+      bahrain_grand_prix:
+        calculated: true
+        column: name
+        description: Bahrain Grand Prix race
+        expression: '{name} = ''Bahrain Grand Prix'''
+        type: boolean
+      canadian_grand_prix:
+        calculated: true
+        column: name
+        description: Canadian Grand Prix race
+        expression: '{name} = ''Canadian Grand Prix'''
+        type: boolean
+      chinese_grand_prix:
+        calculated: true
+        column: name
+        description: Chinese Grand Prix race
+        expression: '{name} = ''Chinese Grand Prix'''
+        type: boolean
+      circuitid:
+        column: circuitid
+        description: circuit Id
+        display_name: Circuit Id
+        type: integer
+      date:
+        column: date
+        description: duration time
+        type: string
+      malaysian_grand_prix:
+        calculated: true
+        column: name
+        description: Malaysian Grand Prix race
+        expression: '{name} = ''Malaysian Grand Prix'''
+        type: boolean
+      monaco_grand_prix:
+        calculated: true
+        column: name
+        description: Monaco Grand Prix race
+        expression: '{name} = ''Monaco Grand Prix'''
+        type: boolean
+      name:
+        column: name
+        description: name of the race
+        type: string
+      race_291:
+        calculated: true
+        column: raceid
+        description: Race with ID 291
+        expression: '{raceid} = 291'
+        type: boolean
+      race_between_1980_2010:
+        calculated: true
+        column: year
+        description: Race in year between 1980 and 2010
+        expression: '{year} BETWEEN 1980 AND 2010'
+        type: boolean
+      raceid:
+        column: raceid
+        description: the unique identification number identifying the race
+        display_name: race ID
+        type: integer
+      round:
+        column: round
+        description: round
+        type: integer
+      spanish_grand_prix:
+        calculated: true
+        column: name
+        description: Spanish Grand Prix race
+        expression: '{name} = ''Spanish Grand Prix'''
+        type: boolean
+      time:
+        column: time
+        description: time of the location
+        type: string
+      url:
+        column: url
+        description: introduction of races
+        type: string
+      year:
+        column: year
+        description: year
+        type: integer
+    primary_key:
+    - raceid
+    source:
+      schema: public
+      table: races
+  results:
+    fields:
+      constructorid:
+        column: constructorid
+        description: the identification number identifying which constructors
+        display_name: constructor Id
+        type: integer
+      driverid:
+        column: driverid
+        description: the identification number identifying the driver
+        display_name: driver ID
+        type: integer
+      fastestlap:
+        column: fastestlap
+        description: fastest lap number
+        display_name: fastest lap
+        type: integer
+      fastestlapspeed:
+        column: fastestlapspeed
+        description: 'fastest Lap Speed. Values: (km / h)'
+        display_name: fastest Lap Speed
+        type: string
+      fastestlaptime:
+        column: fastestlaptime
+        description: 'fastest Lap Time. Values: faster (smaller in the value) "fastestLapTime"
+          leads to higher rank (smaller is higher rank)'
+        display_name: fastest Lap Time
+        type: string
+      finished_race:
+        calculated: true
+        column: time
+        description: Driver finished the race (time is not empty)
+        expression: '{time} IS NOT NULL'
+        type: boolean
+      grid:
+        column: grid
+        description: the number identifying the area where cars are set into a grid
+          formation in order to start the race
+        type: integer
+      laps:
+        column: laps
+        description: lap number
+        type: integer
+      milliseconds:
+        column: milliseconds
+        description: 'the actual finishing time of drivers in milliseconds. Values:
+          the actual finishing time of drivers'
+        type: integer
+      number:
+        column: number
+        description: number
+        type: integer
+      points:
+        column: points
+        description: points
+        type: number
+      position:
+        column: position
+        description: The finishing position or track of circuits
+        type: integer
+      position_less_than_20:
+        calculated: true
+        column: position
+        description: Position less than 20
+        expression: '{position} < 20'
+        type: boolean
+      positionorder:
+        column: positionorder
+        description: the finishing order of positions
+        display_name: position order
+        type: integer
+      positiontext:
+        column: positiontext
+        description: 'Values: not quite useful'
+        display_name: position text
+        type: string
+      raceid:
+        column: raceid
+        description: the identification number identifying the race
+        display_name: race ID
+        type: integer
+      rank:
+        column: rank
+        description: starting rank positioned by fastest lap speed
+        type: integer
+      resultid:
+        column: resultid
+        description: the unique identification number identifying race result
+        display_name: Result ID
+        type: integer
+      statusid:
+        column: statusid
+        description: 'status ID. Values: its category description appear in the table
+          status'
+        display_name: status Id
+        type: integer
+      time:
+        column: time
+        description: "finish time. Values: commonsense evidence: \n1. if the value\
+          \ exists, it means the driver finished the race. \n2. Only the time of the\
+          \ champion shows in the format of \"minutes: seconds.millionsecond\", the\
+          \ time of the other drivers shows as \"seconds.millionsecond\" , which means\
+          \ their actual time is the time of the champion adding the value in this\
+          \ cell"
+        type: string
+    primary_key:
+    - resultid
+    source:
+      schema: public
+      table: results
+  seasons:
+    fields:
+      url:
+        column: url
+        description: website link of season race introduction
+        type: string
+      year:
+        column: year
+        description: the unique identification number identifying the race
+        display_name: race ID
+        type: integer
+    primary_key:
+    - year
+    source:
+      schema: public
+      table: seasons
+  status:
+    fields:
+      status:
+        column: status
+        description: full name of status
+        type: string
+      statusid:
+        column: statusid
+        description: the unique identification number identifying status
+        display_name: status ID
+        type: integer
+    primary_key:
+    - statusid
+    source:
+      schema: public
+      table: status
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - constructorid
+  from_model: constructorresults
+  name: constructorresults_constructorid_to_constructors_constructorid
+  to_fields:
+  - constructorid
+  to_model: constructors
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: constructorresults
+  name: constructorresults_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - constructorid
+  from_model: constructorstandings
+  name: constructorstandings_constructorid_to_constructors_constructorid
+  to_fields:
+  - constructorid
+  to_model: constructors
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: constructorstandings
+  name: constructorstandings_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - driverid
+  from_model: driverstandings
+  name: driverstandings_driverid_to_drivers_driverid
+  to_fields:
+  - driverid
+  to_model: drivers
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: driverstandings
+  name: driverstandings_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - driverid
+  from_model: laptimes
+  name: laptimes_driverid_to_drivers_driverid
+  to_fields:
+  - driverid
+  to_model: drivers
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: laptimes
+  name: laptimes_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - driverid
+  from_model: pitstops
+  name: pitstops_driverid_to_drivers_driverid
+  to_fields:
+  - driverid
+  to_model: drivers
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: pitstops
+  name: pitstops_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - constructorid
+  from_model: qualifying
+  name: qualifying_constructorid_to_constructors_constructorid
+  to_fields:
+  - constructorid
+  to_model: constructors
+- cardinality: many_to_one
+  from_fields:
+  - driverid
+  from_model: qualifying
+  name: qualifying_driverid_to_drivers_driverid
+  to_fields:
+  - driverid
+  to_model: drivers
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: qualifying
+  name: qualifying_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - circuitid
+  from_model: races
+  name: races_circuitid_to_circuits_circuitid
+  to_fields:
+  - circuitid
+  to_model: circuits
+- cardinality: many_to_one
+  from_fields:
+  - year
+  from_model: races
+  name: races_year_to_seasons_year
+  to_fields:
+  - year
+  to_model: seasons
+- cardinality: many_to_one
+  from_fields:
+  - constructorid
+  from_model: results
+  name: results_constructorid_to_constructors_constructorid
+  to_fields:
+  - constructorid
+  to_model: constructors
+- cardinality: many_to_one
+  from_fields:
+  - driverid
+  from_model: results
+  name: results_driverid_to_drivers_driverid
+  to_fields:
+  - driverid
+  to_model: drivers
+- cardinality: many_to_one
+  from_fields:
+  - raceid
+  from_model: results
+  name: results_raceid_to_races_raceid
+  to_fields:
+  - raceid
+  to_model: races
+- cardinality: many_to_one
+  from_fields:
+  - statusid
+  from_model: results
+  name: results_statusid_to_status_statusid
+  to_fields:
+  - statusid
+  to_model: status
+schema_version: 1
+views: {}
