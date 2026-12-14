@@ -1,0 +1,412 @@
+{
+ "rule": "E2: does the m (metrics) content help on the questions a kept metric can answer?",
+ "n_covered": 25,
+ "covered_ids": [
+  555,
+  587,
+  669,
+  671,
+  750,
+  847,
+  865,
+  877,
+  894,
+  895,
+  904,
+  906,
+  915,
+  948,
+  971,
+  1002,
+  1195,
+  1361,
+  1378,
+  1380,
+  1389,
+  1404,
+  1405,
+  1409,
+  1410
+ ],
+ "old_25_ids": [
+  555,
+  587,
+  669,
+  671,
+  750,
+  847,
+  865,
+  877,
+  894,
+  895,
+  904,
+  906,
+  915,
+  948,
+  971,
+  1002,
+  1195,
+  1361,
+  1378,
+  1380,
+  1389,
+  1404,
+  1405,
+  1409,
+  1410
+ ],
+ "only_new": [],
+ "only_old": [],
+ "covering_metrics": {
+  "555": [
+   "posts.average_score"
+  ],
+  "587": [
+   "posts.average_view_count"
+  ],
+  "669": [
+   "votes.first_vote_date"
+  ],
+  "671": [
+   "badges.first_badge_date"
+  ],
+  "750": [
+   "superhero.average_weight"
+  ],
+  "847": [
+   "qualifying.min_q2"
+  ],
+  "865": [
+   "drivers.min_year_dob"
+  ],
+  "877": [
+   "drivers.min_year_dob"
+  ],
+  "894": [
+   "laptimes.min_milliseconds"
+  ],
+  "895": [
+   "laptimes.avg_lap_time"
+  ],
+  "904": [
+   "laptimes.min_milliseconds"
+  ],
+  "906": [
+   "races.min_year"
+  ],
+  "915": [
+   "drivers.min_year_dob"
+  ],
+  "948": [
+   "constructorstandings.max_points_constructorstandings"
+  ],
+  "971": [
+   "drivers.min_year_dob"
+  ],
+  "1002": [
+   "drivers.max_dob",
+   "drivers.max_dob_drivers",
+   "drivers.min_year_dob"
+  ],
+  "1195": [
+   "laboratory.avg_blood_albumin"
+  ],
+  "1361": [
+   "expense.total_expense_value",
+   "expense.total_pizza_cost"
+  ],
+  "1378": [
+   "budget.max_budget_spent"
+  ],
+  "1380": [
+   "budget.total_food_spent",
+   "budget.total_money_spent"
+  ],
+  "1389": [
+   "expense.lowest_expense_cost"
+  ],
+  "1404": [
+   "expense.total_expense_value"
+  ],
+  "1405": [
+   "budget.total_budget_amount"
+  ],
+  "1409": [
+   "expense.total_expense_2019_08_20",
+   "expense.total_expense_value"
+  ],
+  "1410": [
+   "expense.total_expense_value"
+  ]
+ },
+ "models": {
+  "ds41": {
+   "raw": {
+    "covered": {
+     "n": 25,
+     "pp": 12.0,
+     "ci95": [
+      1.0,
+      23.0
+     ],
+     "ci_excludes_0": true
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 0.0,
+     "ci95": [
+      -3.571428571428571,
+      3.7202380952380953
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "layer": {
+    "covered": {
+     "n": 25,
+     "pp": 4.0,
+     "ci95": [
+      -2.0,
+      10.0
+     ],
+     "ci_excludes_0": false
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 1.8601190476190477,
+     "ci95": [
+      -0.1488095238095238,
+      3.943452380952381
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "interaction_covered": {
+    "n": 25,
+    "pp": -8.0,
+    "ci95": [
+     -20.5,
+     4.0
+    ],
+    "ci_excludes_0": false
+   },
+   "metric_use_layer_m_cells": {
+    "covered": {
+     "turns": 200,
+     "used_kept_metric": 108,
+     "pct": 54.0,
+     "used_covering_metric": 99,
+     "pct_covering": 49.5
+    },
+    "uncovered": {
+     "turns": 1344,
+     "used_kept_metric": 55,
+     "pct": 4.092261904761905,
+     "used_covering_metric": 0,
+     "pct_covering": 0.0
+    }
+   }
+  },
+  "qwen": {
+   "raw": {
+    "covered": {
+     "n": 25,
+     "pp": 3.0,
+     "ci95": [
+      -4.0,
+      11.0
+     ],
+     "ci_excludes_0": false
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 0.0,
+     "ci95": [
+      -3.571428571428571,
+      3.7202380952380953
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "layer": {
+    "covered": {
+     "n": 25,
+     "pp": 8.0,
+     "ci95": [
+      -2.0,
+      19.5
+     ],
+     "ci_excludes_0": false
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 1.7113095238095237,
+     "ci95": [
+      -0.4464285714285714,
+      3.869047619047619
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "interaction_covered": {
+    "n": 25,
+    "pp": 5.0,
+    "ci95": [
+     -8.5,
+     20.5
+    ],
+    "ci_excludes_0": false
+   },
+   "metric_use_layer_m_cells": {
+    "covered": {
+     "turns": 200,
+     "used_kept_metric": 105,
+     "pct": 52.5,
+     "used_covering_metric": 96,
+     "pct_covering": 48.0
+    },
+    "uncovered": {
+     "turns": 1344,
+     "used_kept_metric": 36,
+     "pct": 2.6785714285714284,
+     "used_covering_metric": 0,
+     "pct_covering": 0.0
+    }
+   }
+  },
+  "haiku": {
+   "raw": {
+    "covered": {
+     "n": 25,
+     "pp": -3.0,
+     "ci95": [
+      -10.0,
+      4.0
+     ],
+     "ci_excludes_0": false
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 3.7202380952380953,
+     "ci95": [
+      0.2976190476190476,
+      7.291666666666667
+     ],
+     "ci_excludes_0": true
+    }
+   },
+   "layer": {
+    "covered": {
+     "n": 25,
+     "pp": -3.5,
+     "ci95": [
+      -12.5,
+      5.0
+     ],
+     "ci_excludes_0": false
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 0.1488095238095238,
+     "ci95": [
+      -2.083333333333333,
+      2.5297619047619047
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "interaction_covered": {
+    "n": 25,
+    "pp": -0.5,
+    "ci95": [
+     -11.5,
+     12.5
+    ],
+    "ci_excludes_0": false
+   },
+   "metric_use_layer_m_cells": {
+    "covered": {
+     "turns": 200,
+     "used_kept_metric": 119,
+     "pct": 59.5,
+     "used_covering_metric": 101,
+     "pct_covering": 50.5
+    },
+    "uncovered": {
+     "turns": 1344,
+     "used_kept_metric": 58,
+     "pct": 4.315476190476191,
+     "used_covering_metric": 0,
+     "pct_covering": 0.0
+    }
+   }
+  },
+  "luna": {
+   "raw": {
+    "covered": {
+     "n": 25,
+     "pp": 1.0,
+     "ci95": [
+      -7.000000000000001,
+      9.0
+     ],
+     "ci_excludes_0": false
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 1.7857142857142858,
+     "ci95": [
+      -0.5952380952380952,
+      4.315476190476191
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "layer": {
+    "covered": {
+     "n": 25,
+     "pp": -5.5,
+     "ci95": [
+      -11.0,
+      -0.5
+     ],
+     "ci_excludes_0": true
+    },
+    "uncovered": {
+     "n": 168,
+     "pp": 0.5952380952380952,
+     "ci95": [
+      -1.1904761904761905,
+      2.455357142857143
+     ],
+     "ci_excludes_0": false
+    }
+   },
+   "interaction_covered": {
+    "n": 25,
+    "pp": -6.5,
+    "ci95": [
+     -14.499999999999998,
+     2.0
+    ],
+    "ci_excludes_0": false
+   },
+   "metric_use_layer_m_cells": {
+    "covered": {
+     "turns": 200,
+     "used_kept_metric": 123,
+     "pct": 61.5,
+     "used_covering_metric": 109,
+     "pct_covering": 54.5
+    },
+    "uncovered": {
+     "turns": 1344,
+     "used_kept_metric": 57,
+     "pct": 4.241071428571429,
+     "used_covering_metric": 0,
+     "pct_covering": 0.0
+    }
+   }
+  }
+ }
+}

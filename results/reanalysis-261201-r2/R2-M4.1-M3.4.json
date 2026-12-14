@@ -1,0 +1,93 @@
+{
+ "offtopic": {
+  "ds41": {
+   "layer_turns": 3088,
+   "unanswered": 143,
+   "A_rule": 76,
+   "B_x1_first_match": 74
+  },
+  "qwen": {
+   "layer_turns": 3088,
+   "unanswered": 52,
+   "A_rule": 31,
+   "B_x1_first_match": 25
+  },
+  "haiku": {
+   "layer_turns": 3088,
+   "unanswered": 334,
+   "A_rule": 76,
+   "B_x1_first_match": 72
+  },
+  "luna": {
+   "layer_turns": 3088,
+   "unanswered": 399,
+   "A_rule": 159,
+   "B_x1_first_match": 146
+  }
+ },
+ "e4": {
+  "d": {
+   "questions": 11,
+   "turns": 22,
+   "grid": {
+    "acc_pct": 4.545454545454546,
+    "answered_pct": 9.090909090909092
+   },
+   "no_offtopic": {
+    "acc_pct": 50.0,
+    "answered_pct": 90.9090909090909
+   },
+   "transitions": {
+    "answered wrong -> answered wrong": 1,
+    "off-topic refusal -> answered wrong": 7,
+    "off-topic refusal -> right": 10,
+    "off-topic refusal -> unanswered": 2,
+    "right -> right": 1,
+    "unanswered -> answered wrong": 1
+   },
+   "held_out": {
+    "questions": 10,
+    "grid_run2": {
+     "acc_pct": 10.0,
+     "answered_pct": 20.0
+    },
+    "no_offtopic": {
+     "acc_pct": 55.0,
+     "answered_pct": 90.0
+    }
+   }
+  },
+  "none": {
+   "questions": 12,
+   "turns": 24,
+   "grid": {
+    "acc_pct": 0.0,
+    "answered_pct": 4.166666666666667
+   },
+   "no_offtopic": {
+    "acc_pct": 37.5,
+    "answered_pct": 58.333333333333336
+   },
+   "transitions": {
+    "answered wrong -> unanswered": 1,
+    "off-topic refusal -> answered wrong": 4,
+    "off-topic refusal -> off-topic refusal": 1,
+    "off-topic refusal -> right": 9,
+    "off-topic refusal -> unanswered": 7,
+    "unanswered -> answered wrong": 1,
+    "unanswered -> unanswered": 1
+   },
+   "held_out": {
+    "questions": 11,
+    "grid_run2": {
+     "acc_pct": 0.0,
+     "answered_pct": 9.090909090909092
+    },
+    "no_offtopic": {
+     "acc_pct": 40.90909090909091,
+     "answered_pct": 63.63636363636363
+    }
+   }
+  }
+ }
+}

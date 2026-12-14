@@ -1,0 +1,355 @@
+{
+ "metrics": [
+  {
+   "name": "abnormal_uric_acid_ratio",
+   "model": "laboratory",
+   "description": "Ratio of male patients with UA <= 8.0 to female patients with UA <= 6.5",
+   "expression": "SUM(CASE WHEN {ua} <= 8.0 AND {sex} = 'M' THEN 1 ELSE 0 END) * 1.0 / NULLIF(SUM(CASE WHEN {ua} <= 6.5 AND {sex} = 'F' THEN 1 ELSE 0 END), 0)"
+  },
+  {
+   "name": "tcho_change_1959_02_18",
+   "model": "laboratory",
+   "description": "Relative change in T-CHO for patients born on 1959-02-18 between Nov 1981 and Dec 1981",
+   "expression": "(SUM(CASE WHEN {birthday} = '1959-02-18' AND {date} LIKE '1981-11-%' THEN {t_cho} ELSE 0 END) - SUM(CASE WHEN {birthday} = '1959-02-18' AND {date} LIKE '1981-12-%' THEN {t_cho} ELSE 0 END)) * 1.0 / NULLIF(SUM(CASE WHEN {birthday} = '1959-02-18' AND {date} LIKE '1981-12-%' THEN {t_cho} ELSE 0 END), 0)"
+  },
+  {
+   "name": "acl_igm_avg_times_0_2",
+   "model": "examination",
+   "description": "Average anti-Cardiolipin IgM multiplied by 0.2",
+   "expression": "AVG({acl_igm}) * 0.2"
+  },
+  {
+   "name": "platelet_abnormal_difference",
+   "model": "laboratory",
+   "description": "Difference between count of low platelet and high platelet",
+   "expression": "SUM(CASE WHEN {plt} < 100 THEN 1 ELSE 0 END) - SUM(CASE WHEN {plt} > 400 THEN 1 ELSE 0 END)"
+  },
+  {
+   "name": "male_inpatient_outpatient_ratio",
+   "model": "patient",
+   "description": "Ratio of male inpatients to male outpatients",
+   "expression": "SUM(CASE WHEN {sex} = 'M' AND {admission} = '+' THEN 1 ELSE 0 END) * 1.0 / NULLIF(SUM(CASE WHEN {sex} = 'M' AND {admission} = '-' THEN 1 ELSE 0 END), 0)"
+  },
+  {
+   "name": "female_born_after_1930_ratio",
+   "model": "patient",
+   "description": "Proportion of female patients born after 1930 among all females",
+   "expression": "SUM(CASE WHEN CAST(SUBSTR({birthday}, 1, 4) AS INTEGER) > 1930 AND {sex} = 'F' THEN 1 ELSE 0 END) * 1.0 / NULLIF(SUM(CASE WHEN {sex} = 'F' THEN 1 ELSE 0 END), 0)"
+  },
+  {
+   "name": "sle_inpatient_outpatient_ratio",
+   "model": "patient",
+   "description": "Ratio of SLE inpatients to SLE outpatients",
+   "expression": "SUM(CASE WHEN {diagnosis} = 'SLE' AND {admission} = '+' THEN 1 ELSE 0 END) * 1.0 / NULLIF(SUM(CASE WHEN {diagnosis} = 'SLE' AND {admission} = '-' THEN 1 ELSE 0 END), 0)"
+  },
+  {
+   "name": "female_ra_percentage",
+   "model": "patient",
+   "description": "Percentage of female patients among RA patients",
+   "expression": "SUM(CASE WHEN {sex} = 'F' THEN 1 ELSE 0 END) * 100.0 / NULLIF(COUNT({sex}), 0)"
+  },
+  {
+   "name": "most_common_disease_count",
+   "model": "patient",
+   "description": "Maximum count of a diagnosis (most common disease)",
+   "aggregation": "max",
+   "field": "diagnosis"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "male",
+   "model": "patient",
+   "description": "Male patient",
+   "type": "boolean",
+   "expression": "{sex} = 'M'"
+  },
+  {
+   "name": "female",
+   "model": "patient",
+   "description": "Female patient",
+   "type": "boolean",
+   "expression": "{sex} = 'F'"
+  },
+  {
+   "name": "abnormal_uric_acid",
+   "model": "laboratory",
+   "description": "Abnormal uric acid level based on sex-specific thresholds",
+   "type": "boolean",
+   "expression": "({sex} = 'M' AND {ua} <= 8.0) OR ({sex} = 'F' AND {ua} <= 6.5)"
+  },
+  {
+   "name": "born_on_1959_02_18",
+   "model": "patient",
+   "description": "Born on 1959-02-18",
+   "type": "boolean",
+   "expression": "{birthday} = '1959-02-18'"
+  },
+  {
+   "name": "thrombosis_level_2",
+   "model": "examination",
+   "description": "Thrombosis level 2",
+   "type": "boolean",
+   "expression": "{thrombosis} = 2"
+  },
+  {
+   "name": "ana_pattern_only_s",
+   "model": "examination",
+   "description": "ANA pattern of only S",
+   "type": "boolean",
+   "expression": "{ana_pattern} = 'S'"
+  },
+  {
+   "name": "outpatient",
+   "model": "patient",
+   "description": "Followed up at the outpatient clinic",
+   "type": "boolean",
+   "expression": "{admission} = '-'"
+  },
+  {
+   "name": "inpatient",
+   "model": "patient",
+   "description": "Admitted to the hospital",
+   "type": "boolean",
+   "expression": "{admission} = '+'"
+  },
+  {
+   "name": "lab_april_1981",
+   "model": "laboratory",
+   "description": "Laboratory test in April 1981",
+   "type": "boolean",
+   "expression": "{date} LIKE '1981-04%'"
+  },
+  {
+   "name": "normal_blood_bilirubin",
+   "model": "laboratory",
+   "description": "Blood bilirubin level within the normal range",
+   "type": "boolean",
+   "expression": "{t_bil} < 2.0"
+  },
+  {
+   "name": "born_between_1936_1956",
+   "model": "patient",
+   "description": "Born between 1936 and 1956",
+   "type": "boolean",
+   "expression": "CAST(SUBSTR({birthday}, 1, 4) AS INTEGER) BETWEEN 1936 AND 1956"
+  },
+  {
+   "name": "cpk_beyond_normal",
+   "model": "laboratory",
+   "description": "Creatinine phosphokinase beyond the normal range",
+   "type": "boolean",
+   "expression": "{cpk} >= 250"
+  },
+  {
+   "name": "abnormal_platelet",
+   "model": "laboratory",
+   "description": "Abnormal platelet level",
+   "type": "boolean",
+   "expression": "{plt} <= 100 OR {plt} >= 400"
+  },
+  {
+   "name": "low_platelet",
+   "model": "laboratory",
+   "description": "Platelet level lower than normal range",
+   "type": "boolean",
+   "expression": "{plt} < 100"
+  },
+  {
+   "name": "high_platelet",
+   "model": "laboratory",
+   "description": "Platelet level higher than normal range",
+   "type": "boolean",
+   "expression": "{plt} > 400"
+  },
+  {
+   "name": "normal_wbc",
+   "model": "laboratory",
+   "description": "Normal level of white blood cells",
+   "type": "boolean",
+   "expression": "{wbc} > 3.5 AND {wbc} < 9.0"
+  },
+  {
+   "name": "abnormal_fibrinogen",
+   "model": "laboratory",
+   "description": "Abnormal fibrinogen level",
+   "type": "boolean",
+   "expression": "{fg} <= 150 OR {fg} >= 450"
+  },
+  {
+   "name": "normal_anti_scl70",
+   "model": "laboratory",
+   "description": "Normal anti-scl70",
+   "type": "boolean",
+   "expression": "{sc170} IN ('negative', '0')"
+  },
+  {
+   "name": "no_symptom",
+   "model": "examination",
+   "description": "Does not have any symptom",
+   "type": "boolean",
+   "expression": "{symptoms} IS NULL"
+  },
+  {
+   "name": "normal_cpk",
+   "model": "laboratory",
+   "description": "Normal range of creatinine phosphokinase",
+   "type": "boolean",
+   "expression": "{cpk} < 250"
+  },
+  {
+   "name": "positive_coagulation",
+   "model": "examination",
+   "description": "Positive measure of degree of coagulation",
+   "type": "boolean",
+   "expression": "{kct} = '+' OR {rvvt} = '+' OR {lac} = '+'"
+  },
+  {
+   "name": "born_after_1930",
+   "model": "patient",
+   "description": "Patient who were born after 1930",
+   "type": "boolean",
+   "expression": "CAST(SUBSTR({birthday}, 1, 4) AS INTEGER) > 1930"
+  },
+  {
+   "name": "sle_diagnosis",
+   "model": "patient",
+   "description": "Diagnosed with SLE",
+   "type": "boolean",
+   "expression": "{diagnosis} = 'SLE'"
+  },
+  {
+   "name": "came_in_1997",
+   "model": "patient",
+   "description": "Came at the hospital in 1997",
+   "type": "boolean",
+   "expression": "SUBSTR({description}, 1, 4) = '1997'"
+  },
+  {
+   "name": "most_severe_thrombosis",
+   "model": "examination",
+   "description": "The most serious thrombosis",
+   "type": "boolean",
+   "expression": "{thrombosis} = 1"
+  },
+  {
+   "name": "description_1994_02_19",
+   "model": "patient",
+   "description": "Description date 1994-02-19",
+   "type": "boolean",
+   "expression": "{description} = '1994-02-19'"
+  },
+  {
+   "name": "examination_date_1993_11_12",
+   "model": "examination",
+   "description": "Examination date 1993/11/12",
+   "type": "boolean",
+   "expression": "{examination_date} = '1993/11/12'"
+  },
+  {
+   "name": "examined_between_1987_07_06_and_1996_01_31",
+   "model": "laboratory",
+   "description": "Examined between 1987-07-06 and 1996-01-31",
+   "type": "boolean",
+   "expression": "{date} BETWEEN '1987-07-06' AND '1996-01-31'"
+  },
+  {
+   "name": "gpt_gt_30",
+   "model": "laboratory",
+   "description": "GPT level greater than 30",
+   "type": "boolean",
+   "expression": "{gpt} > 30"
+  },
+  {
+   "name": "alb_lt_4",
+   "model": "laboratory",
+   "description": "ALB level less than 4",
+   "type": "boolean",
+   "expression": "{alb} < 4"
+  },
+  {
+   "name": "born_in_1980",
+   "model": "patient",
+   "description": "Born in 1980",
+   "type": "boolean",
+   "expression": "SUBSTR({birthday}, 1, 4) = '1980'"
+  },
+  {
+   "name": "ra_diagnosis",
+   "model": "patient",
+   "description": "Diagnosis of RA",
+   "type": "boolean",
+   "expression": "{diagnosis} = 'RA'"
+  },
+  {
+   "name": "normal_uric_acid",
+   "model": "laboratory",
+   "description": "Uric acid within a normal range",
+   "type": "boolean",
+   "expression": "({ua} > 8.0 AND {sex} = 'M') OR ({ua} > 6.5 AND {sex} = 'F')"
+  },
+  {
+   "name": "gpt_gte_60",
+   "model": "laboratory",
+   "description": "ALT glutamic pylvic transaminase (GPT) exceed the normal range",
+   "type": "boolean",
+   "expression": "{gpt} >= 60"
+  },
+  {
+   "name": "gpt_gt_60",
+   "model": "laboratory",
+   "description": "ALT glutamic pylvic transaminase beyond the normal range",
+   "type": "boolean",
+   "expression": "{gpt} > 60"
+  },
+  {
+   "name": "normal_iga",
+   "model": "laboratory",
+   "description": "Normal Ig A level",
+   "type": "boolean",
+   "expression": "{iga} > 80 AND {iga} < 500"
+  },
+  {
+   "name": "first_date_after_1990",
+   "model": "patient",
+   "description": "Came to the hospital after 1990/1/1",
+   "type": "boolean",
+   "expression": "CAST(SUBSTR({first_date}, 1, 4) AS INTEGER) >= 1990"
+  },
+  {
+   "name": "abnormal_igm",
+   "model": "laboratory",
+   "description": "Abnormal Ig M level",
+   "type": "boolean",
+   "expression": "{igm} <= 40 OR {igm} >= 400"
+  },
+  {
+   "name": "normal_rnp",
+   "model": "laboratory",
+   "description": "Normal level of anti-ribonuclear protein",
+   "type": "boolean",
+   "expression": "{rnp} IN ('-', '+-')"
+  },
+  {
+   "name": "ldh_beyond_normal",
+   "model": "laboratory",
+   "description": "LDH beyond normal range",
+   "type": "boolean",
+   "expression": "{ldh} > 500"
+  },
+  {
+   "name": "severe_thrombosis",
+   "model": "examination",
+   "description": "Severe degree of thrombosis",
+   "type": "boolean",
+   "expression": "{thrombosis} = 2"
+  },
+  {
+   "name": "un_borderline",
+   "model": "laboratory",
+   "description": "Urea nitrogen (UN) just within the borderline of passing",
+   "type": "boolean",
+   "expression": "{un} = 29"
+  }
+ ]
+}

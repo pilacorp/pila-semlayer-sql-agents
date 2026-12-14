@@ -1,0 +1,1379 @@
+metrics:
+  examination.acl_iga_avg:
+    aggregation: avg
+    field: acl_iga
+    model: examination
+  examination.acl_iga_count_distinct:
+    aggregation: count_distinct
+    field: acl_iga
+    model: examination
+  examination.acl_iga_max:
+    aggregation: max
+    field: acl_iga
+    model: examination
+  examination.acl_iga_min:
+    aggregation: min
+    field: acl_iga
+    model: examination
+  examination.acl_iga_sum:
+    aggregation: sum
+    field: acl_iga
+    model: examination
+  examination.acl_igg_avg:
+    aggregation: avg
+    field: acl_igg
+    model: examination
+  examination.acl_igg_count_distinct:
+    aggregation: count_distinct
+    field: acl_igg
+    model: examination
+  examination.acl_igg_max:
+    aggregation: max
+    field: acl_igg
+    model: examination
+  examination.acl_igg_min:
+    aggregation: min
+    field: acl_igg
+    model: examination
+  examination.acl_igg_sum:
+    aggregation: sum
+    field: acl_igg
+    model: examination
+  examination.acl_igm_avg:
+    aggregation: avg
+    field: acl_igm
+    model: examination
+  examination.acl_igm_count_distinct:
+    aggregation: count_distinct
+    field: acl_igm
+    model: examination
+  examination.acl_igm_max:
+    aggregation: max
+    field: acl_igm
+    model: examination
+  examination.acl_igm_min:
+    aggregation: min
+    field: acl_igm
+    model: examination
+  examination.acl_igm_sum:
+    aggregation: sum
+    field: acl_igm
+    model: examination
+  examination.ana_avg:
+    aggregation: avg
+    field: ana
+    model: examination
+  examination.ana_count_distinct:
+    aggregation: count_distinct
+    field: ana
+    model: examination
+  examination.ana_max:
+    aggregation: max
+    field: ana
+    model: examination
+  examination.ana_min:
+    aggregation: min
+    field: ana
+    model: examination
+  examination.ana_pattern_count_distinct:
+    aggregation: count_distinct
+    field: ana_pattern
+    model: examination
+  examination.ana_sum:
+    aggregation: sum
+    field: ana
+    model: examination
+  examination.diagnosis_count_distinct:
+    aggregation: count_distinct
+    field: diagnosis
+    model: examination
+  examination.examination_date_count_distinct:
+    aggregation: count_distinct
+    field: examination_date
+    model: examination
+  examination.id_avg:
+    aggregation: avg
+    field: id
+    model: examination
+  examination.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: examination
+  examination.id_max:
+    aggregation: max
+    field: id
+    model: examination
+  examination.id_min:
+    aggregation: min
+    field: id
+    model: examination
+  examination.id_sum:
+    aggregation: sum
+    field: id
+    model: examination
+  examination.kct_count_distinct:
+    aggregation: count_distinct
+    field: kct
+    model: examination
+  examination.lac_count_distinct:
+    aggregation: count_distinct
+    field: lac
+    model: examination
+  examination.rvvt_count_distinct:
+    aggregation: count_distinct
+    field: rvvt
+    model: examination
+  examination.symptoms_count_distinct:
+    aggregation: count_distinct
+    field: symptoms
+    model: examination
+  examination.thrombosis_avg:
+    aggregation: avg
+    field: thrombosis
+    model: examination
+  examination.thrombosis_count_distinct:
+    aggregation: count_distinct
+    field: thrombosis
+    model: examination
+  examination.thrombosis_max:
+    aggregation: max
+    field: thrombosis
+    model: examination
+  examination.thrombosis_min:
+    aggregation: min
+    field: thrombosis
+    model: examination
+  examination.thrombosis_sum:
+    aggregation: sum
+    field: thrombosis
+    model: examination
+  examination.total_count:
+    aggregation: count_distinct
+    description: Number of distinct examination.id (see field description)
+    field: id
+    model: examination
+    synonyms:
+    - số lượng examination
+    - tổng số examination
+    - bao nhiêu examination
+    - examination
+  laboratory.alb_avg:
+    aggregation: avg
+    field: alb
+    model: laboratory
+  laboratory.alb_count_distinct:
+    aggregation: count_distinct
+    field: alb
+    model: laboratory
+  laboratory.alb_max:
+    aggregation: max
+    field: alb
+    model: laboratory
+  laboratory.alb_min:
+    aggregation: min
+    field: alb
+    model: laboratory
+  laboratory.alb_sum:
+    aggregation: sum
+    field: alb
+    model: laboratory
+  laboratory.alp_avg:
+    aggregation: avg
+    field: alp
+    model: laboratory
+  laboratory.alp_count_distinct:
+    aggregation: count_distinct
+    field: alp
+    model: laboratory
+  laboratory.alp_max:
+    aggregation: max
+    field: alp
+    model: laboratory
+  laboratory.alp_min:
+    aggregation: min
+    field: alp
+    model: laboratory
+  laboratory.alp_sum:
+    aggregation: sum
+    field: alp
+    model: laboratory
+  laboratory.aptt_avg:
+    aggregation: avg
+    field: aptt
+    model: laboratory
+  laboratory.aptt_count_distinct:
+    aggregation: count_distinct
+    field: aptt
+    model: laboratory
+  laboratory.aptt_max:
+    aggregation: max
+    field: aptt
+    model: laboratory
+  laboratory.aptt_min:
+    aggregation: min
+    field: aptt
+    model: laboratory
+  laboratory.aptt_sum:
+    aggregation: sum
+    field: aptt
+    model: laboratory
+  laboratory.c3_avg:
+    aggregation: avg
+    field: c3
+    model: laboratory
+  laboratory.c3_count_distinct:
+    aggregation: count_distinct
+    field: c3
+    model: laboratory
+  laboratory.c3_max:
+    aggregation: max
+    field: c3
+    model: laboratory
+  laboratory.c3_min:
+    aggregation: min
+    field: c3
+    model: laboratory
+  laboratory.c3_sum:
+    aggregation: sum
+    field: c3
+    model: laboratory
+  laboratory.c4_avg:
+    aggregation: avg
+    field: c4
+    model: laboratory
+  laboratory.c4_count_distinct:
+    aggregation: count_distinct
+    field: c4
+    model: laboratory
+  laboratory.c4_max:
+    aggregation: max
+    field: c4
+    model: laboratory
+  laboratory.c4_min:
+    aggregation: min
+    field: c4
+    model: laboratory
+  laboratory.c4_sum:
+    aggregation: sum
+    field: c4
+    model: laboratory
+  laboratory.centromea_count_distinct:
+    aggregation: count_distinct
+    field: centromea
+    model: laboratory
+  laboratory.cpk_avg:
+    aggregation: avg
+    field: cpk
+    model: laboratory
+  laboratory.cpk_count_distinct:
+    aggregation: count_distinct
+    field: cpk
+    model: laboratory
+  laboratory.cpk_max:
+    aggregation: max
+    field: cpk
+    model: laboratory
+  laboratory.cpk_min:
+    aggregation: min
+    field: cpk
+    model: laboratory
+  laboratory.cpk_sum:
+    aggregation: sum
+    field: cpk
+    model: laboratory
+  laboratory.cre_avg:
+    aggregation: avg
+    field: cre
+    model: laboratory
+  laboratory.cre_count_distinct:
+    aggregation: count_distinct
+    field: cre
+    model: laboratory
+  laboratory.cre_max:
+    aggregation: max
+    field: cre
+    model: laboratory
+  laboratory.cre_min:
+    aggregation: min
+    field: cre
+    model: laboratory
+  laboratory.cre_sum:
+    aggregation: sum
+    field: cre
+    model: laboratory
+  laboratory.crp_count_distinct:
+    aggregation: count_distinct
+    field: crp
+    model: laboratory
+  laboratory.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: laboratory
+  laboratory.dna_count_distinct:
+    aggregation: count_distinct
+    field: dna
+    model: laboratory
+  laboratory.dna_ii_avg:
+    aggregation: avg
+    field: dna_ii
+    model: laboratory
+  laboratory.dna_ii_count_distinct:
+    aggregation: count_distinct
+    field: dna_ii
+    model: laboratory
+  laboratory.dna_ii_max:
+    aggregation: max
+    field: dna_ii
+    model: laboratory
+  laboratory.dna_ii_min:
+    aggregation: min
+    field: dna_ii
+    model: laboratory
+  laboratory.dna_ii_sum:
+    aggregation: sum
+    field: dna_ii
+    model: laboratory
+  laboratory.fg_avg:
+    aggregation: avg
+    field: fg
+    model: laboratory
+  laboratory.fg_count_distinct:
+    aggregation: count_distinct
+    field: fg
+    model: laboratory
+  laboratory.fg_max:
+    aggregation: max
+    field: fg
+    model: laboratory
+  laboratory.fg_min:
+    aggregation: min
+    field: fg
+    model: laboratory
+  laboratory.fg_sum:
+    aggregation: sum
+    field: fg
+    model: laboratory
+  laboratory.glu_avg:
+    aggregation: avg
+    field: glu
+    model: laboratory
+  laboratory.glu_count_distinct:
+    aggregation: count_distinct
+    field: glu
+    model: laboratory
+  laboratory.glu_max:
+    aggregation: max
+    field: glu
+    model: laboratory
+  laboratory.glu_min:
+    aggregation: min
+    field: glu
+    model: laboratory
+  laboratory.glu_sum:
+    aggregation: sum
+    field: glu
+    model: laboratory
+  laboratory.got_avg:
+    aggregation: avg
+    field: got
+    model: laboratory
+  laboratory.got_count_distinct:
+    aggregation: count_distinct
+    field: got
+    model: laboratory
+  laboratory.got_max:
+    aggregation: max
+    field: got
+    model: laboratory
+  laboratory.got_min:
+    aggregation: min
+    field: got
+    model: laboratory
+  laboratory.got_sum:
+    aggregation: sum
+    field: got
+    model: laboratory
+  laboratory.gpt_avg:
+    aggregation: avg
+    field: gpt
+    model: laboratory
+  laboratory.gpt_count_distinct:
+    aggregation: count_distinct
+    field: gpt
+    model: laboratory
+  laboratory.gpt_max:
+    aggregation: max
+    field: gpt
+    model: laboratory
+  laboratory.gpt_min:
+    aggregation: min
+    field: gpt
+    model: laboratory
+  laboratory.gpt_sum:
+    aggregation: sum
+    field: gpt
+    model: laboratory
+  laboratory.hct_avg:
+    aggregation: avg
+    field: hct
+    model: laboratory
+  laboratory.hct_count_distinct:
+    aggregation: count_distinct
+    field: hct
+    model: laboratory
+  laboratory.hct_max:
+    aggregation: max
+    field: hct
+    model: laboratory
+  laboratory.hct_min:
+    aggregation: min
+    field: hct
+    model: laboratory
+  laboratory.hct_sum:
+    aggregation: sum
+    field: hct
+    model: laboratory
+  laboratory.hgb_avg:
+    aggregation: avg
+    field: hgb
+    model: laboratory
+  laboratory.hgb_count_distinct:
+    aggregation: count_distinct
+    field: hgb
+    model: laboratory
+  laboratory.hgb_max:
+    aggregation: max
+    field: hgb
+    model: laboratory
+  laboratory.hgb_min:
+    aggregation: min
+    field: hgb
+    model: laboratory
+  laboratory.hgb_sum:
+    aggregation: sum
+    field: hgb
+    model: laboratory
+  laboratory.id_avg:
+    aggregation: avg
+    field: id
+    model: laboratory
+  laboratory.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: laboratory
+  laboratory.id_max:
+    aggregation: max
+    field: id
+    model: laboratory
+  laboratory.id_min:
+    aggregation: min
+    field: id
+    model: laboratory
+  laboratory.id_sum:
+    aggregation: sum
+    field: id
+    model: laboratory
+  laboratory.iga_avg:
+    aggregation: avg
+    field: iga
+    model: laboratory
+  laboratory.iga_count_distinct:
+    aggregation: count_distinct
+    field: iga
+    model: laboratory
+  laboratory.iga_max:
+    aggregation: max
+    field: iga
+    model: laboratory
+  laboratory.iga_min:
+    aggregation: min
+    field: iga
+    model: laboratory
+  laboratory.iga_sum:
+    aggregation: sum
+    field: iga
+    model: laboratory
+  laboratory.igg_avg:
+    aggregation: avg
+    field: igg
+    model: laboratory
+  laboratory.igg_count_distinct:
+    aggregation: count_distinct
+    field: igg
+    model: laboratory
+  laboratory.igg_max:
+    aggregation: max
+    field: igg
+    model: laboratory
+  laboratory.igg_min:
+    aggregation: min
+    field: igg
+    model: laboratory
+  laboratory.igg_sum:
+    aggregation: sum
+    field: igg
+    model: laboratory
+  laboratory.igm_avg:
+    aggregation: avg
+    field: igm
+    model: laboratory
+  laboratory.igm_count_distinct:
+    aggregation: count_distinct
+    field: igm
+    model: laboratory
+  laboratory.igm_max:
+    aggregation: max
+    field: igm
+    model: laboratory
+  laboratory.igm_min:
+    aggregation: min
+    field: igm
+    model: laboratory
+  laboratory.igm_sum:
+    aggregation: sum
+    field: igm
+    model: laboratory
+  laboratory.ldh_avg:
+    aggregation: avg
+    field: ldh
+    model: laboratory
+  laboratory.ldh_count_distinct:
+    aggregation: count_distinct
+    field: ldh
+    model: laboratory
+  laboratory.ldh_max:
+    aggregation: max
+    field: ldh
+    model: laboratory
+  laboratory.ldh_min:
+    aggregation: min
+    field: ldh
+    model: laboratory
+  laboratory.ldh_sum:
+    aggregation: sum
+    field: ldh
+    model: laboratory
+  laboratory.pic_avg:
+    aggregation: avg
+    field: pic
+    model: laboratory
+  laboratory.pic_count_distinct:
+    aggregation: count_distinct
+    field: pic
+    model: laboratory
+  laboratory.pic_max:
+    aggregation: max
+    field: pic
+    model: laboratory
+  laboratory.pic_min:
+    aggregation: min
+    field: pic
+    model: laboratory
+  laboratory.pic_sum:
+    aggregation: sum
+    field: pic
+    model: laboratory
+  laboratory.plt_avg:
+    aggregation: avg
+    field: plt
+    model: laboratory
+  laboratory.plt_count_distinct:
+    aggregation: count_distinct
+    field: plt
+    model: laboratory
+  laboratory.plt_max:
+    aggregation: max
+    field: plt
+    model: laboratory
+  laboratory.plt_min:
+    aggregation: min
+    field: plt
+    model: laboratory
+  laboratory.plt_sum:
+    aggregation: sum
+    field: plt
+    model: laboratory
+  laboratory.pt_avg:
+    aggregation: avg
+    field: pt
+    model: laboratory
+  laboratory.pt_count_distinct:
+    aggregation: count_distinct
+    field: pt
+    model: laboratory
+  laboratory.pt_max:
+    aggregation: max
+    field: pt
+    model: laboratory
+  laboratory.pt_min:
+    aggregation: min
+    field: pt
+    model: laboratory
+  laboratory.pt_sum:
+    aggregation: sum
+    field: pt
+    model: laboratory
+  laboratory.ra_count_distinct:
+    aggregation: count_distinct
+    field: ra
+    model: laboratory
+  laboratory.rbc_avg:
+    aggregation: avg
+    field: rbc
+    model: laboratory
+  laboratory.rbc_count_distinct:
+    aggregation: count_distinct
+    field: rbc
+    model: laboratory
+  laboratory.rbc_max:
+    aggregation: max
+    field: rbc
+    model: laboratory
+  laboratory.rbc_min:
+    aggregation: min
+    field: rbc
+    model: laboratory
+  laboratory.rbc_sum:
+    aggregation: sum
+    field: rbc
+    model: laboratory
+  laboratory.rf_count_distinct:
+    aggregation: count_distinct
+    field: rf
+    model: laboratory
+  laboratory.rnp_count_distinct:
+    aggregation: count_distinct
+    field: rnp
+    model: laboratory
+  laboratory.sc170_count_distinct:
+    aggregation: count_distinct
+    field: sc170
+    model: laboratory
+  laboratory.sm_count_distinct:
+    aggregation: count_distinct
+    field: sm
+    model: laboratory
+  laboratory.ssa_count_distinct:
+    aggregation: count_distinct
+    field: ssa
+    model: laboratory
+  laboratory.ssb_count_distinct:
+    aggregation: count_distinct
+    field: ssb
+    model: laboratory
+  laboratory.t_bil_avg:
+    aggregation: avg
+    field: t_bil
+    model: laboratory
+  laboratory.t_bil_count_distinct:
+    aggregation: count_distinct
+    field: t_bil
+    model: laboratory
+  laboratory.t_bil_max:
+    aggregation: max
+    field: t_bil
+    model: laboratory
+  laboratory.t_bil_min:
+    aggregation: min
+    field: t_bil
+    model: laboratory
+  laboratory.t_bil_sum:
+    aggregation: sum
+    field: t_bil
+    model: laboratory
+  laboratory.t_cho_avg:
+    aggregation: avg
+    field: t_cho
+    model: laboratory
+  laboratory.t_cho_count_distinct:
+    aggregation: count_distinct
+    field: t_cho
+    model: laboratory
+  laboratory.t_cho_max:
+    aggregation: max
+    field: t_cho
+    model: laboratory
+  laboratory.t_cho_min:
+    aggregation: min
+    field: t_cho
+    model: laboratory
+  laboratory.t_cho_sum:
+    aggregation: sum
+    field: t_cho
+    model: laboratory
+  laboratory.tat2_avg:
+    aggregation: avg
+    field: tat2
+    model: laboratory
+  laboratory.tat2_count_distinct:
+    aggregation: count_distinct
+    field: tat2
+    model: laboratory
+  laboratory.tat2_max:
+    aggregation: max
+    field: tat2
+    model: laboratory
+  laboratory.tat2_min:
+    aggregation: min
+    field: tat2
+    model: laboratory
+  laboratory.tat2_sum:
+    aggregation: sum
+    field: tat2
+    model: laboratory
+  laboratory.tat_avg:
+    aggregation: avg
+    field: tat
+    model: laboratory
+  laboratory.tat_count_distinct:
+    aggregation: count_distinct
+    field: tat
+    model: laboratory
+  laboratory.tat_max:
+    aggregation: max
+    field: tat
+    model: laboratory
+  laboratory.tat_min:
+    aggregation: min
+    field: tat
+    model: laboratory
+  laboratory.tat_sum:
+    aggregation: sum
+    field: tat
+    model: laboratory
+  laboratory.tg_avg:
+    aggregation: avg
+    field: tg
+    model: laboratory
+  laboratory.tg_count_distinct:
+    aggregation: count_distinct
+    field: tg
+    model: laboratory
+  laboratory.tg_max:
+    aggregation: max
+    field: tg
+    model: laboratory
+  laboratory.tg_min:
+    aggregation: min
+    field: tg
+    model: laboratory
+  laboratory.tg_sum:
+    aggregation: sum
+    field: tg
+    model: laboratory
+  laboratory.total_count:
+    aggregation: count_distinct
+    description: Number of distinct laboratory.id (see field description)
+    field: id
+    model: laboratory
+    synonyms:
+    - số lượng laboratory
+    - tổng số laboratory
+    - bao nhiêu laboratory
+    - laboratory
+  laboratory.tp_avg:
+    aggregation: avg
+    field: tp
+    model: laboratory
+  laboratory.tp_count_distinct:
+    aggregation: count_distinct
+    field: tp
+    model: laboratory
+  laboratory.tp_max:
+    aggregation: max
+    field: tp
+    model: laboratory
+  laboratory.tp_min:
+    aggregation: min
+    field: tp
+    model: laboratory
+  laboratory.tp_sum:
+    aggregation: sum
+    field: tp
+    model: laboratory
+  laboratory.u_pro_count_distinct:
+    aggregation: count_distinct
+    field: u_pro
+    model: laboratory
+  laboratory.ua_avg:
+    aggregation: avg
+    field: ua
+    model: laboratory
+  laboratory.ua_count_distinct:
+    aggregation: count_distinct
+    field: ua
+    model: laboratory
+  laboratory.ua_max:
+    aggregation: max
+    field: ua
+    model: laboratory
+  laboratory.ua_min:
+    aggregation: min
+    field: ua
+    model: laboratory
+  laboratory.ua_sum:
+    aggregation: sum
+    field: ua
+    model: laboratory
+  laboratory.un_avg:
+    aggregation: avg
+    field: un
+    model: laboratory
+  laboratory.un_count_distinct:
+    aggregation: count_distinct
+    field: un
+    model: laboratory
+  laboratory.un_max:
+    aggregation: max
+    field: un
+    model: laboratory
+  laboratory.un_min:
+    aggregation: min
+    field: un
+    model: laboratory
+  laboratory.un_sum:
+    aggregation: sum
+    field: un
+    model: laboratory
+  laboratory.wbc_avg:
+    aggregation: avg
+    field: wbc
+    model: laboratory
+  laboratory.wbc_count_distinct:
+    aggregation: count_distinct
+    field: wbc
+    model: laboratory
+  laboratory.wbc_max:
+    aggregation: max
+    field: wbc
+    model: laboratory
+  laboratory.wbc_min:
+    aggregation: min
+    field: wbc
+    model: laboratory
+  laboratory.wbc_sum:
+    aggregation: sum
+    field: wbc
+    model: laboratory
+  patient.admission_count_distinct:
+    aggregation: count_distinct
+    field: admission
+    model: patient
+  patient.birthday_count_distinct:
+    aggregation: count_distinct
+    field: birthday
+    model: patient
+  patient.description_count_distinct:
+    aggregation: count_distinct
+    field: description
+    model: patient
+  patient.diagnosis_count_distinct:
+    aggregation: count_distinct
+    field: diagnosis
+    model: patient
+  patient.first_date_count_distinct:
+    aggregation: count_distinct
+    field: first_date
+    model: patient
+  patient.id_avg:
+    aggregation: avg
+    field: id
+    model: patient
+  patient.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: patient
+  patient.id_max:
+    aggregation: max
+    field: id
+    model: patient
+  patient.id_min:
+    aggregation: min
+    field: id
+    model: patient
+  patient.id_sum:
+    aggregation: sum
+    field: id
+    model: patient
+  patient.sex_count_distinct:
+    aggregation: count_distinct
+    field: sex
+    model: patient
+  patient.total_count:
+    aggregation: count_distinct
+    description: Number of distinct patient.id (see field description)
+    field: id
+    model: patient
+    synonyms:
+    - số lượng patient
+    - tổng số patient
+    - bao nhiêu patient
+    - patient
+models:
+  examination:
+    fields:
+      acl_iga:
+        column: aCL IgA
+        description: anti-Cardiolipin antibody (IgA) concentration
+        display_name: anti-Cardiolipin antibody (IgA) concentration
+        type: integer
+      acl_igg:
+        column: aCL IgG
+        description: anti-Cardiolipin antibody (IgG) concentration
+        display_name: anti-Cardiolipin antibody (IgG)
+        type: number
+      acl_igm:
+        column: aCL IgM
+        description: anti-Cardiolipin antibody (IgM) concentration
+        display_name: anti-Cardiolipin antibody (IgM)
+        type: number
+      ana:
+        column: ana
+        description: anti-nucleus antibody concentration
+        display_name: anti-nucleus antibody
+        type: integer
+      ana_pattern:
+        column: ANA Pattern
+        description: pattern observed in the sheet of ANA examination
+        display_name: pattern observed in the sheet of ANA examination
+        type: string
+      diagnosis:
+        column: diagnosis
+        description: disease names
+        type: string
+      examination_date:
+        column: Examination Date
+        description: Examination Date
+        type: string
+      id:
+        column: id
+        description: identification of the patient
+        type: integer
+      kct:
+        column: kct
+        description: 'measure of degree of coagulation. Values: +: positive
+
+
+          -: negative'
+        display_name: measure of degree of coagulation
+        type: string
+      lac:
+        column: lac
+        description: 'measure of degree of coagulation. Values: +: positive
+
+
+          -: negative'
+        display_name: measure of degree of coagulation
+        type: string
+      rvvt:
+        column: rvvt
+        description: 'measure of degree of coagulation. Values: +: positive
+
+
+          -: negative'
+        display_name: measure of degree of coagulation
+        type: string
+      symptoms:
+        column: symptoms
+        description: other symptoms observed
+        type: string
+      thrombosis:
+        column: thrombosis
+        description: 'degree of thrombosis. Values: 0: negative (no thrombosis)
+
+          1: positive (the most serious)
+
+          2: positive (severe)3: positive (mild)'
+        type: integer
+    source:
+      schema: public
+      table: examination
+  laboratory:
+    fields:
+      alb:
+        column: alb
+        description: 'albumin. Values: Commonsense evidence:
+
+
+          Normal range: 3.5 < N < 5.5'
+        display_name: albumin
+        type: number
+      alp:
+        column: alp
+        description: 'alkaliphophatase. Values: Commonsense evidence:
+
+
+          Normal range: N < 300'
+        display_name: alkaliphophatase
+        type: integer
+      aptt:
+        column: aptt
+        description: 'activated partial prothrombin time. Values: Commonsense evidence:
+
+
+          Normal range: N < 45'
+        display_name: activated partial prothrombin time
+        type: integer
+      c3:
+        column: c3
+        description: 'complement 3. Values: Commonsense evidence:
+
+
+          Normal range: N > 35'
+        display_name: complement 3
+        type: integer
+      c4:
+        column: c4
+        description: 'complement 4. Values: Commonsense evidence:
+
+
+          Normal range: N > 10'
+        display_name: complement 4
+        type: integer
+      centromea:
+        column: centromea
+        description: 'anti-centromere. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: anti-centromere
+        type: string
+      cpk:
+        column: cpk
+        description: 'creatinine phosphokinase. Values: Commonsense evidence:
+
+          Normal range: N < 250'
+        display_name: creatinine phosphokinase
+        type: integer
+      cre:
+        column: cre
+        description: 'creatinine. Values: Commonsense evidence:
+
+
+          Normal range: N < 1.5'
+        display_name: creatinine
+        type: number
+      crp:
+        column: crp
+        description: 'C-reactive protein. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-, or N < 1.0'
+        display_name: C-reactive protein
+        type: string
+      date:
+        column: date
+        description: Date of the laboratory tests (YYMMDD)
+        type: string
+      dna:
+        column: dna
+        description: 'anti-DNA. Values: Commonsense evidence:
+
+
+          Normal range: N < 8'
+        display_name: anti-DNA
+        type: string
+      dna_ii:
+        column: DNA-II
+        description: 'anti-DNA. Values: Commonsense evidence:
+
+
+          Normal range: N < 8'
+        display_name: anti-DNA
+        type: integer
+      fg:
+        column: fg
+        description: 'fibrinogen. Values: Commonsense evidence:
+
+
+          Normal range: 150 < N < 450'
+        display_name: fibrinogen
+        type: number
+      glu:
+        column: glu
+        description: 'blood glucose. Values: Commonsense evidence:
+
+          Normal range: N < 180'
+        display_name: blood glucose
+        type: integer
+      got:
+        column: got
+        description: 'AST glutamic oxaloacetic transaminase. Values: Commonsense evidence:
+
+
+          Normal range: N < 60'
+        display_name: AST glutamic oxaloacetic transaminase
+        type: integer
+      gpt:
+        column: gpt
+        description: 'ALT glutamic pyruvic transaminase. Values: Commonsense evidence:
+
+
+          Normal range: N < 60'
+        display_name: ALT glutamic pyruvic transaminase
+        type: integer
+      hct:
+        column: hct
+        description: 'Hematoclit. Values: Commonsense evidence:
+
+          Normal range: 29 < N < 52'
+        display_name: Hematoclit
+        type: number
+      hgb:
+        column: hgb
+        description: 'Hemoglobin. Values: Commonsense evidence:
+
+
+          Normal range: 10 < N < 17'
+        display_name: Hemoglobin
+        type: number
+      id:
+        column: id
+        description: identification of the patient
+        type: integer
+      iga:
+        column: iga
+        description: 'Ig A. Values: Commonsense evidence:
+
+
+          Normal range: 80 < N < 500'
+        display_name: Ig A
+        type: integer
+      igg:
+        column: igg
+        description: 'Ig G. Values: Commonsense evidence:
+
+
+          Normal range: 900 < N < 2000'
+        display_name: Ig G
+        type: integer
+      igm:
+        column: igm
+        description: 'Ig M. Values: Commonsense evidence:
+
+
+          Normal range: 40 < N < 400'
+        display_name: Ig M
+        type: integer
+      ldh:
+        column: ldh
+        description: 'lactate dehydrogenase. Values: Commonsense evidence:
+
+
+          Normal range: N < 500'
+        display_name: lactate dehydrogenase
+        type: integer
+      pic:
+        column: pic
+        type: integer
+      plt:
+        column: plt
+        description: 'platelet. Values: Commonsense evidence:
+
+
+          Normal range: 100 < N < 400'
+        display_name: platelet
+        type: integer
+      pt:
+        column: pt
+        description: 'prothrombin time. Values: Commonsense evidence:
+
+
+          Normal range: N < 14'
+        display_name: prothrombin time
+        type: number
+      ra:
+        column: ra
+        description: 'Rhuematoid Factor. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: Rhuematoid Factor
+        type: string
+      rbc:
+        column: rbc
+        description: 'Red blood cell. Values: Commonsense evidence:
+
+
+          Normal range: 3.5 < N < 6.0'
+        display_name: Red blood cell
+        type: number
+      rf:
+        column: rf
+        description: 'RAHA. Values: Commonsense evidence:
+
+
+          Normal range: N < 20'
+        display_name: RAHA
+        type: string
+      rnp:
+        column: rnp
+        description: 'anti-ribonuclear protein. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: anti-ribonuclear protein
+        type: string
+      sc170:
+        column: sc170
+        description: 'anti-scl70. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: anti-scl70
+        type: string
+      sm:
+        column: sm
+        description: 'anti-SM. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: anti-SM
+        type: string
+      ssa:
+        column: ssa
+        description: 'anti-SSA. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: anti-SSA
+        type: string
+      ssb:
+        column: ssb
+        description: 'anti-SSB. Values: Commonsense evidence:
+
+
+          Normal range: N= -, +-'
+        display_name: anti-SSB
+        type: string
+      t_bil:
+        column: T-BIL
+        description: 'total bilirubin. Values: Commonsense evidence:
+
+
+          Normal range: N < 2.0'
+        display_name: total bilirubin
+        type: number
+      t_cho:
+        column: T-CHO
+        description: 'total cholesterol. Values: Commonsense evidence:
+
+          Normal range: N < 250'
+        display_name: total cholesterol
+        type: integer
+      tat:
+        column: tat
+        type: integer
+      tat2:
+        column: tat2
+        type: integer
+      tg:
+        column: tg
+        description: 'triglyceride. Values: Commonsense evidence:
+
+
+          Normal range: N < 200'
+        display_name: triglyceride
+        type: integer
+      tp:
+        column: tp
+        description: 'total protein. Values: Commonsense evidence:
+
+
+          Normal range: 6.0 < N < 8.5'
+        display_name: total protein
+        type: number
+      u_pro:
+        column: U-PRO
+        description: 'proteinuria. Values: Commonsense evidence:
+
+
+          Normal range: 0 < N < 30'
+        display_name: proteinuria
+        type: string
+      ua:
+        column: ua
+        description: 'uric acid. Values: Commonsense evidence:
+
+
+          Normal range: N > 8.0 (Male)N > 6.5 (Female)'
+        display_name: uric acid
+        type: number
+      un:
+        column: un
+        description: 'urea nitrogen. Values: Commonsense evidence:
+
+
+          Normal range: N < 30'
+        display_name: urea nitrogen
+        type: integer
+      wbc:
+        column: wbc
+        description: 'White blood cell. Values: Commonsense evidence:
+
+          Normal range: 3.5 < N < 9.0'
+        display_name: White blood cell
+        type: number
+    primary_key:
+    - id
+    - date
+    source:
+      schema: public
+      table: laboratory
+  patient:
+    fields:
+      admission:
+        column: admission
+        description: 'patient was admitted to the hospital (+) or followed at the
+          outpatient clinic (-). Values: patient was admitted to the hospital (+)
+          or followed at the outpatient clinic (-)'
+        type: string
+      birthday:
+        column: birthday
+        description: Birthday
+        type: string
+      description:
+        column: description
+        description: 'the first date when a patient data was recorded. Values: null
+          or empty: not recorded'
+        type: string
+      diagnosis:
+        column: diagnosis
+        description: disease names
+        type: string
+      first_date:
+        column: First Date
+        description: the date when a patient came to the hospital
+        type: string
+      id:
+        column: id
+        description: identification of the patient
+        type: integer
+      sex:
+        column: sex
+        description: 'Sex. Values: F: female; M: male'
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: patient
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - id
+  from_model: examination
+  name: examination_id_to_patient_id
+  to_fields:
+  - id
+  to_model: patient
+- cardinality: many_to_one
+  from_fields:
+  - id
+  from_model: laboratory
+  name: laboratory_id_to_patient_id
+  to_fields:
+  - id
+  to_model: patient
+schema_version: 1
+views: {}

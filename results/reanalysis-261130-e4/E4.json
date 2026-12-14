@@ -1,0 +1,130 @@
+{
+ "d": {
+  "grid": {
+   "relaxed_pct": 52.07253886010363,
+   "strict_pct": 24.352331606217618,
+   "answered_pct": 88.60103626943005,
+   "offtopic_refusals": 19,
+   "unanswered_after_guard_pct": 25.0,
+   "errors": 0
+  },
+  "no_offtopic": {
+   "relaxed_pct": 47.409326424870464,
+   "strict_pct": 24.61139896373057,
+   "answered_pct": 90.41450777202073,
+   "offtopic_refusals": 2,
+   "unanswered_after_guard_pct": 45.945945945945944,
+   "errors": 0
+  },
+  "delta_relaxed": {
+   "n": 193,
+   "pp": -4.66321243523316,
+   "ci95": [
+    -9.585492227979273,
+    0.2590673575129534
+   ],
+   "ci_excludes_0": false
+  },
+  "mcnemar_relaxed": [
+   {
+    "run": 1,
+    "only_grid": 23,
+    "only_no_offtopic": 17,
+    "p": 0.42959050784338615
+   },
+   {
+    "run": 2,
+    "only_grid": 26,
+    "only_no_offtopic": 14,
+    "p": 0.0806904677519924
+   }
+  ],
+  "delta_strict": {
+   "n": 193,
+   "pp": 0.25906735751295334,
+   "ci95": [
+    -3.8860103626943006,
+    4.404145077720207
+   ],
+   "ci_excludes_0": false
+  },
+  "mcnemar_strict": [
+   {
+    "run": 1,
+    "only_grid": 14,
+    "only_no_offtopic": 12,
+    "p": 0.8450189828872681
+   },
+   {
+    "run": 2,
+    "only_grid": 12,
+    "only_no_offtopic": 15,
+    "p": 0.7011080384254456
+   }
+  ]
+ },
+ "none": {
+  "grid": {
+   "relaxed_pct": 51.295336787564764,
+   "strict_pct": 27.202072538860104,
+   "answered_pct": 86.01036269430051,
+   "offtopic_refusals": 21,
+   "unanswered_after_guard_pct": 27.77777777777778,
+   "errors": 0
+  },
+  "no_offtopic": {
+   "relaxed_pct": 46.89119170984456,
+   "strict_pct": 25.38860103626943,
+   "answered_pct": 87.30569948186529,
+   "offtopic_refusals": 2,
+   "unanswered_after_guard_pct": 34.69387755102041,
+   "errors": 0
+  },
+  "delta_relaxed": {
+   "n": 193,
+   "pp": -4.404145077720207,
+   "ci95": [
+    -9.32642487046632,
+    0.5181347150259068
+   ],
+   "ci_excludes_0": false
+  },
+  "mcnemar_relaxed": [
+   {
+    "run": 1,
+    "only_grid": 22,
+    "only_no_offtopic": 13,
+    "p": 0.17546524899080396
+   },
+   {
+    "run": 2,
+    "only_grid": 21,
+    "only_no_offtopic": 13,
+    "p": 0.22948101302608848
+   }
+  ],
+  "delta_strict": {
+   "n": 193,
+   "pp": -1.8134715025906736,
+   "ci95": [
+    -5.958549222797927,
+    2.33160621761658
+   ],
+   "ci_excludes_0": false
+  },
+  "mcnemar_strict": [
+   {
+    "run": 1,
+    "only_grid": 10,
+    "only_no_offtopic": 17,
+    "p": 0.24778856337070465
+   },
+   {
+    "run": 2,
+    "only_grid": 22,
+    "only_no_offtopic": 8,
+    "p": 0.016124801710247993
+   }
+  ]
+ }
+}

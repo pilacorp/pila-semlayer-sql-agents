@@ -1,0 +1,1229 @@
+metrics:
+  account.account_id_avg:
+    aggregation: avg
+    field: account_id
+    model: account
+  account.account_id_count_distinct:
+    aggregation: count_distinct
+    field: account_id
+    model: account
+  account.account_id_max:
+    aggregation: max
+    field: account_id
+    model: account
+  account.account_id_min:
+    aggregation: min
+    field: account_id
+    model: account
+  account.account_id_sum:
+    aggregation: sum
+    field: account_id
+    model: account
+  account.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: account
+  account.district_id_avg:
+    aggregation: avg
+    field: district_id
+    model: account
+  account.district_id_count_distinct:
+    aggregation: count_distinct
+    field: district_id
+    model: account
+  account.district_id_max:
+    aggregation: max
+    field: district_id
+    model: account
+  account.district_id_min:
+    aggregation: min
+    field: district_id
+    model: account
+  account.district_id_sum:
+    aggregation: sum
+    field: district_id
+    model: account
+  account.frequency_count_distinct:
+    aggregation: count_distinct
+    field: frequency
+    model: account
+  account.total_count:
+    aggregation: count_distinct
+    field: account_id
+    model: account
+    synonyms:
+    - số lượng account
+    - tổng số account
+    - bao nhiêu account
+    - account
+  card.card_id_avg:
+    aggregation: avg
+    field: card_id
+    model: card
+  card.card_id_count_distinct:
+    aggregation: count_distinct
+    field: card_id
+    model: card
+  card.card_id_max:
+    aggregation: max
+    field: card_id
+    model: card
+  card.card_id_min:
+    aggregation: min
+    field: card_id
+    model: card
+  card.card_id_sum:
+    aggregation: sum
+    field: card_id
+    model: card
+  card.disp_id_avg:
+    aggregation: avg
+    field: disp_id
+    model: card
+  card.disp_id_count_distinct:
+    aggregation: count_distinct
+    field: disp_id
+    model: card
+  card.disp_id_max:
+    aggregation: max
+    field: disp_id
+    model: card
+  card.disp_id_min:
+    aggregation: min
+    field: disp_id
+    model: card
+  card.disp_id_sum:
+    aggregation: sum
+    field: disp_id
+    model: card
+  card.issued_count_distinct:
+    aggregation: count_distinct
+    field: issued
+    model: card
+  card.total_count:
+    aggregation: count_distinct
+    field: card_id
+    model: card
+    synonyms:
+    - số lượng card
+    - tổng số card
+    - bao nhiêu card
+    - card
+  card.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: card
+  client.birth_date_count_distinct:
+    aggregation: count_distinct
+    field: birth_date
+    model: client
+  client.client_id_avg:
+    aggregation: avg
+    field: client_id
+    model: client
+  client.client_id_count_distinct:
+    aggregation: count_distinct
+    field: client_id
+    model: client
+  client.client_id_max:
+    aggregation: max
+    field: client_id
+    model: client
+  client.client_id_min:
+    aggregation: min
+    field: client_id
+    model: client
+  client.client_id_sum:
+    aggregation: sum
+    field: client_id
+    model: client
+  client.district_id_avg:
+    aggregation: avg
+    field: district_id
+    model: client
+  client.district_id_count_distinct:
+    aggregation: count_distinct
+    field: district_id
+    model: client
+  client.district_id_max:
+    aggregation: max
+    field: district_id
+    model: client
+  client.district_id_min:
+    aggregation: min
+    field: district_id
+    model: client
+  client.district_id_sum:
+    aggregation: sum
+    field: district_id
+    model: client
+  client.gender_count_distinct:
+    aggregation: count_distinct
+    field: gender
+    model: client
+  client.percentage_of_male_clients:
+    aggregation: count
+    description: Percentage of male clients among all clients
+    expression: COUNT(CASE WHEN {gender} = 'M' THEN 1 END) * 100.0 / NULLIF(COUNT(*),
+      0)
+    model: client
+  client.total_count:
+    aggregation: count_distinct
+    field: client_id
+    model: client
+    synonyms:
+    - số lượng client
+    - tổng số client
+    - bao nhiêu client
+    - client
+  disp.account_id_avg:
+    aggregation: avg
+    field: account_id
+    model: disp
+  disp.account_id_count_distinct:
+    aggregation: count_distinct
+    field: account_id
+    model: disp
+  disp.account_id_max:
+    aggregation: max
+    field: account_id
+    model: disp
+  disp.account_id_min:
+    aggregation: min
+    field: account_id
+    model: disp
+  disp.account_id_sum:
+    aggregation: sum
+    field: account_id
+    model: disp
+  disp.client_id_avg:
+    aggregation: avg
+    field: client_id
+    model: disp
+  disp.client_id_count_distinct:
+    aggregation: count_distinct
+    field: client_id
+    model: disp
+  disp.client_id_max:
+    aggregation: max
+    field: client_id
+    model: disp
+  disp.client_id_min:
+    aggregation: min
+    field: client_id
+    model: disp
+  disp.client_id_sum:
+    aggregation: sum
+    field: client_id
+    model: disp
+  disp.disp_id_avg:
+    aggregation: avg
+    field: disp_id
+    model: disp
+  disp.disp_id_count_distinct:
+    aggregation: count_distinct
+    field: disp_id
+    model: disp
+  disp.disp_id_max:
+    aggregation: max
+    field: disp_id
+    model: disp
+  disp.disp_id_min:
+    aggregation: min
+    field: disp_id
+    model: disp
+  disp.disp_id_sum:
+    aggregation: sum
+    field: disp_id
+    model: disp
+  disp.total_count:
+    aggregation: count_distinct
+    field: disp_id
+    model: disp
+    synonyms:
+    - số lượng disp
+    - tổng số disp
+    - bao nhiêu disp
+    - disp
+  disp.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: disp
+  district.a10_avg:
+    aggregation: avg
+    field: a10
+    model: district
+  district.a10_count_distinct:
+    aggregation: count_distinct
+    field: a10
+    model: district
+  district.a10_max:
+    aggregation: max
+    field: a10
+    model: district
+  district.a10_min:
+    aggregation: min
+    field: a10
+    model: district
+  district.a10_sum:
+    aggregation: sum
+    field: a10
+    model: district
+  district.a11_avg:
+    aggregation: avg
+    field: a11
+    model: district
+  district.a11_count_distinct:
+    aggregation: count_distinct
+    field: a11
+    model: district
+  district.a11_max:
+    aggregation: max
+    field: a11
+    model: district
+  district.a11_min:
+    aggregation: min
+    field: a11
+    model: district
+  district.a11_sum:
+    aggregation: sum
+    field: a11
+    model: district
+  district.a12_avg:
+    aggregation: avg
+    field: a12
+    model: district
+  district.a12_count_distinct:
+    aggregation: count_distinct
+    field: a12
+    model: district
+  district.a12_max:
+    aggregation: max
+    field: a12
+    model: district
+  district.a12_min:
+    aggregation: min
+    field: a12
+    model: district
+  district.a12_sum:
+    aggregation: sum
+    field: a12
+    model: district
+  district.a13_avg:
+    aggregation: avg
+    field: a13
+    model: district
+  district.a13_count_distinct:
+    aggregation: count_distinct
+    field: a13
+    model: district
+  district.a13_max:
+    aggregation: max
+    field: a13
+    model: district
+  district.a13_min:
+    aggregation: min
+    field: a13
+    model: district
+  district.a13_sum:
+    aggregation: sum
+    field: a13
+    model: district
+  district.a14_avg:
+    aggregation: avg
+    field: a14
+    model: district
+  district.a14_count_distinct:
+    aggregation: count_distinct
+    field: a14
+    model: district
+  district.a14_max:
+    aggregation: max
+    field: a14
+    model: district
+  district.a14_min:
+    aggregation: min
+    field: a14
+    model: district
+  district.a14_sum:
+    aggregation: sum
+    field: a14
+    model: district
+  district.a15_avg:
+    aggregation: avg
+    field: a15
+    model: district
+  district.a15_count_distinct:
+    aggregation: count_distinct
+    field: a15
+    model: district
+  district.a15_max:
+    aggregation: max
+    field: a15
+    model: district
+  district.a15_min:
+    aggregation: min
+    field: a15
+    model: district
+  district.a15_sum:
+    aggregation: sum
+    field: a15
+    model: district
+  district.a16_avg:
+    aggregation: avg
+    field: a16
+    model: district
+  district.a16_count_distinct:
+    aggregation: count_distinct
+    field: a16
+    model: district
+  district.a16_max:
+    aggregation: max
+    field: a16
+    model: district
+  district.a16_min:
+    aggregation: min
+    field: a16
+    model: district
+  district.a16_sum:
+    aggregation: sum
+    field: a16
+    model: district
+  district.a2_count_distinct:
+    aggregation: count_distinct
+    field: a2
+    model: district
+  district.a3_count_distinct:
+    aggregation: count_distinct
+    field: a3
+    model: district
+  district.a4_count_distinct:
+    aggregation: count_distinct
+    field: a4
+    model: district
+  district.a5_count_distinct:
+    aggregation: count_distinct
+    field: a5
+    model: district
+  district.a6_count_distinct:
+    aggregation: count_distinct
+    field: a6
+    model: district
+  district.a7_count_distinct:
+    aggregation: count_distinct
+    field: a7
+    model: district
+  district.a8_avg:
+    aggregation: avg
+    field: a8
+    model: district
+  district.a8_count_distinct:
+    aggregation: count_distinct
+    field: a8
+    model: district
+  district.a8_max:
+    aggregation: max
+    field: a8
+    model: district
+  district.a8_min:
+    aggregation: min
+    field: a8
+    model: district
+  district.a8_sum:
+    aggregation: sum
+    field: a8
+    model: district
+  district.a9_avg:
+    aggregation: avg
+    field: a9
+    model: district
+  district.a9_count_distinct:
+    aggregation: count_distinct
+    field: a9
+    model: district
+  district.a9_max:
+    aggregation: max
+    field: a9
+    model: district
+  district.a9_min:
+    aggregation: min
+    field: a9
+    model: district
+  district.a9_sum:
+    aggregation: sum
+    field: a9
+    model: district
+  district.district_id_avg:
+    aggregation: avg
+    field: district_id
+    model: district
+  district.district_id_count_distinct:
+    aggregation: count_distinct
+    field: district_id
+    model: district
+  district.district_id_max:
+    aggregation: max
+    field: district_id
+    model: district
+  district.district_id_min:
+    aggregation: min
+    field: district_id
+    model: district
+  district.district_id_sum:
+    aggregation: sum
+    field: district_id
+    model: district
+  district.total_count:
+    aggregation: count_distinct
+    field: district_id
+    model: district
+    synonyms:
+    - số lượng district
+    - tổng số district
+    - bao nhiêu district
+    - district
+  district.unemployment_increment_rate:
+    aggregation: count
+    description: Unemployment increment rate in percentage from 2015 to 2016
+    expression: (SUM({a13}) - SUM({a12})) * 100.0 / NULLIF(SUM({a12}), 0)
+    model: district
+  loan.account_id_avg:
+    aggregation: avg
+    field: account_id
+    model: loan
+  loan.account_id_count_distinct:
+    aggregation: count_distinct
+    field: account_id
+    model: loan
+  loan.account_id_max:
+    aggregation: max
+    field: account_id
+    model: loan
+  loan.account_id_min:
+    aggregation: min
+    field: account_id
+    model: loan
+  loan.account_id_sum:
+    aggregation: sum
+    field: account_id
+    model: loan
+  loan.amount_avg:
+    aggregation: avg
+    field: amount
+    model: loan
+  loan.amount_count_distinct:
+    aggregation: count_distinct
+    field: amount
+    model: loan
+  loan.amount_max:
+    aggregation: max
+    field: amount
+    model: loan
+  loan.amount_min:
+    aggregation: min
+    field: amount
+    model: loan
+  loan.amount_sum:
+    aggregation: sum
+    field: amount
+    model: loan
+  loan.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: loan
+  loan.duration_avg:
+    aggregation: avg
+    field: duration
+    model: loan
+  loan.duration_count_distinct:
+    aggregation: count_distinct
+    field: duration
+    model: loan
+  loan.duration_max:
+    aggregation: max
+    field: duration
+    model: loan
+  loan.duration_min:
+    aggregation: min
+    field: duration
+    model: loan
+  loan.duration_sum:
+    aggregation: sum
+    field: duration
+    model: loan
+  loan.loan_id_avg:
+    aggregation: avg
+    field: loan_id
+    model: loan
+  loan.loan_id_count_distinct:
+    aggregation: count_distinct
+    field: loan_id
+    model: loan
+  loan.loan_id_max:
+    aggregation: max
+    field: loan_id
+    model: loan
+  loan.loan_id_min:
+    aggregation: min
+    field: loan_id
+    model: loan
+  loan.loan_id_sum:
+    aggregation: sum
+    field: loan_id
+    model: loan
+  loan.payments_avg:
+    aggregation: avg
+    field: payments
+    model: loan
+  loan.payments_count_distinct:
+    aggregation: count_distinct
+    field: payments
+    model: loan
+  loan.payments_max:
+    aggregation: max
+    field: payments
+    model: loan
+  loan.payments_min:
+    aggregation: min
+    field: payments
+    model: loan
+  loan.payments_sum:
+    aggregation: sum
+    field: payments
+    model: loan
+  loan.percentage_of_accounts_by_condition:
+    aggregation: count
+    description: Percentage of accounts by condition (status) based on total amount
+    expression: SUM(CASE WHEN {status} = 'A' THEN {amount} END) * 100.0 / NULLIF(SUM({amount}),
+      0)
+    model: loan
+  loan.status_count_distinct:
+    aggregation: count_distinct
+    field: status
+    model: loan
+  loan.total_count:
+    aggregation: count_distinct
+    field: loan_id
+    model: loan
+    synonyms:
+    - số lượng loan
+    - tổng số loan
+    - bao nhiêu loan
+    - loan
+  order.account_id_avg:
+    aggregation: avg
+    field: account_id
+    model: order
+  order.account_id_count_distinct:
+    aggregation: count_distinct
+    field: account_id
+    model: order
+  order.account_id_max:
+    aggregation: max
+    field: account_id
+    model: order
+  order.account_id_min:
+    aggregation: min
+    field: account_id
+    model: order
+  order.account_id_sum:
+    aggregation: sum
+    field: account_id
+    model: order
+  order.account_to_avg:
+    aggregation: avg
+    field: account_to
+    model: order
+  order.account_to_count_distinct:
+    aggregation: count_distinct
+    field: account_to
+    model: order
+  order.account_to_max:
+    aggregation: max
+    field: account_to
+    model: order
+  order.account_to_min:
+    aggregation: min
+    field: account_to
+    model: order
+  order.account_to_sum:
+    aggregation: sum
+    field: account_to
+    model: order
+  order.amount_avg:
+    aggregation: avg
+    field: amount
+    model: order
+  order.amount_count_distinct:
+    aggregation: count_distinct
+    field: amount
+    model: order
+  order.amount_max:
+    aggregation: max
+    field: amount
+    model: order
+  order.amount_min:
+    aggregation: min
+    field: amount
+    model: order
+  order.amount_sum:
+    aggregation: sum
+    field: amount
+    model: order
+  order.bank_to_count_distinct:
+    aggregation: count_distinct
+    field: bank_to
+    model: order
+  order.k_symbol_count_distinct:
+    aggregation: count_distinct
+    field: k_symbol
+    model: order
+  order.order_id_avg:
+    aggregation: avg
+    field: order_id
+    model: order
+  order.order_id_count_distinct:
+    aggregation: count_distinct
+    field: order_id
+    model: order
+  order.order_id_max:
+    aggregation: max
+    field: order_id
+    model: order
+  order.order_id_min:
+    aggregation: min
+    field: order_id
+    model: order
+  order.order_id_sum:
+    aggregation: sum
+    field: order_id
+    model: order
+  order.total_count:
+    aggregation: count_distinct
+    field: order_id
+    model: order
+    synonyms:
+    - số lượng order
+    - tổng số order
+    - bao nhiêu order
+    - order
+  trans.account_avg:
+    aggregation: avg
+    field: account
+    model: trans
+  trans.account_count_distinct:
+    aggregation: count_distinct
+    field: account
+    model: trans
+  trans.account_id_avg:
+    aggregation: avg
+    field: account_id
+    model: trans
+  trans.account_id_count_distinct:
+    aggregation: count_distinct
+    field: account_id
+    model: trans
+  trans.account_id_max:
+    aggregation: max
+    field: account_id
+    model: trans
+  trans.account_id_min:
+    aggregation: min
+    field: account_id
+    model: trans
+  trans.account_id_sum:
+    aggregation: sum
+    field: account_id
+    model: trans
+  trans.account_max:
+    aggregation: max
+    field: account
+    model: trans
+  trans.account_min:
+    aggregation: min
+    field: account
+    model: trans
+  trans.account_sum:
+    aggregation: sum
+    field: account
+    model: trans
+  trans.amount_avg:
+    aggregation: avg
+    field: amount
+    model: trans
+  trans.amount_count_distinct:
+    aggregation: count_distinct
+    field: amount
+    model: trans
+  trans.amount_max:
+    aggregation: max
+    field: amount
+    model: trans
+  trans.amount_min:
+    aggregation: min
+    field: amount
+    model: trans
+  trans.amount_sum:
+    aggregation: sum
+    field: amount
+    model: trans
+  trans.balance_avg:
+    aggregation: avg
+    field: balance
+    model: trans
+  trans.balance_count_distinct:
+    aggregation: count_distinct
+    field: balance
+    model: trans
+  trans.balance_max:
+    aggregation: max
+    field: balance
+    model: trans
+  trans.balance_min:
+    aggregation: min
+    field: balance
+    model: trans
+  trans.balance_sum:
+    aggregation: sum
+    field: balance
+    model: trans
+  trans.bank_count_distinct:
+    aggregation: count_distinct
+    field: bank
+    model: trans
+  trans.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: trans
+  trans.k_symbol_count_distinct:
+    aggregation: count_distinct
+    field: k_symbol
+    model: trans
+  trans.operation_count_distinct:
+    aggregation: count_distinct
+    field: operation
+    model: trans
+  trans.total_count:
+    aggregation: count_distinct
+    field: trans_id
+    model: trans
+    synonyms:
+    - số lượng trans
+    - tổng số trans
+    - bao nhiêu trans
+    - trans
+  trans.trans_id_avg:
+    aggregation: avg
+    field: trans_id
+    model: trans
+  trans.trans_id_count_distinct:
+    aggregation: count_distinct
+    field: trans_id
+    model: trans
+  trans.trans_id_max:
+    aggregation: max
+    field: trans_id
+    model: trans
+  trans.trans_id_min:
+    aggregation: min
+    field: trans_id
+    model: trans
+  trans.trans_id_sum:
+    aggregation: sum
+    field: trans_id
+    model: trans
+  trans.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: trans
+models:
+  account:
+    fields:
+      account_id:
+        column: account_id
+        type: integer
+      date:
+        column: date
+        type: string
+      district_id:
+        column: district_id
+        type: integer
+      frequency:
+        column: frequency
+        type: string
+      weekly_issuance:
+        calculated: true
+        column: frequency
+        description: Account with weekly statement issuance
+        expression: '{frequency} = ''POPLATEK TYDNE'''
+        type: boolean
+    primary_key:
+    - account_id
+    source:
+      schema: public
+      table: account
+  card:
+    fields:
+      card_id:
+        column: card_id
+        type: integer
+      disp_id:
+        column: disp_id
+        type: integer
+      issued:
+        column: issued
+        type: string
+      type:
+        column: type
+        type: string
+    primary_key:
+    - card_id
+    source:
+      schema: public
+      table: card
+  client:
+    fields:
+      birth_date:
+        column: birth_date
+        type: string
+      client_id:
+        column: client_id
+        type: integer
+      district_id:
+        column: district_id
+        type: integer
+      female:
+        calculated: true
+        column: gender
+        description: Female client
+        expression: '{gender} = ''F'''
+        type: boolean
+      gender:
+        column: gender
+        type: string
+      male:
+        calculated: true
+        column: gender
+        description: Male client
+        expression: '{gender} = ''M'''
+        type: boolean
+    primary_key:
+    - client_id
+    source:
+      schema: public
+      table: client
+  disp:
+    fields:
+      account_id:
+        column: account_id
+        type: integer
+      client_id:
+        column: client_id
+        type: integer
+      disp_id:
+        column: disp_id
+        type: integer
+      type:
+        column: type
+        type: string
+    primary_key:
+    - disp_id
+    source:
+      schema: public
+      table: disp
+  district:
+    fields:
+      a10:
+        column: a10
+        type: number
+      a11:
+        column: a11
+        type: integer
+      a11_average_salary:
+        calculated: true
+        column: a11
+        description: Average salary
+        expression: '{a11}'
+        type: number
+      a12:
+        column: a12
+        type: number
+      a12_unemployment_rate_2015:
+        calculated: true
+        column: a12
+        description: Unemployment rate in 2015
+        expression: '{a12}'
+        type: number
+      a13:
+        column: a13
+        type: number
+      a13_unemployment_rate_2016:
+        calculated: true
+        column: a13
+        description: Unemployment rate in 2016
+        expression: '{a13}'
+        type: number
+      a14:
+        column: a14
+        type: integer
+      a15:
+        column: a15
+        type: integer
+      a15_crimes_1995:
+        calculated: true
+        column: a15
+        description: Number of committed crimes in 1995
+        expression: '{a15}'
+        type: number
+      a16:
+        column: a16
+        type: integer
+      a2:
+        column: a2
+        type: string
+      a2_district_name:
+        calculated: true
+        column: a2
+        description: District name
+        expression: '{a2}'
+        type: string
+      a3:
+        column: a3
+        type: string
+      a3_region_name:
+        calculated: true
+        column: a3
+        description: Region name
+        expression: '{a3}'
+        type: string
+      a4:
+        column: a4
+        type: string
+      a4_inhabitants:
+        calculated: true
+        column: a4
+        description: Information about inhabitants
+        expression: '{a4}'
+        type: string
+      a5:
+        column: a5
+        type: string
+      a6:
+        column: a6
+        type: string
+      a7:
+        column: a7
+        type: string
+      a8:
+        column: a8
+        type: integer
+      a9:
+        column: a9
+        type: integer
+      district_id:
+        column: district_id
+        type: integer
+    primary_key:
+    - district_id
+    source:
+      schema: public
+      table: district
+  loan:
+    fields:
+      account_id:
+        column: account_id
+        type: integer
+      amount:
+        column: amount
+        type: integer
+      date:
+        column: date
+        type: string
+      duration:
+        column: duration
+        type: integer
+      loan_id:
+        column: loan_id
+        type: integer
+      loan_status_a:
+        calculated: true
+        column: status
+        description: Loan contract finished with no problems
+        expression: '{status} = ''A'''
+        type: boolean
+      loan_status_c:
+        calculated: true
+        column: status
+        description: Loan contract running, ok so far
+        expression: '{status} = ''C'''
+        type: boolean
+      loan_status_d:
+        calculated: true
+        column: status
+        description: Loan contract running with client in debt
+        expression: '{status} = ''D'''
+        type: boolean
+      loan_validity_more_than_12_months:
+        calculated: true
+        column: duration
+        description: Loan validity more than 12 months
+        expression: '{duration} > 12'
+        type: boolean
+      payments:
+        column: payments
+        type: number
+      status:
+        column: status
+        type: string
+    primary_key:
+    - loan_id
+    source:
+      schema: public
+      table: loan
+  order:
+    fields:
+      account_id:
+        column: account_id
+        type: integer
+      account_to:
+        column: account_to
+        type: integer
+      amount:
+        column: amount
+        type: number
+      bank_to:
+        column: bank_to
+        type: string
+      k_symbol:
+        column: k_symbol
+        type: string
+      order_id:
+        column: order_id
+        type: integer
+    primary_key:
+    - order_id
+    source:
+      schema: public
+      table: order
+  trans:
+    fields:
+      account:
+        column: account
+        type: integer
+      account_id:
+        column: account_id
+        type: integer
+      amount:
+        column: amount
+        type: integer
+      balance:
+        column: balance
+        type: integer
+      bank:
+        column: bank
+        type: string
+      credit_card_withdrawal:
+        calculated: true
+        column: operation
+        description: Credit card withdrawal operation
+        expression: '{operation} = ''VYBER KARTOU'''
+        type: boolean
+      date:
+        column: date
+        type: string
+      january_1996:
+        calculated: true
+        column: date
+        description: Transaction in January 1996
+        expression: '{date} LIKE ''1996-01%'''
+        type: boolean
+      k_symbol:
+        column: k_symbol
+        type: string
+      non_credit_card_withdraw:
+        calculated: true
+        column: type
+        description: Non-credit card withdrawal
+        expression: '{type} = ''VYDAJ'''
+        type: boolean
+      operation:
+        column: operation
+        type: string
+      trans_id:
+        column: trans_id
+        type: integer
+      type:
+        column: type
+        type: string
+    primary_key:
+    - trans_id
+    source:
+      schema: public
+      table: trans
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - district_id
+  from_model: account
+  name: account_district_id_to_district_district_id
+  to_fields:
+  - district_id
+  to_model: district
+- cardinality: one_to_one
+  from_fields:
+  - disp_id
+  from_model: card
+  name: card_disp_id_to_disp_disp_id
+  to_fields:
+  - disp_id
+  to_model: disp
+- cardinality: many_to_one
+  from_fields:
+  - district_id
+  from_model: client
+  name: client_district_id_to_district_district_id
+  to_fields:
+  - district_id
+  to_model: district
+- cardinality: many_to_one
+  from_fields:
+  - account_id
+  from_model: disp
+  name: disp_account_id_to_account_account_id
+  to_fields:
+  - account_id
+  to_model: account
+- cardinality: one_to_one
+  from_fields:
+  - client_id
+  from_model: disp
+  name: disp_client_id_to_client_client_id
+  to_fields:
+  - client_id
+  to_model: client
+- cardinality: one_to_one
+  from_fields:
+  - account_id
+  from_model: loan
+  name: loan_account_id_to_account_account_id
+  to_fields:
+  - account_id
+  to_model: account
+- cardinality: many_to_one
+  from_fields:
+  - account_id
+  from_model: order
+  name: order_account_id_to_account_account_id
+  to_fields:
+  - account_id
+  to_model: account
+- cardinality: many_to_one
+  from_fields:
+  - account_id
+  from_model: trans
+  name: trans_account_id_to_account_account_id
+  to_fields:
+  - account_id
+  to_model: account
+schema_version: 1
+views: {}

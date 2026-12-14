@@ -1,0 +1,307 @@
+{
+ "metrics": [
+  {
+   "name": "slowest_superhero",
+   "model": "hero_attribute",
+   "description": "The superhero with the minimum attribute value for Speed",
+   "aggregation": "min",
+   "field": "attribute_value",
+   "filters": [
+    {
+     "field": "attribute_name",
+     "operator": "eq",
+     "value": "Speed"
+    }
+   ]
+  },
+  {
+   "name": "dumbest_superhero",
+   "model": "hero_attribute",
+   "description": "The superhero with the minimum attribute value for Intelligence",
+   "aggregation": "min",
+   "field": "attribute_value",
+   "filters": [
+    {
+     "field": "attribute_name",
+     "operator": "eq",
+     "value": "Intelligence"
+    }
+   ]
+  },
+  {
+   "name": "average_weight",
+   "model": "superhero",
+   "description": "Average weight of superheroes",
+   "aggregation": "avg",
+   "field": "weight_kg"
+  },
+  {
+   "name": "highest_strength",
+   "model": "hero_attribute",
+   "description": "Maximum attribute value for Strength",
+   "aggregation": "max",
+   "field": "attribute_value",
+   "filters": [
+    {
+     "field": "attribute_name",
+     "operator": "eq",
+     "value": "strength"
+    }
+   ]
+  },
+  {
+   "name": "highest_durability",
+   "model": "hero_attribute",
+   "description": "Maximum attribute value for durability",
+   "aggregation": "max",
+   "field": "attribute_value",
+   "filters": [
+    {
+     "field": "attribute_name",
+     "operator": "eq",
+     "value": "durability"
+    }
+   ]
+  },
+  {
+   "name": "fastest_superhero",
+   "model": "hero_attribute",
+   "description": "The superhero with the maximum attribute value for Speed",
+   "aggregation": "max",
+   "field": "attribute_value",
+   "filters": [
+    {
+     "field": "attribute_name",
+     "operator": "eq",
+     "value": "Speed"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "name": "is_3d_man",
+   "model": "superhero",
+   "description": "Superhero named 3-D Man",
+   "type": "boolean",
+   "expression": "{superhero_name} = '3-D Man'"
+  },
+  {
+   "name": "has_super_strength",
+   "model": "superpower",
+   "description": "Superpower named Super Strength",
+   "type": "boolean",
+   "expression": "{power_name} = 'Super Strength'"
+  },
+  {
+   "name": "is_tall",
+   "model": "superhero",
+   "description": "Height over 200cm",
+   "type": "boolean",
+   "expression": "{height_cm} > 200"
+  },
+  {
+   "name": "has_blue_eyes",
+   "model": "superhero",
+   "description": "Eye colour is Blue",
+   "type": "boolean",
+   "expression": "{eye_colour_id} = (SELECT id FROM colour WHERE colour = 'Blue')"
+  },
+  {
+   "name": "has_agility",
+   "model": "superpower",
+   "description": "Superpower named Agility",
+   "type": "boolean",
+   "expression": "{power_name} = 'Agility'"
+  },
+  {
+   "name": "has_blond_hair",
+   "model": "superhero",
+   "description": "Hair colour is Blond",
+   "type": "boolean",
+   "expression": "{hair_colour_id} = (SELECT id FROM colour WHERE colour = 'Blond')"
+  },
+  {
+   "name": "has_gold_eyes",
+   "model": "superhero",
+   "description": "Eye colour is Gold",
+   "type": "boolean",
+   "expression": "{eye_colour_id} = (SELECT id FROM colour WHERE colour = 'Gold')"
+  },
+  {
+   "name": "published_by_marvel",
+   "model": "superhero",
+   "description": "Published by Marvel Comics",
+   "type": "boolean",
+   "expression": "{publisher_id} = (SELECT id FROM publisher WHERE publisher_name = 'Marvel Comics')"
+  },
+  {
+   "name": "is_copycat",
+   "model": "superhero",
+   "description": "Superhero named Copycat",
+   "type": "boolean",
+   "expression": "{superhero_name} = 'Copycat'"
+  },
+  {
+   "name": "has_death_touch",
+   "model": "superpower",
+   "description": "Superpower named Death Touch",
+   "type": "boolean",
+   "expression": "{power_name} = 'Death Touch'"
+  },
+  {
+   "name": "is_female",
+   "model": "superhero",
+   "description": "Gender is Female",
+   "type": "boolean",
+   "expression": "{gender_id} = (SELECT id FROM gender WHERE gender = 'Female')"
+  },
+  {
+   "name": "has_strength_100",
+   "model": "hero_attribute",
+   "description": "Strength attribute value is 100",
+   "type": "boolean",
+   "expression": "{attribute_name} = 'Strength' AND {attribute_value} = 100"
+  },
+  {
+   "name": "is_star_trek",
+   "model": "publisher",
+   "description": "Publisher named Star Trek",
+   "type": "boolean",
+   "expression": "{publisher_name} = 'Star Trek'"
+  },
+  {
+   "name": "has_no_full_name",
+   "model": "superhero",
+   "description": "Full name is NULL",
+   "type": "boolean",
+   "expression": "{full_name} IS NULL"
+  },
+  {
+   "name": "is_male",
+   "model": "superhero",
+   "description": "Gender is Male",
+   "type": "boolean",
+   "expression": "{gender_id} = (SELECT id FROM gender WHERE gender = 'Male')"
+  },
+  {
+   "name": "has_stealth_power",
+   "model": "superpower",
+   "description": "Superpower named stealth",
+   "type": "boolean",
+   "expression": "{power_name} = 'stealth'"
+  },
+  {
+   "name": "published_by_dark_horse",
+   "model": "superhero",
+   "description": "Published by Dark Horse Comics",
+   "type": "boolean",
+   "expression": "{publisher_id} = (SELECT id FROM publisher WHERE publisher_name = 'Dark Horse Comics')"
+  },
+  {
+   "name": "same_eye_hair_skin_colour",
+   "model": "superhero",
+   "description": "Eye, hair, and skin colour are the same",
+   "type": "boolean",
+   "expression": "{hair_colour_id} = {skin_colour_id} AND {hair_colour_id} = {eye_colour_id}"
+  },
+  {
+   "name": "is_amazo",
+   "model": "superhero",
+   "description": "Superhero named Amazo",
+   "type": "boolean",
+   "expression": "{superhero_name} = 'Amazo'"
+  },
+  {
+   "name": "has_amber_eyes",
+   "model": "superhero",
+   "description": "Eye colour is Amber",
+   "type": "boolean",
+   "expression": "{eye_colour_id} = (SELECT id FROM colour WHERE colour = 'Amber')"
+  },
+  {
+   "name": "black_eyes_and_hair",
+   "model": "superhero",
+   "description": "Eye and hair colours are both Black",
+   "type": "boolean",
+   "expression": "{eye_colour_id} = (SELECT id FROM colour WHERE colour = 'Black') AND {hair_colour_id} = (SELECT id FROM colour WHERE colour = 'Black')"
+  },
+  {
+   "name": "neutral_alignment",
+   "model": "superhero",
+   "description": "Alignment is Neutral",
+   "type": "boolean",
+   "expression": "{alignment_id} = (SELECT id FROM alignment WHERE alignment = 'Neutral')"
+  },
+  {
+   "name": "is_abomination",
+   "model": "superhero",
+   "description": "Superhero named Abomination",
+   "type": "boolean",
+   "expression": "{superhero_name} = 'Abomination'"
+  },
+  {
+   "name": "has_brown_hair",
+   "model": "superhero",
+   "description": "Hair colour is Brown",
+   "type": "boolean",
+   "expression": "{hair_colour_id} = (SELECT id FROM colour WHERE colour = 'Brown')"
+  },
+  {
+   "name": "is_hawkman",
+   "model": "superhero",
+   "description": "Superhero named Hawkman",
+   "type": "boolean",
+   "expression": "{superhero_name} = 'Hawkman'"
+  },
+  {
+   "name": "is_karate_kid",
+   "model": "superhero",
+   "description": "Superhero named Karate Kid",
+   "type": "boolean",
+   "expression": "{superhero_name} = 'Karate Kid'"
+  },
+  {
+   "name": "is_speedy",
+   "model": "superhero",
+   "description": "Superhero named Speedy",
+   "type": "boolean",
+   "expression": "{superhero_name} = 'Speedy'"
+  },
+  {
+   "name": "is_karen_beecher_duncan",
+   "model": "superhero",
+   "description": "Full name is Karen Beecher-Duncan",
+   "type": "boolean",
+   "expression": "{full_name} = 'Karen Beecher-Duncan'"
+  },
+  {
+   "name": "has_green_skin",
+   "model": "superhero",
+   "description": "Skin colour is Green",
+   "type": "boolean",
+   "expression": "{skin_colour_id} = (SELECT id FROM colour WHERE colour = 'Green')"
+  },
+  {
+   "name": "is_villain",
+   "model": "superhero",
+   "description": "Alignment is Bad",
+   "type": "boolean",
+   "expression": "{alignment_id} = (SELECT id FROM alignment WHERE alignment = 'Bad')"
+  },
+  {
+   "name": "can_control_wind",
+   "model": "superpower",
+   "description": "Superpower named Wind Control",
+   "type": "boolean",
+   "expression": "{power_name} = 'Wind Control'"
+  },
+  {
+   "name": "has_phoenix_force",
+   "model": "superpower",
+   "description": "Superpower named Phoenix Force",
+   "type": "boolean",
+   "expression": "{power_name} = 'Phoenix Force'"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "metrics": [],
+ "concepts": [
+  {
+   "name": "is_august_to_november_2013",
+   "model": "yearmonth",
+   "description": "Date falls between August 2013 and November 2013 inclusive, based on year and month extracted from the date string.",
+   "type": "boolean",
+   "expression": "SUBSTR({date}, 1, 6) BETWEEN '201308' AND '201311'"
+  },
+  {
+   "name": "is_september_2013",
+   "model": "yearmonth",
+   "description": "Date is in September 2013, based on year and month extracted from the date string.",
+   "type": "boolean",
+   "expression": "SUBSTR({date}, 1, 6) = '201309'"
+  },
+  {
+   "name": "pays_in_euro",
+   "model": "customers",
+   "description": "Customer currency is EUR.",
+   "type": "boolean",
+   "expression": "{currency} = 'EUR'"
+  },
+  {
+   "name": "is_czech_republic",
+   "model": "gasstations",
+   "description": "Country value is CZE, representing Czech Republic.",
+   "type": "boolean",
+   "expression": "{country} = 'CZE'"
+  },
+  {
+   "name": "is_2012_08_23",
+   "model": "transactions_1k",
+   "description": "Transaction date is 2012-08-23.",
+   "type": "boolean",
+   "expression": "{date} = '2012-08-23'"
+  },
+  {
+   "name": "is_2012_08_24",
+   "model": "transactions_1k",
+   "description": "Transaction date is 2012-08-24.",
+   "type": "boolean",
+   "expression": "{date} = '2012-08-24'"
+  },
+  {
+   "name": "is_2012_08_26",
+   "model": "transactions_1k",
+   "description": "Transaction date is 2012-08-26.",
+   "type": "boolean",
+   "expression": "{date} = '2012-08-26'"
+  },
+  {
+   "name": "is_morning_8_to_9",
+   "model": "transactions_1k",
+   "description": "Transaction time is between 08:00:00 and 09:00:00.",
+   "type": "boolean",
+   "expression": "{time} BETWEEN '08:00:00' AND '09:00:00'"
+  },
+  {
+   "name": "spent_548_4",
+   "model": "transactions_1k",
+   "description": "Transaction price is 548.4.",
+   "type": "boolean",
+   "expression": "{price} = 548.4"
+  }
+ ]
+}

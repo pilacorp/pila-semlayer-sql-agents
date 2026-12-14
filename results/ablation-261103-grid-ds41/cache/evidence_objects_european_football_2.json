@@ -1,0 +1,82 @@
+{
+ "metrics": [
+  {
+   "name": "max_buildupplayspeed",
+   "model": "team_attributes",
+   "description": "Highest build up play speed",
+   "aggregation": "max",
+   "field": "buildupplayspeed"
+  },
+  {
+   "name": "max_draw_matches",
+   "model": "match",
+   "description": "Most matches ending as a draw",
+   "expression": "MAX(SUM(CASE WHEN {home_team_goal} = {away_team_goal} THEN 1 ELSE 0 END))"
+  },
+  {
+   "name": "max_height",
+   "model": "player",
+   "description": "Tallest player",
+   "aggregation": "max",
+   "field": "height"
+  },
+  {
+   "name": "max_chancecreationpassing",
+   "model": "team_attributes",
+   "description": "Chance creation passing score",
+   "aggregation": "max",
+   "field": "chancecreationpassing"
+  },
+  {
+   "name": "min_potential",
+   "model": "player_attributes",
+   "description": "Lowest potential players",
+   "aggregation": "min",
+   "field": "potential"
+  },
+  {
+   "name": "max_away_team_goal",
+   "model": "match",
+   "description": "Away team scored the most goals",
+   "aggregation": "max",
+   "field": "away_team_goal"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "is_2015_2016_season",
+   "model": "match",
+   "description": "2015-2016 season",
+   "type": "boolean",
+   "expression": "{season} = '2015/2016'"
+  },
+  {
+   "name": "is_left_foot_preferred",
+   "model": "player_attributes",
+   "description": "Preferred foot when attacking was the left",
+   "type": "boolean",
+   "expression": "{preferred_foot} = 'left'"
+  },
+  {
+   "name": "is_low_attacking_work_rate",
+   "model": "player_attributes",
+   "description": "Players who would remain in his position when the team attacked",
+   "type": "boolean",
+   "expression": "{attacking_work_rate} = 'low'"
+  },
+  {
+   "name": "is_ajax_team",
+   "model": "team",
+   "description": "Ajax team",
+   "type": "boolean",
+   "expression": "{team_long_name} = 'Ajax'"
+  },
+  {
+   "name": "is_right_foot_preferred",
+   "model": "player_attributes",
+   "description": "Prefer to use the right foot when attacking",
+   "type": "boolean",
+   "expression": "{preferred_foot} = 'right'"
+  }
+ ]
+}

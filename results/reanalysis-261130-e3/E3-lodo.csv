@@ -1,0 +1,89 @@
+series,dropped_db,pooled_pp
+ds41,california_schools,19.1576
+ds41,card_games,18.2383
+ds41,codebase_community,19.3114
+ds41,debit_card_specializing,21.3570
+ds41,european_football_2,20.4144
+ds41,financial,19.1940
+ds41,formula_1,19.2101
+ds41,student_club,18.4783
+ds41,superhero,19.9534
+ds41,thrombosis_prediction,20.3384
+ds41,toxicology,20.9109
+qwen,california_schools,15.7948
+qwen,card_games,15.1316
+qwen,codebase_community,14.8204
+qwen,debit_card_specializing,17.1457
+qwen,european_football_2,16.4402
+qwen,financial,15.8128
+qwen,formula_1,16.2960
+qwen,student_club,14.4410
+qwen,superhero,15.8385
+qwen,thrombosis_prediction,16.7472
+qwen,toxicology,16.7886
+haiku,california_schools,6.5557
+haiku,card_games,7.0175
+haiku,codebase_community,9.6931
+haiku,debit_card_specializing,8.5896
+haiku,european_football_2,7.8804
+haiku,financial,7.3087
+haiku,formula_1,4.5245
+haiku,student_club,5.0466
+haiku,superhero,7.5699
+haiku,thrombosis_prediction,8.0456
+haiku,toxicology,8.8763
+luna,california_schools,-9.2731
+luna,card_games,-10.5629
+luna,codebase_community,-4.7904
+luna,debit_card_specializing,-7.0187
+luna,european_football_2,-8.8655
+luna,financial,-7.7869
+luna,formula_1,-11.7331
+luna,student_club,-9.2003
+luna,superhero,-6.6770
+luna,thrombosis_prediction,-9.2541
+luna,toxicology,-7.2473
+haiku-ds41,california_schools,-12.6019
+haiku-ds41,card_games,-11.2208
+haiku-ds41,codebase_community,-9.6183
+haiku-ds41,debit_card_specializing,-12.7674
+haiku-ds41,european_football_2,-12.5340
+haiku-ds41,financial,-11.8852
+haiku-ds41,formula_1,-14.6856
+haiku-ds41,student_club,-13.4317
+haiku-ds41,superhero,-12.3835
+haiku-ds41,thrombosis_prediction,-12.2928
+haiku-ds41,toxicology,-12.0346
+luna-ds41,california_schools,-28.4307
+luna-ds41,card_games,-28.8012
+luna-ds41,codebase_community,-24.1018
+luna-ds41,debit_card_specializing,-28.3757
+luna-ds41,european_football_2,-29.2799
+luna-ds41,financial,-26.9809
+luna-ds41,formula_1,-30.9433
+luna-ds41,student_club,-27.6786
+luna-ds41,superhero,-26.6304
+luna-ds41,thrombosis_prediction,-29.5925
+luna-ds41,toxicology,-28.1582
+ds41-qwen,california_schools,3.3628
+ds41-qwen,card_games,3.1067
+ds41-qwen,codebase_community,4.4910
+ds41-qwen,debit_card_specializing,4.2112
+ds41-qwen,european_football_2,3.9742
+ds41-qwen,financial,3.3811
+ds41-qwen,formula_1,2.9141
+ds41-qwen,student_club,4.0373
+ds41-qwen,superhero,4.1149
+ds41-qwen,thrombosis_prediction,3.5912
+ds41-qwen,toxicology,4.1223
+ds41 layer main d,california_schools,3.3967
+ds41 layer main d,card_games,3.1433
+ds41 layer main d,codebase_community,3.5928
+ds41 layer main d,debit_card_specializing,3.8102
+ds41 layer main d,european_football_2,3.0571
+ds41 layer main d,financial,3.0055
+ds41 layer main d,formula_1,3.7577
+ds41 layer main d,student_club,3.4161
+ds41 layer main d,superhero,3.1056
+ds41 layer main d,thrombosis_prediction,3.5221
+ds41 layer main d,toxicology,3.9229

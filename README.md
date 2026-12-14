@@ -1,1 +1,106 @@
-# pila-semlayer-sql-agents
+# Artifact: typed semantic-layer interface vs raw SQL on BIRD mini-dev
+
+Logs, layers and analysis scripts behind the evaluation tables of the paper. No model calls are needed to
+recompute any table. The agent/product code, its system prompts and model credentials are not included.
+
+## Contents
+
+| Path | What |
+|---|---|
+| `data/expressible_193_question_ids.txt` | the 193 layer-expressible BIRD mini-dev questions (main grid) |
+| `data/out_of_language_283_question_ids.txt` | the 283 out-of-language questions (tier 2) |
+| `data/eligible_questions.json`, `data/coverage_questions.json` | the same questions with BIRD's text, evidence, gold SQL (PostgreSQL) and gold result (row count in `eligible_questions.json`, the rows themselves in `coverage_questions.json`) |
+| `grounded_bench/expressible_question_filter.py` | the rule that splits BIRD questions into the two tiers (sqlglot) |
+| `results/ablation-261103-grid-ds41/cache/` | the semantic layers used by every model: `mdl_<db>_<cell>.yaml` (8 content cells) and the distilled metrics/concepts `evidence_objects_<db>.json` |
+| `results/ablation-*/<cell>/turns.jsonl` | one JSON line per question and run (see "Log format") |
+| `results/reanalysis-261130-*/` | outputs of the reanalysis scripts (R0, V, E1, E2, E3, E4, X1) |
+| `results/reanalysis-261201-r2/` | round 2, seed 0: strict robustness (M2), strict raw arm of DeepSeek/Qwen from pre-grid runs (M2.5), X1 gap uncertainty (M3), off-topic counts and E4 transitions (M4.1, M3.4), E4 with a same-day control (O2) |
+| `results/ablation-261204-grid-ool-ds41/cache/` | tier-2 layers (objects distilled from the tier-2 questions' evidence), same layout; identical for all four models |
+| `results/reanalysis-261204-tier2/` | round 3, seed 0: tier-2 grid (`tier2_grid.{json,md}`), tier-2 strict re-execution per turn (`E1-turns.jsonl`), last-query bound, answer-text check (R1; see note below) |
+| `results/rederive-261201/` | independent re-derivation (M1): `strict-turns.jsonl` = every grid turn's SQL re-executed and scored by a separate scorer; `values-*.json` = numbers recomputed from it and from the logs |
+| `*.py`, `reanalysis/*.py`, `rederive/*.py` | analysis scripts |
+
+Grid runs (raw + layer run 1 / layer run 2):
+
+| Model | Run 1 (16 cells) | Layer run 2 (8 cells) |
+|---|---|---|
+| DeepSeek V4.1 Flash | `ablation-261103-grid-ds41` | `ablation-261108-ds41-layer-rep` |
+| Qwen3.8-flash | `ablation-261103-grid-qwen` | `ablation-261108-qwen-layer-rep` |
+| Claude Haiku 5.5 | `ablation-261110-grid-haiku` | `ablation-261110-grid-haiku-layer-rep` |
+| GPT-6 Luna | `ablation-261109-grid-luna` | `ablation-261109-grid-luna-layer-rep` |
+
+Tier 2 (283 out-of-language questions), 16-cell grid, one run per arm: `ablation-261204-grid-ool-{ds41,qwen,haiku,luna}`;
+partial Haiku layer replicate (noise floor only): `ablation-261204-grid-ool-haiku-layer-rep`. Superseded earlier tier-2 pair
+(raw `no_semantic` vs layer `semantic_full`): `ablation-261028-coverage-{ds,qwen}`.
+Cell directories: raw arm `raw`, `raw_metrics`, `raw_concepts`, `raw_note`, `raw_metric_concept`, `raw_metric_note`,
+`raw_concept_note`, `raw_full`; layer arm the same with `sem` (`sem`, `sem_metrics`, `sem_concept`, `sem_note`, ...).
+m = metrics, c = concepts, d = BIRD column descriptions ("note").
+
+## Log format (`turns.jsonl`)
+
+`question_id`, `db_id`, `difficulty`, `condition` (cell), `answered` (a successful query backed the answer),
+`correct` (relaxed execution match, see below), `n_queries`, `n_errors`, `step_cap`, `seconds`, `llm_calls`
+(token counts), `final_sql` (missing for the DeepSeek/Qwen raw arm and Luna raw `raw_note`, which ran before it was
+logged), `answer`, layer arm also `error_codes`, `term_mapping`, `catalog_calls`, `self_confidence`.
+Removed before release: the product grader's `confidence_items`/`confidence_reasons`; `error` reduced to
+`provider_error` / `harness_error`.
+
+## Scoring
+
+- Relaxed (headline): the gold row set equals the row set of some projection, of at most 8 columns, of the
+  predicted result; numbers rounded to 4 decimals, strings stripped (`reanalysis/scoring_functions.py`, `rows_match`).
+- Strict (BIRD EX): predicted row set == gold row set (`strict_bird`).
+- Per question, layer = mean of its two runs (0, 0.5, 1), raw = one run. Accuracy over all 193 questions; a turn
+  without a successful query counts as wrong. Bootstrap: 10,000 resamples, paired by question, 95% percentile;
+  the paper's tables use seed 0, the round-1 reanalysis (`reanalysis-261130-*`) seed 20261201, round 2
+  (`reanalysis-261201-r2`) and `rederive/` seed 0.
+
+## Recompute
+
+Python >= 3.9, standard library only (PyYAML for E2 and tier 2, sqlglot for the tier-2 divides split). Bootstrap p-values (Holm) match the shipped
+outputs exactly with Python >= 3.12, whose float `sum()` changed; with 3.9-3.11 they differ in the third or fourth
+decimal, and effects, CIs and Holm decisions are unchanged. From the artifact root:
+
+```sh
+python3 reanalysis/r0_reproduce_table3.py results/check-r0           # Table 3 (relaxed), compares to the paper
+python3 reanalysis/v124_check_paper_numbers.py results/check-v       # per-row CIs, pairwise content cells, answer rates
+python3 reanalysis/e1_strict_tables.py results/reanalysis-261130-e1  # strict Table 3 from the shipped re-execution results
+python3 reanalysis/e2_metric_effect_on_covered_questions.py results/check-e2   # needs PyYAML
+python3 reanalysis/e3_database_dependence.py results/check-e3        # per-DB, leave-one-DB-out, DB-cluster bootstrap
+python3 summarize_factorial_grid.py results/ablation-261110-grid-haiku --layer-rep results/ablation-261110-grid-haiku-layer-rep
+python3 reanalysis/r2_strict_robustness.py results/check-r2      # M2: strict by seed, DB cluster, LODO, noise, Holm
+python3 reanalysis/r2_x1_gap_uncertainty.py results/check-r2     # M3: rescue / harm rates with CIs
+python3 rederive/rederive_strict_lodo_cluster.py                 # M1: rewrites results/rederive-261201/values-strict-lodo-cluster.json
+mkdir -p results/check-t2 && cp results/reanalysis-261204-tier2/E1-turns.jsonl results/check-t2/
+python3 reanalysis/r3_tier2_grid.py report results/check-t2      # tier-2 table, divides split, strict, Holm, both tiers (PyYAML, sqlglot)
+python3 reanalysis/r3_last_query_bound.py results/check-t2       # last-query bound
+```
+
+Re-executing the logged SQL (the input of E1, M2.5, O2 and of `rederive/`) needs the BIRD mini-dev databases loaded
+into PostgreSQL and is not part of this artifact; its per-turn output ships as `results/reanalysis-261130-e1/E1-turns.jsonl`
+and `results/rederive-261201/strict-turns.jsonl`. `r2_offtopic_counts_and_e4_transitions.py` and
+`rederive/rederive_abstention_x1_e2_e4.py` also read the E4 turn logs (the latter also a pre-grid coverage file), which
+this artifact does not ship; their outputs do ship.
+
+## BIRD
+
+Questions and databases come from BIRD mini-dev (Li et al., 2023, arXiv:2305.03111). Download the databases from the
+official source, https://bird-bench.github.io/ ; they are not redistributed here. The questions are the 2025-07-04
+PostgreSQL release of BIRD mini-dev (huggingface.co/datasets/birdsql/bird_mini_dev, `archive/bird_mini_dev_2025-07-04/`),
+released under CC BY-SA 4.0 (dataset card, the license badge of https://github.com/bird-bench/mini_dev and the BIRD
+site's note of Apr. 27, 2024). The files in `data/`, and the BIRD question text, gold SQL and gold rows inside the
+logs, are derived from it and are shared under the same license (CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Notes on tier 2
+
+- `answer` keeps only the last 600 characters of each answer (the run harness truncates it). The answer-text check
+  (`answer_text_check.json`, R1) is therefore a measurement only where few answers are cut (`cut_pct_*`): GPT-6 Luna.
+  The values for the other models' layer arms are not measurements.
+- `r3_answer_text_check.py` and the tier-2 strict re-execution need the BIRD databases and are not shipped; their
+  per-turn outputs are.
+
+## License
+
+- Code (`*.py`, `reanalysis/`, `rederive/`, `grounded_bench/`): Apache License 2.0, see `LICENSE`.
+- Data derived from BIRD mini-dev (`data/`, and the question text, gold SQL and gold rows inside the logs):
+  CC BY-SA 4.0, as stated in the BIRD section above.

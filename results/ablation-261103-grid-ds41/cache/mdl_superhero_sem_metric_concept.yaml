@@ -1,0 +1,996 @@
+metrics:
+  alignment.alignment_count_distinct:
+    aggregation: count_distinct
+    field: alignment
+    model: alignment
+  alignment.id_avg:
+    aggregation: avg
+    field: id
+    model: alignment
+  alignment.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: alignment
+  alignment.id_max:
+    aggregation: max
+    field: id
+    model: alignment
+  alignment.id_min:
+    aggregation: min
+    field: id
+    model: alignment
+  alignment.id_sum:
+    aggregation: sum
+    field: id
+    model: alignment
+  alignment.total_count:
+    aggregation: count_distinct
+    field: id
+    model: alignment
+    synonyms:
+    - số lượng alignment
+    - tổng số alignment
+    - bao nhiêu alignment
+    - alignment
+  attribute.attribute_name_count_distinct:
+    aggregation: count_distinct
+    field: attribute_name
+    model: attribute
+  attribute.id_avg:
+    aggregation: avg
+    field: id
+    model: attribute
+  attribute.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: attribute
+  attribute.id_max:
+    aggregation: max
+    field: id
+    model: attribute
+  attribute.id_min:
+    aggregation: min
+    field: id
+    model: attribute
+  attribute.id_sum:
+    aggregation: sum
+    field: id
+    model: attribute
+  attribute.total_count:
+    aggregation: count_distinct
+    field: id
+    model: attribute
+    synonyms:
+    - số lượng attribute
+    - tổng số attribute
+    - bao nhiêu attribute
+    - attribute
+  colour.colour_count_distinct:
+    aggregation: count_distinct
+    field: colour
+    model: colour
+  colour.id_avg:
+    aggregation: avg
+    field: id
+    model: colour
+  colour.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: colour
+  colour.id_max:
+    aggregation: max
+    field: id
+    model: colour
+  colour.id_min:
+    aggregation: min
+    field: id
+    model: colour
+  colour.id_sum:
+    aggregation: sum
+    field: id
+    model: colour
+  colour.total_count:
+    aggregation: count_distinct
+    field: id
+    model: colour
+    synonyms:
+    - số lượng colour
+    - tổng số colour
+    - bao nhiêu colour
+    - colour
+  gender.gender_count_distinct:
+    aggregation: count_distinct
+    field: gender
+    model: gender
+  gender.id_avg:
+    aggregation: avg
+    field: id
+    model: gender
+  gender.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: gender
+  gender.id_max:
+    aggregation: max
+    field: id
+    model: gender
+  gender.id_min:
+    aggregation: min
+    field: id
+    model: gender
+  gender.id_sum:
+    aggregation: sum
+    field: id
+    model: gender
+  gender.total_count:
+    aggregation: count_distinct
+    field: id
+    model: gender
+    synonyms:
+    - số lượng gender
+    - tổng số gender
+    - bao nhiêu gender
+    - gender
+  hero_attribute.attribute_id_avg:
+    aggregation: avg
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_count_distinct:
+    aggregation: count_distinct
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_max:
+    aggregation: max
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_min:
+    aggregation: min
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_sum:
+    aggregation: sum
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_value_avg:
+    aggregation: avg
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_count_distinct:
+    aggregation: count_distinct
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_max:
+    aggregation: max
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_min:
+    aggregation: min
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_sum:
+    aggregation: sum
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.hero_id_avg:
+    aggregation: avg
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_count_distinct:
+    aggregation: count_distinct
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_max:
+    aggregation: max
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_min:
+    aggregation: min
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_sum:
+    aggregation: sum
+    field: hero_id
+    model: hero_attribute
+  hero_power.hero_id_avg:
+    aggregation: avg
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_count_distinct:
+    aggregation: count_distinct
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_max:
+    aggregation: max
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_min:
+    aggregation: min
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_sum:
+    aggregation: sum
+    field: hero_id
+    model: hero_power
+  hero_power.power_id_avg:
+    aggregation: avg
+    field: power_id
+    model: hero_power
+  hero_power.power_id_count_distinct:
+    aggregation: count_distinct
+    field: power_id
+    model: hero_power
+  hero_power.power_id_max:
+    aggregation: max
+    field: power_id
+    model: hero_power
+  hero_power.power_id_min:
+    aggregation: min
+    field: power_id
+    model: hero_power
+  hero_power.power_id_sum:
+    aggregation: sum
+    field: power_id
+    model: hero_power
+  publisher.id_avg:
+    aggregation: avg
+    field: id
+    model: publisher
+  publisher.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: publisher
+  publisher.id_max:
+    aggregation: max
+    field: id
+    model: publisher
+  publisher.id_min:
+    aggregation: min
+    field: id
+    model: publisher
+  publisher.id_sum:
+    aggregation: sum
+    field: id
+    model: publisher
+  publisher.publisher_name_count_distinct:
+    aggregation: count_distinct
+    field: publisher_name
+    model: publisher
+  publisher.total_count:
+    aggregation: count_distinct
+    field: id
+    model: publisher
+    synonyms:
+    - số lượng publisher
+    - tổng số publisher
+    - bao nhiêu publisher
+    - publisher
+  race.id_avg:
+    aggregation: avg
+    field: id
+    model: race
+  race.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: race
+  race.id_max:
+    aggregation: max
+    field: id
+    model: race
+  race.id_min:
+    aggregation: min
+    field: id
+    model: race
+  race.id_sum:
+    aggregation: sum
+    field: id
+    model: race
+  race.race_count_distinct:
+    aggregation: count_distinct
+    field: race
+    model: race
+  race.total_count:
+    aggregation: count_distinct
+    field: id
+    model: race
+    synonyms:
+    - số lượng race
+    - tổng số race
+    - bao nhiêu race
+    - race
+  superhero.alignment_id_avg:
+    aggregation: avg
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_count_distinct:
+    aggregation: count_distinct
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_max:
+    aggregation: max
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_min:
+    aggregation: min
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_sum:
+    aggregation: sum
+    field: alignment_id
+    model: superhero
+  superhero.average_weight:
+    aggregation: avg
+    description: Average weight of superheroes
+    field: weight_kg
+    model: superhero
+  superhero.eye_colour_id_avg:
+    aggregation: avg
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_count_distinct:
+    aggregation: count_distinct
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_max:
+    aggregation: max
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_min:
+    aggregation: min
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_sum:
+    aggregation: sum
+    field: eye_colour_id
+    model: superhero
+  superhero.full_name_count_distinct:
+    aggregation: count_distinct
+    field: full_name
+    model: superhero
+  superhero.gender_id_avg:
+    aggregation: avg
+    field: gender_id
+    model: superhero
+  superhero.gender_id_count_distinct:
+    aggregation: count_distinct
+    field: gender_id
+    model: superhero
+  superhero.gender_id_max:
+    aggregation: max
+    field: gender_id
+    model: superhero
+  superhero.gender_id_min:
+    aggregation: min
+    field: gender_id
+    model: superhero
+  superhero.gender_id_sum:
+    aggregation: sum
+    field: gender_id
+    model: superhero
+  superhero.hair_colour_id_avg:
+    aggregation: avg
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_count_distinct:
+    aggregation: count_distinct
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_max:
+    aggregation: max
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_min:
+    aggregation: min
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_sum:
+    aggregation: sum
+    field: hair_colour_id
+    model: superhero
+  superhero.height_cm_avg:
+    aggregation: avg
+    field: height_cm
+    model: superhero
+  superhero.height_cm_count_distinct:
+    aggregation: count_distinct
+    field: height_cm
+    model: superhero
+  superhero.height_cm_max:
+    aggregation: max
+    field: height_cm
+    model: superhero
+  superhero.height_cm_min:
+    aggregation: min
+    field: height_cm
+    model: superhero
+  superhero.height_cm_sum:
+    aggregation: sum
+    field: height_cm
+    model: superhero
+  superhero.id_avg:
+    aggregation: avg
+    field: id
+    model: superhero
+  superhero.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: superhero
+  superhero.id_max:
+    aggregation: max
+    field: id
+    model: superhero
+  superhero.id_min:
+    aggregation: min
+    field: id
+    model: superhero
+  superhero.id_sum:
+    aggregation: sum
+    field: id
+    model: superhero
+  superhero.publisher_id_avg:
+    aggregation: avg
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_count_distinct:
+    aggregation: count_distinct
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_max:
+    aggregation: max
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_min:
+    aggregation: min
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_sum:
+    aggregation: sum
+    field: publisher_id
+    model: superhero
+  superhero.race_id_avg:
+    aggregation: avg
+    field: race_id
+    model: superhero
+  superhero.race_id_count_distinct:
+    aggregation: count_distinct
+    field: race_id
+    model: superhero
+  superhero.race_id_max:
+    aggregation: max
+    field: race_id
+    model: superhero
+  superhero.race_id_min:
+    aggregation: min
+    field: race_id
+    model: superhero
+  superhero.race_id_sum:
+    aggregation: sum
+    field: race_id
+    model: superhero
+  superhero.skin_colour_id_avg:
+    aggregation: avg
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_count_distinct:
+    aggregation: count_distinct
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_max:
+    aggregation: max
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_min:
+    aggregation: min
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_sum:
+    aggregation: sum
+    field: skin_colour_id
+    model: superhero
+  superhero.superhero_name_count_distinct:
+    aggregation: count_distinct
+    field: superhero_name
+    model: superhero
+  superhero.total_count:
+    aggregation: count_distinct
+    field: id
+    model: superhero
+    synonyms:
+    - số lượng superhero
+    - tổng số superhero
+    - bao nhiêu superhero
+    - superhero
+  superhero.weight_kg_avg:
+    aggregation: avg
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_count_distinct:
+    aggregation: count_distinct
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_max:
+    aggregation: max
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_min:
+    aggregation: min
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_sum:
+    aggregation: sum
+    field: weight_kg
+    model: superhero
+  superpower.id_avg:
+    aggregation: avg
+    field: id
+    model: superpower
+  superpower.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: superpower
+  superpower.id_max:
+    aggregation: max
+    field: id
+    model: superpower
+  superpower.id_min:
+    aggregation: min
+    field: id
+    model: superpower
+  superpower.id_sum:
+    aggregation: sum
+    field: id
+    model: superpower
+  superpower.power_name_count_distinct:
+    aggregation: count_distinct
+    field: power_name
+    model: superpower
+  superpower.total_count:
+    aggregation: count_distinct
+    field: id
+    model: superpower
+    synonyms:
+    - số lượng superpower
+    - tổng số superpower
+    - bao nhiêu superpower
+    - superpower
+models:
+  alignment:
+    fields:
+      alignment:
+        column: alignment
+        type: string
+      id:
+        column: id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: alignment
+  attribute:
+    fields:
+      attribute_name:
+        column: attribute_name
+        type: string
+      id:
+        column: id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: attribute
+  colour:
+    fields:
+      colour:
+        column: colour
+        type: string
+      id:
+        column: id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: colour
+  gender:
+    fields:
+      gender:
+        column: gender
+        type: string
+      id:
+        column: id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: gender
+  hero_attribute:
+    fields:
+      attribute_id:
+        column: attribute_id
+        type: integer
+      attribute_value:
+        column: attribute_value
+        type: integer
+      hero_id:
+        column: hero_id
+        type: integer
+    source:
+      schema: public
+      table: hero_attribute
+  hero_power:
+    fields:
+      hero_id:
+        column: hero_id
+        type: integer
+      power_id:
+        column: power_id
+        type: integer
+    source:
+      schema: public
+      table: hero_power
+  publisher:
+    fields:
+      id:
+        column: id
+        type: integer
+      is_star_trek:
+        calculated: true
+        column: publisher_name
+        description: Publisher named Star Trek
+        expression: '{publisher_name} = ''Star Trek'''
+        type: boolean
+      publisher_name:
+        column: publisher_name
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: publisher
+  race:
+    fields:
+      id:
+        column: id
+        type: integer
+      race:
+        column: race
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: race
+  superhero:
+    fields:
+      alignment_id:
+        column: alignment_id
+        type: integer
+      black_eyes_and_hair:
+        calculated: true
+        column: eye_colour_id
+        description: Eye and hair colours are both Black
+        expression: '{eye_colour_id} = (SELECT id FROM colour WHERE colour = ''Black'')
+          AND {hair_colour_id} = (SELECT id FROM colour WHERE colour = ''Black'')'
+        type: boolean
+      eye_colour_id:
+        column: eye_colour_id
+        type: integer
+      full_name:
+        column: full_name
+        type: string
+      gender_id:
+        column: gender_id
+        type: integer
+      hair_colour_id:
+        column: hair_colour_id
+        type: integer
+      has_amber_eyes:
+        calculated: true
+        column: eye_colour_id
+        description: Eye colour is Amber
+        expression: '{eye_colour_id} = (SELECT id FROM colour WHERE colour = ''Amber'')'
+        type: boolean
+      has_blond_hair:
+        calculated: true
+        column: hair_colour_id
+        description: Hair colour is Blond
+        expression: '{hair_colour_id} = (SELECT id FROM colour WHERE colour = ''Blond'')'
+        type: boolean
+      has_blue_eyes:
+        calculated: true
+        column: eye_colour_id
+        description: Eye colour is Blue
+        expression: '{eye_colour_id} = (SELECT id FROM colour WHERE colour = ''Blue'')'
+        type: boolean
+      has_brown_hair:
+        calculated: true
+        column: hair_colour_id
+        description: Hair colour is Brown
+        expression: '{hair_colour_id} = (SELECT id FROM colour WHERE colour = ''Brown'')'
+        type: boolean
+      has_gold_eyes:
+        calculated: true
+        column: eye_colour_id
+        description: Eye colour is Gold
+        expression: '{eye_colour_id} = (SELECT id FROM colour WHERE colour = ''Gold'')'
+        type: boolean
+      has_green_skin:
+        calculated: true
+        column: skin_colour_id
+        description: Skin colour is Green
+        expression: '{skin_colour_id} = (SELECT id FROM colour WHERE colour = ''Green'')'
+        type: boolean
+      has_no_full_name:
+        calculated: true
+        column: full_name
+        description: Full name is NULL
+        expression: '{full_name} IS NULL'
+        type: boolean
+      height_cm:
+        column: height_cm
+        type: integer
+      id:
+        column: id
+        type: integer
+      is_3d_man:
+        calculated: true
+        column: superhero_name
+        description: Superhero named 3-D Man
+        expression: '{superhero_name} = ''3-D Man'''
+        type: boolean
+      is_abomination:
+        calculated: true
+        column: superhero_name
+        description: Superhero named Abomination
+        expression: '{superhero_name} = ''Abomination'''
+        type: boolean
+      is_amazo:
+        calculated: true
+        column: superhero_name
+        description: Superhero named Amazo
+        expression: '{superhero_name} = ''Amazo'''
+        type: boolean
+      is_copycat:
+        calculated: true
+        column: superhero_name
+        description: Superhero named Copycat
+        expression: '{superhero_name} = ''Copycat'''
+        type: boolean
+      is_female:
+        calculated: true
+        column: gender_id
+        description: Gender is Female
+        expression: '{gender_id} = (SELECT id FROM gender WHERE gender = ''Female'')'
+        type: boolean
+      is_hawkman:
+        calculated: true
+        column: superhero_name
+        description: Superhero named Hawkman
+        expression: '{superhero_name} = ''Hawkman'''
+        type: boolean
+      is_karate_kid:
+        calculated: true
+        column: superhero_name
+        description: Superhero named Karate Kid
+        expression: '{superhero_name} = ''Karate Kid'''
+        type: boolean
+      is_karen_beecher_duncan:
+        calculated: true
+        column: full_name
+        description: Full name is Karen Beecher-Duncan
+        expression: '{full_name} = ''Karen Beecher-Duncan'''
+        type: boolean
+      is_male:
+        calculated: true
+        column: gender_id
+        description: Gender is Male
+        expression: '{gender_id} = (SELECT id FROM gender WHERE gender = ''Male'')'
+        type: boolean
+      is_speedy:
+        calculated: true
+        column: superhero_name
+        description: Superhero named Speedy
+        expression: '{superhero_name} = ''Speedy'''
+        type: boolean
+      is_tall:
+        calculated: true
+        column: height_cm
+        description: Height over 200cm
+        expression: '{height_cm} > 200'
+        type: boolean
+      is_villain:
+        calculated: true
+        column: alignment_id
+        description: Alignment is Bad
+        expression: '{alignment_id} = (SELECT id FROM alignment WHERE alignment =
+          ''Bad'')'
+        type: boolean
+      neutral_alignment:
+        calculated: true
+        column: alignment_id
+        description: Alignment is Neutral
+        expression: '{alignment_id} = (SELECT id FROM alignment WHERE alignment =
+          ''Neutral'')'
+        type: boolean
+      published_by_dark_horse:
+        calculated: true
+        column: publisher_id
+        description: Published by Dark Horse Comics
+        expression: '{publisher_id} = (SELECT id FROM publisher WHERE publisher_name
+          = ''Dark Horse Comics'')'
+        type: boolean
+      published_by_marvel:
+        calculated: true
+        column: publisher_id
+        description: Published by Marvel Comics
+        expression: '{publisher_id} = (SELECT id FROM publisher WHERE publisher_name
+          = ''Marvel Comics'')'
+        type: boolean
+      publisher_id:
+        column: publisher_id
+        type: integer
+      race_id:
+        column: race_id
+        type: integer
+      same_eye_hair_skin_colour:
+        calculated: true
+        column: hair_colour_id
+        description: Eye, hair, and skin colour are the same
+        expression: '{hair_colour_id} = {skin_colour_id} AND {hair_colour_id} = {eye_colour_id}'
+        type: boolean
+      skin_colour_id:
+        column: skin_colour_id
+        type: integer
+      superhero_name:
+        column: superhero_name
+        type: string
+      weight_kg:
+        column: weight_kg
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: superhero
+  superpower:
+    fields:
+      can_control_wind:
+        calculated: true
+        column: power_name
+        description: Superpower named Wind Control
+        expression: '{power_name} = ''Wind Control'''
+        type: boolean
+      has_agility:
+        calculated: true
+        column: power_name
+        description: Superpower named Agility
+        expression: '{power_name} = ''Agility'''
+        type: boolean
+      has_death_touch:
+        calculated: true
+        column: power_name
+        description: Superpower named Death Touch
+        expression: '{power_name} = ''Death Touch'''
+        type: boolean
+      has_phoenix_force:
+        calculated: true
+        column: power_name
+        description: Superpower named Phoenix Force
+        expression: '{power_name} = ''Phoenix Force'''
+        type: boolean
+      has_stealth_power:
+        calculated: true
+        column: power_name
+        description: Superpower named stealth
+        expression: '{power_name} = ''stealth'''
+        type: boolean
+      has_super_strength:
+        calculated: true
+        column: power_name
+        description: Superpower named Super Strength
+        expression: '{power_name} = ''Super Strength'''
+        type: boolean
+      id:
+        column: id
+        type: integer
+      power_name:
+        column: power_name
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: superpower
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - attribute_id
+  from_model: hero_attribute
+  name: hero_attribute_attribute_id_to_attribute_id
+  to_fields:
+  - id
+  to_model: attribute
+- cardinality: many_to_one
+  from_fields:
+  - hero_id
+  from_model: hero_attribute
+  name: hero_attribute_hero_id_to_superhero_id
+  to_fields:
+  - id
+  to_model: superhero
+- cardinality: many_to_one
+  from_fields:
+  - hero_id
+  from_model: hero_power
+  name: hero_power_hero_id_to_superhero_id
+  to_fields:
+  - id
+  to_model: superhero
+- cardinality: many_to_one
+  from_fields:
+  - power_id
+  from_model: hero_power
+  name: hero_power_power_id_to_superpower_id
+  to_fields:
+  - id
+  to_model: superpower
+- cardinality: many_to_one
+  from_fields:
+  - alignment_id
+  from_model: superhero
+  name: superhero_alignment_id_to_alignment_id
+  to_fields:
+  - id
+  to_model: alignment
+- cardinality: many_to_one
+  from_fields:
+  - eye_colour_id
+  from_model: superhero
+  name: superhero_eye_colour_id_to_colour_id
+  to_fields:
+  - id
+  to_model: colour
+- cardinality: many_to_one
+  from_fields:
+  - gender_id
+  from_model: superhero
+  name: superhero_gender_id_to_gender_id
+  to_fields:
+  - id
+  to_model: gender
+- cardinality: many_to_one
+  from_fields:
+  - hair_colour_id
+  from_model: superhero
+  name: superhero_hair_colour_id_to_colour_id
+  to_fields:
+  - id
+  to_model: colour
+- cardinality: many_to_one
+  from_fields:
+  - publisher_id
+  from_model: superhero
+  name: superhero_publisher_id_to_publisher_id
+  to_fields:
+  - id
+  to_model: publisher
+- cardinality: many_to_one
+  from_fields:
+  - race_id
+  from_model: superhero
+  name: superhero_race_id_to_race_id
+  to_fields:
+  - id
+  to_model: race
+- cardinality: many_to_one
+  from_fields:
+  - skin_colour_id
+  from_model: superhero
+  name: superhero_skin_colour_id_to_colour_id
+  to_fields:
+  - id
+  to_model: colour
+schema_version: 1
+views: {}

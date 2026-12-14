@@ -1,0 +1,178 @@
+{
+ "metrics": [
+  {
+   "name": "total_pizza_cost",
+   "model": "expense",
+   "description": "Total cost of expenses with description 'Pizza'",
+   "expression": "SUM({cost})",
+   "filters": [
+    {
+     "field": "expense_description",
+     "operator": "eq",
+     "value": "Pizza"
+    }
+   ]
+  },
+  {
+   "name": "max_budget_spent",
+   "model": "budget",
+   "description": "Highest amount of budget spent",
+   "aggregation": "max",
+   "field": "spent"
+  },
+  {
+   "name": "total_money_spent",
+   "model": "budget",
+   "description": "Total amount of money spent",
+   "aggregation": "sum",
+   "field": "spent"
+  },
+  {
+   "name": "total_food_spent",
+   "model": "budget",
+   "description": "Total amount spent on food category",
+   "aggregation": "sum",
+   "field": "spent",
+   "filters": [
+    {
+     "field": "category",
+     "operator": "eq",
+     "value": "Food"
+    }
+   ]
+  },
+  {
+   "name": "lowest_expense_cost",
+   "model": "expense",
+   "description": "Lowest cost among expenses",
+   "aggregation": "min",
+   "field": "cost"
+  },
+  {
+   "name": "max_source",
+   "model": "income",
+   "description": "Maximum source value",
+   "aggregation": "max",
+   "field": "source"
+  },
+  {
+   "name": "september_2019_income",
+   "model": "income",
+   "description": "Income received in September 2019",
+   "aggregation": "sum",
+   "field": "amount",
+   "filters": [
+    {
+     "field": "date_received",
+     "operator": "gte",
+     "value": "2019-09-01"
+    },
+    {
+     "field": "date_received",
+     "operator": "lte",
+     "value": "2019-09-30"
+    }
+   ]
+  },
+  {
+   "name": "max_advertisement_spent",
+   "model": "budget",
+   "description": "Highest amount spent on advertisement category",
+   "aggregation": "max",
+   "field": "spent",
+   "filters": [
+    {
+     "field": "category",
+     "operator": "eq",
+     "value": "Advertisement"
+    }
+   ]
+  },
+  {
+   "name": "min_negative_remaining",
+   "model": "budget",
+   "description": "Minimum remaining value where remaining is negative (exceeded budget)",
+   "aggregation": "min",
+   "field": "remaining",
+   "filters": [
+    {
+     "field": "remaining",
+     "operator": "lt",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "name": "total_expense_value",
+   "model": "expense",
+   "description": "Total value of all expenses",
+   "aggregation": "sum",
+   "field": "cost"
+  },
+  {
+   "name": "total_budget_amount",
+   "model": "budget",
+   "description": "Total amount budgeted",
+   "aggregation": "sum",
+   "field": "amount"
+  },
+  {
+   "name": "total_expense_2019_08_20",
+   "model": "expense",
+   "description": "Total expense on 2019-08-20",
+   "aggregation": "sum",
+   "field": "cost",
+   "filters": [
+    {
+     "field": "expense_date",
+     "operator": "eq",
+     "value": "2019-08-20"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "name": "full_name",
+   "model": "member",
+   "description": "Full name of a member combining first and last name",
+   "type": "string",
+   "expression": "{first_name} || ' ' || {last_name}"
+  },
+  {
+   "name": "medium_t_shirt",
+   "model": "member",
+   "description": "Member with medium t-shirt size",
+   "type": "boolean",
+   "expression": "{t_shirt_size} = 'Medium'"
+  },
+  {
+   "name": "fundraising_2019_09_14",
+   "model": "income",
+   "description": "Income from fundraising on 2019-09-14",
+   "type": "boolean",
+   "expression": "{source} = 'Fundraising' AND {date_received} = '2019-09-14'"
+  },
+  {
+   "name": "expense_2019_08_20",
+   "model": "expense",
+   "description": "Expense on 2019-08-20",
+   "type": "boolean",
+   "expression": "{expense_date} = '2019-8-20'"
+  },
+  {
+   "name": "dues_paid_date",
+   "model": "income",
+   "description": "Date dues were paid (source = 'Dues')",
+   "type": "string",
+   "expression": "CASE WHEN {source} = 'Dues' THEN {date_received} ELSE NULL END"
+  },
+  {
+   "name": "closed_event",
+   "model": "event",
+   "description": "Event with status 'Closed'",
+   "type": "boolean",
+   "expression": "{status} = 'Closed'"
+  }
+ ]
+}

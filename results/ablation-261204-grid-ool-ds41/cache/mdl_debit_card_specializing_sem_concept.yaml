@@ -1,0 +1,459 @@
+metrics:
+  customers.currency_count_distinct:
+    aggregation: count_distinct
+    field: currency
+    model: customers
+  customers.customerid_avg:
+    aggregation: avg
+    field: customerid
+    model: customers
+  customers.customerid_count_distinct:
+    aggregation: count_distinct
+    field: customerid
+    model: customers
+  customers.customerid_max:
+    aggregation: max
+    field: customerid
+    model: customers
+  customers.customerid_min:
+    aggregation: min
+    field: customerid
+    model: customers
+  customers.customerid_sum:
+    aggregation: sum
+    field: customerid
+    model: customers
+  customers.segment_count_distinct:
+    aggregation: count_distinct
+    field: segment
+    model: customers
+  customers.total_count:
+    aggregation: count_distinct
+    field: customerid
+    model: customers
+    synonyms:
+    - số lượng customers
+    - tổng số customers
+    - bao nhiêu customers
+    - customers
+  gasstations.chainid_avg:
+    aggregation: avg
+    field: chainid
+    model: gasstations
+  gasstations.chainid_count_distinct:
+    aggregation: count_distinct
+    field: chainid
+    model: gasstations
+  gasstations.chainid_max:
+    aggregation: max
+    field: chainid
+    model: gasstations
+  gasstations.chainid_min:
+    aggregation: min
+    field: chainid
+    model: gasstations
+  gasstations.chainid_sum:
+    aggregation: sum
+    field: chainid
+    model: gasstations
+  gasstations.country_count_distinct:
+    aggregation: count_distinct
+    field: country
+    model: gasstations
+  gasstations.gasstationid_avg:
+    aggregation: avg
+    field: gasstationid
+    model: gasstations
+  gasstations.gasstationid_count_distinct:
+    aggregation: count_distinct
+    field: gasstationid
+    model: gasstations
+  gasstations.gasstationid_max:
+    aggregation: max
+    field: gasstationid
+    model: gasstations
+  gasstations.gasstationid_min:
+    aggregation: min
+    field: gasstationid
+    model: gasstations
+  gasstations.gasstationid_sum:
+    aggregation: sum
+    field: gasstationid
+    model: gasstations
+  gasstations.segment_count_distinct:
+    aggregation: count_distinct
+    field: segment
+    model: gasstations
+  gasstations.total_count:
+    aggregation: count_distinct
+    field: gasstationid
+    model: gasstations
+    synonyms:
+    - số lượng gasstations
+    - tổng số gasstations
+    - bao nhiêu gasstations
+    - gasstations
+  products.description_count_distinct:
+    aggregation: count_distinct
+    field: description
+    model: products
+  products.productid_avg:
+    aggregation: avg
+    field: productid
+    model: products
+  products.productid_count_distinct:
+    aggregation: count_distinct
+    field: productid
+    model: products
+  products.productid_max:
+    aggregation: max
+    field: productid
+    model: products
+  products.productid_min:
+    aggregation: min
+    field: productid
+    model: products
+  products.productid_sum:
+    aggregation: sum
+    field: productid
+    model: products
+  products.total_count:
+    aggregation: count_distinct
+    field: productid
+    model: products
+    synonyms:
+    - số lượng products
+    - tổng số products
+    - bao nhiêu products
+    - products
+  transactions_1k.amount_avg:
+    aggregation: avg
+    field: amount
+    model: transactions_1k
+  transactions_1k.amount_count_distinct:
+    aggregation: count_distinct
+    field: amount
+    model: transactions_1k
+  transactions_1k.amount_max:
+    aggregation: max
+    field: amount
+    model: transactions_1k
+  transactions_1k.amount_min:
+    aggregation: min
+    field: amount
+    model: transactions_1k
+  transactions_1k.amount_sum:
+    aggregation: sum
+    field: amount
+    model: transactions_1k
+  transactions_1k.cardid_avg:
+    aggregation: avg
+    field: cardid
+    model: transactions_1k
+  transactions_1k.cardid_count_distinct:
+    aggregation: count_distinct
+    field: cardid
+    model: transactions_1k
+  transactions_1k.cardid_max:
+    aggregation: max
+    field: cardid
+    model: transactions_1k
+  transactions_1k.cardid_min:
+    aggregation: min
+    field: cardid
+    model: transactions_1k
+  transactions_1k.cardid_sum:
+    aggregation: sum
+    field: cardid
+    model: transactions_1k
+  transactions_1k.customerid_avg:
+    aggregation: avg
+    field: customerid
+    model: transactions_1k
+  transactions_1k.customerid_count_distinct:
+    aggregation: count_distinct
+    field: customerid
+    model: transactions_1k
+  transactions_1k.customerid_max:
+    aggregation: max
+    field: customerid
+    model: transactions_1k
+  transactions_1k.customerid_min:
+    aggregation: min
+    field: customerid
+    model: transactions_1k
+  transactions_1k.customerid_sum:
+    aggregation: sum
+    field: customerid
+    model: transactions_1k
+  transactions_1k.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: transactions_1k
+  transactions_1k.gasstationid_avg:
+    aggregation: avg
+    field: gasstationid
+    model: transactions_1k
+  transactions_1k.gasstationid_count_distinct:
+    aggregation: count_distinct
+    field: gasstationid
+    model: transactions_1k
+  transactions_1k.gasstationid_max:
+    aggregation: max
+    field: gasstationid
+    model: transactions_1k
+  transactions_1k.gasstationid_min:
+    aggregation: min
+    field: gasstationid
+    model: transactions_1k
+  transactions_1k.gasstationid_sum:
+    aggregation: sum
+    field: gasstationid
+    model: transactions_1k
+  transactions_1k.price_avg:
+    aggregation: avg
+    field: price
+    model: transactions_1k
+  transactions_1k.price_count_distinct:
+    aggregation: count_distinct
+    field: price
+    model: transactions_1k
+  transactions_1k.price_max:
+    aggregation: max
+    field: price
+    model: transactions_1k
+  transactions_1k.price_min:
+    aggregation: min
+    field: price
+    model: transactions_1k
+  transactions_1k.price_sum:
+    aggregation: sum
+    field: price
+    model: transactions_1k
+  transactions_1k.productid_avg:
+    aggregation: avg
+    field: productid
+    model: transactions_1k
+  transactions_1k.productid_count_distinct:
+    aggregation: count_distinct
+    field: productid
+    model: transactions_1k
+  transactions_1k.productid_max:
+    aggregation: max
+    field: productid
+    model: transactions_1k
+  transactions_1k.productid_min:
+    aggregation: min
+    field: productid
+    model: transactions_1k
+  transactions_1k.productid_sum:
+    aggregation: sum
+    field: productid
+    model: transactions_1k
+  transactions_1k.time_count_distinct:
+    aggregation: count_distinct
+    field: time
+    model: transactions_1k
+  transactions_1k.total_count:
+    aggregation: count_distinct
+    field: transactionid
+    model: transactions_1k
+    synonyms:
+    - số lượng transactions_1k
+    - tổng số transactions_1k
+    - bao nhiêu transactions_1k
+    - transactions_1k
+  transactions_1k.transactionid_avg:
+    aggregation: avg
+    field: transactionid
+    model: transactions_1k
+  transactions_1k.transactionid_count_distinct:
+    aggregation: count_distinct
+    field: transactionid
+    model: transactions_1k
+  transactions_1k.transactionid_max:
+    aggregation: max
+    field: transactionid
+    model: transactions_1k
+  transactions_1k.transactionid_min:
+    aggregation: min
+    field: transactionid
+    model: transactions_1k
+  transactions_1k.transactionid_sum:
+    aggregation: sum
+    field: transactionid
+    model: transactions_1k
+  yearmonth.consumption_avg:
+    aggregation: avg
+    field: consumption
+    model: yearmonth
+  yearmonth.consumption_count_distinct:
+    aggregation: count_distinct
+    field: consumption
+    model: yearmonth
+  yearmonth.consumption_max:
+    aggregation: max
+    field: consumption
+    model: yearmonth
+  yearmonth.consumption_min:
+    aggregation: min
+    field: consumption
+    model: yearmonth
+  yearmonth.consumption_sum:
+    aggregation: sum
+    field: consumption
+    model: yearmonth
+  yearmonth.customerid_avg:
+    aggregation: avg
+    field: customerid
+    model: yearmonth
+  yearmonth.customerid_count_distinct:
+    aggregation: count_distinct
+    field: customerid
+    model: yearmonth
+  yearmonth.customerid_max:
+    aggregation: max
+    field: customerid
+    model: yearmonth
+  yearmonth.customerid_min:
+    aggregation: min
+    field: customerid
+    model: yearmonth
+  yearmonth.customerid_sum:
+    aggregation: sum
+    field: customerid
+    model: yearmonth
+  yearmonth.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: yearmonth
+models:
+  customers:
+    fields:
+      currency:
+        column: currency
+        type: string
+      customerid:
+        column: customerid
+        type: integer
+      segment:
+        column: segment
+        type: string
+    primary_key:
+    - customerid
+    source:
+      schema: public
+      table: customers
+  gasstations:
+    fields:
+      chainid:
+        column: chainid
+        type: integer
+      country:
+        column: country
+        type: string
+      gasstationid:
+        column: gasstationid
+        type: integer
+      is_czech_republic:
+        calculated: true
+        column: country
+        description: Czech Republic can be represented as the Country value in the
+          gasstations table is 'CZE'
+        expression: '{country} = ''CZE'''
+        type: boolean
+      is_slovakia:
+        calculated: true
+        column: country
+        description: Slovakia can be represented as the Country value in the gasstations
+          table is 'SVK'
+        expression: '{country} = ''SVK'''
+        type: boolean
+      segment:
+        column: segment
+        type: string
+    primary_key:
+    - gasstationid
+    source:
+      schema: public
+      table: gasstations
+  products:
+    fields:
+      description:
+        column: description
+        type: string
+      productid:
+        column: productid
+        type: integer
+    primary_key:
+    - productid
+    source:
+      schema: public
+      table: products
+  transactions_1k:
+    fields:
+      amount:
+        column: amount
+        type: integer
+      cardid:
+        column: cardid
+        type: integer
+      customerid:
+        column: customerid
+        type: integer
+      date:
+        column: date
+        type: string
+      gasstationid:
+        column: gasstationid
+        type: integer
+      price:
+        column: price
+        type: number
+      productid:
+        column: productid
+        type: integer
+      time:
+        column: time
+        type: string
+      transactionid:
+        column: transactionid
+        type: integer
+    primary_key:
+    - transactionid
+    source:
+      schema: public
+      table: transactions_1k
+  yearmonth:
+    fields:
+      consumption:
+        column: consumption
+        type: number
+      customerid:
+        column: customerid
+        type: integer
+      date:
+        column: date
+        type: string
+      month:
+        calculated: true
+        column: date
+        description: The 5th and 6th string of the date can refer to month
+        expression: SUBSTR({date}, 5, 2)
+        type: string
+      year:
+        calculated: true
+        column: date
+        description: The first 4 strings of the Date values in the yearmonth table
+          can represent year
+        expression: SUBSTR({date}, 1, 4)
+        type: string
+    primary_key:
+    - customerid
+    - date
+    source:
+      schema: public
+      table: yearmonth
+relationships: []
+schema_version: 1
+views: {}

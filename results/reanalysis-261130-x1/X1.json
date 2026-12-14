@@ -1,0 +1,97 @@
+{
+ "ds41": {
+  "raw_acc_pct": 30.699481865284973,
+  "layer_acc_pct": 50.420984455958546,
+  "layer_acc_when_answered_pct": 52.869269949066215,
+  "layer_turns": 3088,
+  "unanswered": 143,
+  "unanswered_pct": 4.630829015544041,
+  "raw_correct_on_unanswered_pct": 36.36363636363637,
+  "counterfactual_cost_pp": 1.6839378238341969,
+  "guard_hit_turns": 281,
+  "answered_after_guard_hit_pct": 90.74733096085409,
+  "unanswered_reasons": {
+   "off-topic refusal": 74,
+   "no query, other text": 37,
+   "queried, no usable result": 19,
+   "catalog lacks a field/metric/relationship": 7,
+   "join refused / ambiguous path": 6
+  },
+  "gap_decomposition_pp": {
+   "raw right, layer unanswered": 1.6839378238341969,
+   "raw right, layer answered wrong": 5.537564766839378,
+   "raw wrong, layer right": 26.94300518134715
+  }
+ },
+ "qwen": {
+  "raw_acc_pct": 34.13212435233161,
+  "layer_acc_pct": 50.097150259067355,
+  "layer_acc_when_answered_pct": 50.95520421607378,
+  "layer_turns": 3088,
+  "unanswered": 52,
+  "unanswered_pct": 1.6839378238341969,
+  "raw_correct_on_unanswered_pct": 17.307692307692307,
+  "counterfactual_cost_pp": 0.2914507772020725,
+  "guard_hit_turns": 320,
+  "answered_after_guard_hit_pct": 98.4375,
+  "unanswered_reasons": {
+   "off-topic refusal": 25,
+   "no query, other text": 16,
+   "join refused / ambiguous path": 7,
+   "queried, no usable result": 4
+  },
+  "gap_decomposition_pp": {
+   "raw right, layer unanswered": 0.2914507772020725,
+   "raw right, layer answered wrong": 6.865284974093265,
+   "raw wrong, layer right": 23.121761658031087
+  }
+ },
+ "haiku": {
+  "raw_acc_pct": 41.70984455958549,
+  "layer_acc_pct": 49.12564766839378,
+  "layer_acc_when_answered_pct": 55.08351488743646,
+  "layer_turns": 3088,
+  "unanswered": 334,
+  "unanswered_pct": 10.816062176165802,
+  "raw_correct_on_unanswered_pct": 36.82634730538922,
+  "counterfactual_cost_pp": 3.983160621761658,
+  "guard_hit_turns": 304,
+  "answered_after_guard_hit_pct": 77.63157894736842,
+  "unanswered_reasons": {
+   "no query, other text": 115,
+   "catalog lacks a field/metric/relationship": 84,
+   "off-topic refusal": 72,
+   "join refused / ambiguous path": 45,
+   "queried, no usable result": 18
+  },
+  "gap_decomposition_pp": {
+   "raw right, layer unanswered": 3.983160621761658,
+   "raw right, layer answered wrong": 7.253886010362694,
+   "raw wrong, layer right": 18.65284974093264
+  }
+ },
+ "luna": {
+  "raw_acc_pct": 59.65025906735751,
+  "layer_acc_pct": 51.262953367875646,
+  "layer_acc_when_answered_pct": 58.86946820379323,
+  "layer_turns": 3088,
+  "unanswered": 399,
+  "unanswered_pct": 12.92098445595855,
+  "raw_correct_on_unanswered_pct": 44.11027568922306,
+  "counterfactual_cost_pp": 5.699481865284974,
+  "guard_hit_turns": 363,
+  "answered_after_guard_hit_pct": 69.14600550964187,
+  "unanswered_reasons": {
+   "off-topic refusal": 146,
+   "join refused / ambiguous path": 99,
+   "catalog lacks a field/metric/relationship": 74,
+   "no query, other text": 69,
+   "queried, no usable result": 11
+  },
+  "gap_decomposition_pp": {
+   "raw right, layer unanswered": 5.699481865284974,
+   "raw right, layer answered wrong": 10.880829015544041,
+   "raw wrong, layer right": 8.19300518134715
+  }
+ }
+}

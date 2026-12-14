@@ -1,0 +1,905 @@
+metrics:
+  alignment.alignment_count_distinct:
+    aggregation: count_distinct
+    field: alignment
+    model: alignment
+  alignment.id_avg:
+    aggregation: avg
+    field: id
+    model: alignment
+  alignment.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: alignment
+  alignment.id_max:
+    aggregation: max
+    field: id
+    model: alignment
+  alignment.id_min:
+    aggregation: min
+    field: id
+    model: alignment
+  alignment.id_sum:
+    aggregation: sum
+    field: id
+    model: alignment
+  alignment.total_count:
+    aggregation: count_distinct
+    description: Number of distinct alignment.id (see field description)
+    field: id
+    model: alignment
+    synonyms:
+    - số lượng alignment
+    - tổng số alignment
+    - bao nhiêu alignment
+    - alignment
+  attribute.attribute_name_count_distinct:
+    aggregation: count_distinct
+    field: attribute_name
+    model: attribute
+  attribute.id_avg:
+    aggregation: avg
+    field: id
+    model: attribute
+  attribute.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: attribute
+  attribute.id_max:
+    aggregation: max
+    field: id
+    model: attribute
+  attribute.id_min:
+    aggregation: min
+    field: id
+    model: attribute
+  attribute.id_sum:
+    aggregation: sum
+    field: id
+    model: attribute
+  attribute.total_count:
+    aggregation: count_distinct
+    description: Number of distinct attribute.id (see field description)
+    field: id
+    model: attribute
+    synonyms:
+    - số lượng attribute
+    - tổng số attribute
+    - bao nhiêu attribute
+    - attribute
+  colour.colour_count_distinct:
+    aggregation: count_distinct
+    field: colour
+    model: colour
+  colour.id_avg:
+    aggregation: avg
+    field: id
+    model: colour
+  colour.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: colour
+  colour.id_max:
+    aggregation: max
+    field: id
+    model: colour
+  colour.id_min:
+    aggregation: min
+    field: id
+    model: colour
+  colour.id_sum:
+    aggregation: sum
+    field: id
+    model: colour
+  colour.total_count:
+    aggregation: count_distinct
+    description: Number of distinct colour.id (see field description)
+    field: id
+    model: colour
+    synonyms:
+    - số lượng colour
+    - tổng số colour
+    - bao nhiêu colour
+    - colour
+  gender.gender_count_distinct:
+    aggregation: count_distinct
+    field: gender
+    model: gender
+  gender.id_avg:
+    aggregation: avg
+    field: id
+    model: gender
+  gender.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: gender
+  gender.id_max:
+    aggregation: max
+    field: id
+    model: gender
+  gender.id_min:
+    aggregation: min
+    field: id
+    model: gender
+  gender.id_sum:
+    aggregation: sum
+    field: id
+    model: gender
+  gender.total_count:
+    aggregation: count_distinct
+    description: Number of distinct gender.id (see field description)
+    field: id
+    model: gender
+    synonyms:
+    - số lượng gender
+    - tổng số gender
+    - bao nhiêu gender
+    - gender
+  hero_attribute.attribute_id_avg:
+    aggregation: avg
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_count_distinct:
+    aggregation: count_distinct
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_max:
+    aggregation: max
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_min:
+    aggregation: min
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_id_sum:
+    aggregation: sum
+    field: attribute_id
+    model: hero_attribute
+  hero_attribute.attribute_value_avg:
+    aggregation: avg
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_count_distinct:
+    aggregation: count_distinct
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_max:
+    aggregation: max
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_min:
+    aggregation: min
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.attribute_value_sum:
+    aggregation: sum
+    field: attribute_value
+    model: hero_attribute
+  hero_attribute.hero_id_avg:
+    aggregation: avg
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_count_distinct:
+    aggregation: count_distinct
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_max:
+    aggregation: max
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_min:
+    aggregation: min
+    field: hero_id
+    model: hero_attribute
+  hero_attribute.hero_id_sum:
+    aggregation: sum
+    field: hero_id
+    model: hero_attribute
+  hero_power.hero_id_avg:
+    aggregation: avg
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_count_distinct:
+    aggregation: count_distinct
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_max:
+    aggregation: max
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_min:
+    aggregation: min
+    field: hero_id
+    model: hero_power
+  hero_power.hero_id_sum:
+    aggregation: sum
+    field: hero_id
+    model: hero_power
+  hero_power.power_id_avg:
+    aggregation: avg
+    field: power_id
+    model: hero_power
+  hero_power.power_id_count_distinct:
+    aggregation: count_distinct
+    field: power_id
+    model: hero_power
+  hero_power.power_id_max:
+    aggregation: max
+    field: power_id
+    model: hero_power
+  hero_power.power_id_min:
+    aggregation: min
+    field: power_id
+    model: hero_power
+  hero_power.power_id_sum:
+    aggregation: sum
+    field: power_id
+    model: hero_power
+  publisher.id_avg:
+    aggregation: avg
+    field: id
+    model: publisher
+  publisher.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: publisher
+  publisher.id_max:
+    aggregation: max
+    field: id
+    model: publisher
+  publisher.id_min:
+    aggregation: min
+    field: id
+    model: publisher
+  publisher.id_sum:
+    aggregation: sum
+    field: id
+    model: publisher
+  publisher.publisher_name_count_distinct:
+    aggregation: count_distinct
+    field: publisher_name
+    model: publisher
+  publisher.total_count:
+    aggregation: count_distinct
+    description: Number of distinct publisher.id (see field description)
+    field: id
+    model: publisher
+    synonyms:
+    - số lượng publisher
+    - tổng số publisher
+    - bao nhiêu publisher
+    - publisher
+  race.id_avg:
+    aggregation: avg
+    field: id
+    model: race
+  race.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: race
+  race.id_max:
+    aggregation: max
+    field: id
+    model: race
+  race.id_min:
+    aggregation: min
+    field: id
+    model: race
+  race.id_sum:
+    aggregation: sum
+    field: id
+    model: race
+  race.race_count_distinct:
+    aggregation: count_distinct
+    field: race
+    model: race
+  race.total_count:
+    aggregation: count_distinct
+    description: Number of distinct race.id (see field description)
+    field: id
+    model: race
+    synonyms:
+    - số lượng race
+    - tổng số race
+    - bao nhiêu race
+    - race
+  superhero.alignment_id_avg:
+    aggregation: avg
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_count_distinct:
+    aggregation: count_distinct
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_max:
+    aggregation: max
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_min:
+    aggregation: min
+    field: alignment_id
+    model: superhero
+  superhero.alignment_id_sum:
+    aggregation: sum
+    field: alignment_id
+    model: superhero
+  superhero.eye_colour_id_avg:
+    aggregation: avg
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_count_distinct:
+    aggregation: count_distinct
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_max:
+    aggregation: max
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_min:
+    aggregation: min
+    field: eye_colour_id
+    model: superhero
+  superhero.eye_colour_id_sum:
+    aggregation: sum
+    field: eye_colour_id
+    model: superhero
+  superhero.full_name_count_distinct:
+    aggregation: count_distinct
+    field: full_name
+    model: superhero
+  superhero.gender_id_avg:
+    aggregation: avg
+    field: gender_id
+    model: superhero
+  superhero.gender_id_count_distinct:
+    aggregation: count_distinct
+    field: gender_id
+    model: superhero
+  superhero.gender_id_max:
+    aggregation: max
+    field: gender_id
+    model: superhero
+  superhero.gender_id_min:
+    aggregation: min
+    field: gender_id
+    model: superhero
+  superhero.gender_id_sum:
+    aggregation: sum
+    field: gender_id
+    model: superhero
+  superhero.hair_colour_id_avg:
+    aggregation: avg
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_count_distinct:
+    aggregation: count_distinct
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_max:
+    aggregation: max
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_min:
+    aggregation: min
+    field: hair_colour_id
+    model: superhero
+  superhero.hair_colour_id_sum:
+    aggregation: sum
+    field: hair_colour_id
+    model: superhero
+  superhero.height_cm_avg:
+    aggregation: avg
+    field: height_cm
+    model: superhero
+  superhero.height_cm_count_distinct:
+    aggregation: count_distinct
+    field: height_cm
+    model: superhero
+  superhero.height_cm_max:
+    aggregation: max
+    field: height_cm
+    model: superhero
+  superhero.height_cm_min:
+    aggregation: min
+    field: height_cm
+    model: superhero
+  superhero.height_cm_sum:
+    aggregation: sum
+    field: height_cm
+    model: superhero
+  superhero.id_avg:
+    aggregation: avg
+    field: id
+    model: superhero
+  superhero.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: superhero
+  superhero.id_max:
+    aggregation: max
+    field: id
+    model: superhero
+  superhero.id_min:
+    aggregation: min
+    field: id
+    model: superhero
+  superhero.id_sum:
+    aggregation: sum
+    field: id
+    model: superhero
+  superhero.publisher_id_avg:
+    aggregation: avg
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_count_distinct:
+    aggregation: count_distinct
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_max:
+    aggregation: max
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_min:
+    aggregation: min
+    field: publisher_id
+    model: superhero
+  superhero.publisher_id_sum:
+    aggregation: sum
+    field: publisher_id
+    model: superhero
+  superhero.race_id_avg:
+    aggregation: avg
+    field: race_id
+    model: superhero
+  superhero.race_id_count_distinct:
+    aggregation: count_distinct
+    field: race_id
+    model: superhero
+  superhero.race_id_max:
+    aggregation: max
+    field: race_id
+    model: superhero
+  superhero.race_id_min:
+    aggregation: min
+    field: race_id
+    model: superhero
+  superhero.race_id_sum:
+    aggregation: sum
+    field: race_id
+    model: superhero
+  superhero.skin_colour_id_avg:
+    aggregation: avg
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_count_distinct:
+    aggregation: count_distinct
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_max:
+    aggregation: max
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_min:
+    aggregation: min
+    field: skin_colour_id
+    model: superhero
+  superhero.skin_colour_id_sum:
+    aggregation: sum
+    field: skin_colour_id
+    model: superhero
+  superhero.superhero_name_count_distinct:
+    aggregation: count_distinct
+    field: superhero_name
+    model: superhero
+  superhero.total_count:
+    aggregation: count_distinct
+    description: Number of distinct superhero.id (see field description)
+    field: id
+    model: superhero
+    synonyms:
+    - số lượng superhero
+    - tổng số superhero
+    - bao nhiêu superhero
+    - superhero
+  superhero.weight_kg_avg:
+    aggregation: avg
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_count_distinct:
+    aggregation: count_distinct
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_max:
+    aggregation: max
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_min:
+    aggregation: min
+    field: weight_kg
+    model: superhero
+  superhero.weight_kg_sum:
+    aggregation: sum
+    field: weight_kg
+    model: superhero
+  superpower.id_avg:
+    aggregation: avg
+    field: id
+    model: superpower
+  superpower.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: superpower
+  superpower.id_max:
+    aggregation: max
+    field: id
+    model: superpower
+  superpower.id_min:
+    aggregation: min
+    field: id
+    model: superpower
+  superpower.id_sum:
+    aggregation: sum
+    field: id
+    model: superpower
+  superpower.power_name_count_distinct:
+    aggregation: count_distinct
+    field: power_name
+    model: superpower
+  superpower.total_count:
+    aggregation: count_distinct
+    description: Number of distinct superpower.id (see field description)
+    field: id
+    model: superpower
+    synonyms:
+    - số lượng superpower
+    - tổng số superpower
+    - bao nhiêu superpower
+    - superpower
+models:
+  alignment:
+    fields:
+      alignment:
+        column: alignment
+        description: "the alignment of the superhero. Values: commonsense evidence:\n\
+          Alignment refers to a character's moral and ethical stance and can be used\
+          \ to describe the overall attitude or behavior of a superhero. Some common\
+          \ alignments for superheroes include:\nGood: These superheroes are typically\
+          \ kind, selfless, and dedicated to protecting others and upholding justice.\
+          \ Examples of good alignments include Superman, Wonder Woman, and Spider-Man.\n\
+          Neutral: These superheroes may not always prioritize the greater good, but\
+          \ they are not necessarily evil either. They may act in their own self-interest\
+          \ or make decisions based on their own moral code. Examples of neutral alignments\
+          \ include the Hulk and Deadpool.\n\x95\tBad: These superheroes are typically\
+          \ selfish, manipulative, and willing to harm others in pursuit of their\
+          \ own goals. Examples of evil alignments include Lex Luthor and the Joker"
+        type: string
+      id:
+        column: id
+        description: the unique identifier of the alignment
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: alignment
+  attribute:
+    fields:
+      attribute_name:
+        column: attribute_name
+        description: 'the attribute. Values: commonsense evidence:
+
+          A superhero''s attribute is a characteristic or quality that defines who
+          they are and what they are capable of. This could be a physical trait, such
+          as superhuman strength or the ability to fly, or a personal trait, such
+          as extraordinary intelligence or exceptional bravery'
+        display_name: attribute name
+        type: string
+      id:
+        column: id
+        description: the unique identifier of the attribute
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: attribute
+  colour:
+    fields:
+      colour:
+        column: colour
+        description: the color of the superhero's skin/eye/hair/etc
+        type: string
+      id:
+        column: id
+        description: the unique identifier of the color
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: colour
+  gender:
+    fields:
+      gender:
+        column: gender
+        description: the gender of the superhero
+        type: string
+      id:
+        column: id
+        description: the unique identifier of the gender
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: gender
+  hero_attribute:
+    fields:
+      attribute_id:
+        column: attribute_id
+        description: 'the id of the attribute
+
+          Maps to attribute(id)'
+        display_name: attribute id
+        type: integer
+      attribute_value:
+        column: attribute_value
+        description: 'the attribute value. Values: commonsense evidence:
+
+          If a superhero has a higher attribute value on a particular attribute, it
+          means that they are more skilled or powerful in that area compared to other
+          superheroes. For example, if a superhero has a higher attribute value for
+          strength, they may be able to lift heavier objects or deliver more powerful
+          punches than other superheroes'
+        display_name: attribute value
+        type: integer
+      hero_id:
+        column: hero_id
+        description: 'the id of the hero
+
+          Maps to superhero(id)'
+        display_name: hero id
+        type: integer
+    source:
+      schema: public
+      table: hero_attribute
+  hero_power:
+    fields:
+      hero_id:
+        column: hero_id
+        description: 'the id of the hero
+
+          Maps to superhero(id)'
+        display_name: hero id
+        type: integer
+      power_id:
+        column: power_id
+        description: 'the id of the power
+
+          Maps to superpower(id). Values: commonsense evidence:
+
+          In general, a superhero''s attributes provide the foundation for their abilities
+          and help to define who they are, while their powers are the specific abilities
+          that they use to fight crime and protect others'
+        display_name: power id
+        type: integer
+    source:
+      schema: public
+      table: hero_power
+  publisher:
+    fields:
+      id:
+        column: id
+        description: the unique identifier of the publisher
+        type: integer
+      publisher_name:
+        column: publisher_name
+        description: the name of the publisher
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: publisher
+  race:
+    fields:
+      id:
+        column: id
+        description: the unique identifier of the race
+        type: integer
+      race:
+        column: race
+        description: 'the race of the superhero. Values: commonsense evidence:
+
+          In the context of superheroes, a superhero''s race would refer to the particular
+          group of people that the superhero belongs to base on these physical characteristics'
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: race
+  superhero:
+    fields:
+      alignment_id:
+        column: alignment_id
+        description: the id of the superhero's alignment
+        display_name: alignment id
+        type: integer
+      eye_colour_id:
+        column: eye_colour_id
+        description: the id of the superhero's eye color
+        display_name: eye colour id
+        type: integer
+      full_name:
+        column: full_name
+        description: 'the full name of the superhero. Values: commonsense evidence:
+
+          The full name of a person typically consists of their given name, also known
+          as their first name or personal name, and their surname, also known as their
+          last name or family name. For example, if someone''s given name is "John"
+          and their surname is "Smith," their full name would be "John Smith."'
+        display_name: full name
+        type: string
+      gender_id:
+        column: gender_id
+        description: the id of the superhero's gender
+        display_name: gender id
+        type: integer
+      hair_colour_id:
+        column: hair_colour_id
+        description: the id of the superhero's hair color
+        display_name: hair colour id
+        type: integer
+      height_cm:
+        column: height_cm
+        description: 'the height of the superhero. Values: commonsense evidence:
+
+          The unit of height is centimeter. If the height_cm is NULL or 0, it means
+          the height of the superhero is missing'
+        display_name: height cm
+        type: integer
+      id:
+        column: id
+        description: the unique identifier of the superhero
+        type: integer
+      publisher_id:
+        column: publisher_id
+        description: the id of the publisher
+        display_name: publisher id
+        type: integer
+      race_id:
+        column: race_id
+        description: the id of the superhero's race
+        display_name: race id
+        type: integer
+      skin_colour_id:
+        column: skin_colour_id
+        description: the id of the superhero's skin color
+        display_name: skin colour id
+        type: integer
+      superhero_name:
+        column: superhero_name
+        description: the name of the superhero
+        display_name: superhero name
+        type: string
+      weight_kg:
+        column: weight_kg
+        description: 'the weight of the superhero. Values: commonsense evidence:
+
+          The unit of weight is kilogram. If the weight_kg is NULL or 0, it means
+          the weight of the superhero is missing'
+        display_name: weight kg
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: superhero
+  superpower:
+    fields:
+      id:
+        column: id
+        description: the unique identifier of the superpower
+        type: integer
+      power_name:
+        column: power_name
+        description: the superpower name
+        display_name: power name
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: superpower
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - attribute_id
+  from_model: hero_attribute
+  name: hero_attribute_attribute_id_to_attribute_id
+  to_fields:
+  - id
+  to_model: attribute
+- cardinality: many_to_one
+  from_fields:
+  - hero_id
+  from_model: hero_attribute
+  name: hero_attribute_hero_id_to_superhero_id
+  to_fields:
+  - id
+  to_model: superhero
+- cardinality: many_to_one
+  from_fields:
+  - hero_id
+  from_model: hero_power
+  name: hero_power_hero_id_to_superhero_id
+  to_fields:
+  - id
+  to_model: superhero
+- cardinality: many_to_one
+  from_fields:
+  - power_id
+  from_model: hero_power
+  name: hero_power_power_id_to_superpower_id
+  to_fields:
+  - id
+  to_model: superpower
+- cardinality: many_to_one
+  from_fields:
+  - alignment_id
+  from_model: superhero
+  name: superhero_alignment_id_to_alignment_id
+  to_fields:
+  - id
+  to_model: alignment
+- cardinality: many_to_one
+  from_fields:
+  - eye_colour_id
+  from_model: superhero
+  name: superhero_eye_colour_id_to_colour_id
+  to_fields:
+  - id
+  to_model: colour
+- cardinality: many_to_one
+  from_fields:
+  - gender_id
+  from_model: superhero
+  name: superhero_gender_id_to_gender_id
+  to_fields:
+  - id
+  to_model: gender
+- cardinality: many_to_one
+  from_fields:
+  - hair_colour_id
+  from_model: superhero
+  name: superhero_hair_colour_id_to_colour_id
+  to_fields:
+  - id
+  to_model: colour
+- cardinality: many_to_one
+  from_fields:
+  - publisher_id
+  from_model: superhero
+  name: superhero_publisher_id_to_publisher_id
+  to_fields:
+  - id
+  to_model: publisher
+- cardinality: many_to_one
+  from_fields:
+  - race_id
+  from_model: superhero
+  name: superhero_race_id_to_race_id
+  to_fields:
+  - id
+  to_model: race
+- cardinality: many_to_one
+  from_fields:
+  - skin_colour_id
+  from_model: superhero
+  name: superhero_skin_colour_id_to_colour_id
+  to_fields:
+  - id
+  to_model: colour
+schema_version: 1
+views: {}
