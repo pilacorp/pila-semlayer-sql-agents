@@ -1,0 +1,1513 @@
+metrics:
+  frpm.academic_year_count_distinct:
+    aggregation: count_distinct
+    field: academic_year
+    model: frpm
+  frpm.c_2013_14_calpads_fall_1_certification_status_avg:
+    aggregation: avg
+    field: c_2013_14_calpads_fall_1_certification_status
+    model: frpm
+  frpm.c_2013_14_calpads_fall_1_certification_status_count_distinct:
+    aggregation: count_distinct
+    field: c_2013_14_calpads_fall_1_certification_status
+    model: frpm
+  frpm.c_2013_14_calpads_fall_1_certification_status_max:
+    aggregation: max
+    field: c_2013_14_calpads_fall_1_certification_status
+    model: frpm
+  frpm.c_2013_14_calpads_fall_1_certification_status_min:
+    aggregation: min
+    field: c_2013_14_calpads_fall_1_certification_status
+    model: frpm
+  frpm.c_2013_14_calpads_fall_1_certification_status_sum:
+    aggregation: sum
+    field: c_2013_14_calpads_fall_1_certification_status
+    model: frpm
+  frpm.cdscode_count_distinct:
+    aggregation: count_distinct
+    field: cdscode
+    model: frpm
+  frpm.charter_funding_type_count_distinct:
+    aggregation: count_distinct
+    field: charter_funding_type
+    model: frpm
+  frpm.charter_school__y_n__avg:
+    aggregation: avg
+    field: charter_school__y_n_
+    model: frpm
+  frpm.charter_school__y_n__count_distinct:
+    aggregation: count_distinct
+    field: charter_school__y_n_
+    model: frpm
+  frpm.charter_school__y_n__max:
+    aggregation: max
+    field: charter_school__y_n_
+    model: frpm
+  frpm.charter_school__y_n__min:
+    aggregation: min
+    field: charter_school__y_n_
+    model: frpm
+  frpm.charter_school__y_n__sum:
+    aggregation: sum
+    field: charter_school__y_n_
+    model: frpm
+  frpm.charter_school_number_count_distinct:
+    aggregation: count_distinct
+    field: charter_school_number
+    model: frpm
+  frpm.county_code_count_distinct:
+    aggregation: count_distinct
+    field: county_code
+    model: frpm
+  frpm.county_name_count_distinct:
+    aggregation: count_distinct
+    field: county_name
+    model: frpm
+  frpm.district_code_avg:
+    aggregation: avg
+    field: district_code
+    model: frpm
+  frpm.district_code_count_distinct:
+    aggregation: count_distinct
+    field: district_code
+    model: frpm
+  frpm.district_code_max:
+    aggregation: max
+    field: district_code
+    model: frpm
+  frpm.district_code_min:
+    aggregation: min
+    field: district_code
+    model: frpm
+  frpm.district_code_sum:
+    aggregation: sum
+    field: district_code
+    model: frpm
+  frpm.district_name_count_distinct:
+    aggregation: count_distinct
+    field: district_name
+    model: frpm
+  frpm.district_type_count_distinct:
+    aggregation: count_distinct
+    field: district_type
+    model: frpm
+  frpm.educational_option_type_count_distinct:
+    aggregation: count_distinct
+    field: educational_option_type
+    model: frpm
+  frpm.eligible_free_rate_ages_5_17:
+    aggregation: count
+    description: Eligible free rates for students aged 5-17 = Free Meal Count (Ages
+      5-17) / Enrollment (Ages 5-17)
+    expression: SUM({free_meal_count__ages_5_17_}) * 1.0 / NULLIF(SUM({enrollment__ages_5_17_}),
+      0)
+    model: frpm
+  frpm.eligible_free_rate_k12:
+    aggregation: count
+    description: Eligible free rate for K-12 = Free Meal Count (K-12) / Enrollment
+      (K-12)
+    expression: SUM({free_meal_count__k_12_}) * 1.0 / NULLIF(SUM({enrollment__k_12_}),
+      0)
+    model: frpm
+  frpm.eligible_frpm_rate_k12:
+    aggregation: count
+    description: Eligible free or reduced price meal rate for K-12 = FRPM Count (K-12)
+      / Enrollment (K-12)
+    expression: SUM({frpm_count__k_12_}) * 1.0 / NULLIF(SUM({enrollment__k_12_}),
+      0)
+    model: frpm
+  frpm.enrollment__ages_5_17__avg:
+    aggregation: avg
+    field: enrollment__ages_5_17_
+    model: frpm
+  frpm.enrollment__ages_5_17__count_distinct:
+    aggregation: count_distinct
+    field: enrollment__ages_5_17_
+    model: frpm
+  frpm.enrollment__ages_5_17__max:
+    aggregation: max
+    field: enrollment__ages_5_17_
+    model: frpm
+  frpm.enrollment__ages_5_17__min:
+    aggregation: min
+    field: enrollment__ages_5_17_
+    model: frpm
+  frpm.enrollment__ages_5_17__sum:
+    aggregation: sum
+    field: enrollment__ages_5_17_
+    model: frpm
+  frpm.enrollment__k_12__avg:
+    aggregation: avg
+    field: enrollment__k_12_
+    model: frpm
+  frpm.enrollment__k_12__count_distinct:
+    aggregation: count_distinct
+    field: enrollment__k_12_
+    model: frpm
+  frpm.enrollment__k_12__max:
+    aggregation: max
+    field: enrollment__k_12_
+    model: frpm
+  frpm.enrollment__k_12__min:
+    aggregation: min
+    field: enrollment__k_12_
+    model: frpm
+  frpm.enrollment__k_12__sum:
+    aggregation: sum
+    field: enrollment__k_12_
+    model: frpm
+  frpm.enrollment_difference:
+    aggregation: count
+    description: Difference between K-12 enrollment and ages 5-17 enrollment = Enrollment
+      (K-12) - Enrollment (Ages 5-17)
+    expression: SUM({enrollment__k_12_}) - SUM({enrollment__ages_5_17_})
+    model: frpm
+  frpm.free_meal_count__ages_5_17__avg:
+    aggregation: avg
+    field: free_meal_count__ages_5_17_
+    model: frpm
+  frpm.free_meal_count__ages_5_17__count_distinct:
+    aggregation: count_distinct
+    field: free_meal_count__ages_5_17_
+    model: frpm
+  frpm.free_meal_count__ages_5_17__max:
+    aggregation: max
+    field: free_meal_count__ages_5_17_
+    model: frpm
+  frpm.free_meal_count__ages_5_17__min:
+    aggregation: min
+    field: free_meal_count__ages_5_17_
+    model: frpm
+  frpm.free_meal_count__ages_5_17__sum:
+    aggregation: sum
+    field: free_meal_count__ages_5_17_
+    model: frpm
+  frpm.free_meal_count__k_12__avg:
+    aggregation: avg
+    field: free_meal_count__k_12_
+    model: frpm
+  frpm.free_meal_count__k_12__count_distinct:
+    aggregation: count_distinct
+    field: free_meal_count__k_12_
+    model: frpm
+  frpm.free_meal_count__k_12__max:
+    aggregation: max
+    field: free_meal_count__k_12_
+    model: frpm
+  frpm.free_meal_count__k_12__min:
+    aggregation: min
+    field: free_meal_count__k_12_
+    model: frpm
+  frpm.free_meal_count__k_12__sum:
+    aggregation: sum
+    field: free_meal_count__k_12_
+    model: frpm
+  frpm.frpm_count__ages_5_17__avg:
+    aggregation: avg
+    field: frpm_count__ages_5_17_
+    model: frpm
+  frpm.frpm_count__ages_5_17__count_distinct:
+    aggregation: count_distinct
+    field: frpm_count__ages_5_17_
+    model: frpm
+  frpm.frpm_count__ages_5_17__max:
+    aggregation: max
+    field: frpm_count__ages_5_17_
+    model: frpm
+  frpm.frpm_count__ages_5_17__min:
+    aggregation: min
+    field: frpm_count__ages_5_17_
+    model: frpm
+  frpm.frpm_count__ages_5_17__sum:
+    aggregation: sum
+    field: frpm_count__ages_5_17_
+    model: frpm
+  frpm.frpm_count__k_12__avg:
+    aggregation: avg
+    field: frpm_count__k_12_
+    model: frpm
+  frpm.frpm_count__k_12__count_distinct:
+    aggregation: count_distinct
+    field: frpm_count__k_12_
+    model: frpm
+  frpm.frpm_count__k_12__max:
+    aggregation: max
+    field: frpm_count__k_12_
+    model: frpm
+  frpm.frpm_count__k_12__min:
+    aggregation: min
+    field: frpm_count__k_12_
+    model: frpm
+  frpm.frpm_count__k_12__sum:
+    aggregation: sum
+    field: frpm_count__k_12_
+    model: frpm
+  frpm.high_grade_count_distinct:
+    aggregation: count_distinct
+    field: high_grade
+    model: frpm
+  frpm.irc_avg:
+    aggregation: avg
+    field: irc
+    model: frpm
+  frpm.irc_count_distinct:
+    aggregation: count_distinct
+    field: irc
+    model: frpm
+  frpm.irc_max:
+    aggregation: max
+    field: irc
+    model: frpm
+  frpm.irc_min:
+    aggregation: min
+    field: irc
+    model: frpm
+  frpm.irc_sum:
+    aggregation: sum
+    field: irc
+    model: frpm
+  frpm.low_grade_count_distinct:
+    aggregation: count_distinct
+    field: low_grade
+    model: frpm
+  frpm.nslp_provision_status_count_distinct:
+    aggregation: count_distinct
+    field: nslp_provision_status
+    model: frpm
+  frpm.percent_____eligible_free__ages_5_17__avg:
+    aggregation: avg
+    field: percent_____eligible_free__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_free__ages_5_17__count_distinct:
+    aggregation: count_distinct
+    field: percent_____eligible_free__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_free__ages_5_17__max:
+    aggregation: max
+    field: percent_____eligible_free__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_free__ages_5_17__min:
+    aggregation: min
+    field: percent_____eligible_free__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_free__ages_5_17__sum:
+    aggregation: sum
+    field: percent_____eligible_free__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_free__k_12__avg:
+    aggregation: avg
+    field: percent_____eligible_free__k_12_
+    model: frpm
+  frpm.percent_____eligible_free__k_12__count_distinct:
+    aggregation: count_distinct
+    field: percent_____eligible_free__k_12_
+    model: frpm
+  frpm.percent_____eligible_free__k_12__max:
+    aggregation: max
+    field: percent_____eligible_free__k_12_
+    model: frpm
+  frpm.percent_____eligible_free__k_12__min:
+    aggregation: min
+    field: percent_____eligible_free__k_12_
+    model: frpm
+  frpm.percent_____eligible_free__k_12__sum:
+    aggregation: sum
+    field: percent_____eligible_free__k_12_
+    model: frpm
+  frpm.percent_____eligible_frpm__ages_5_17__avg:
+    aggregation: avg
+    field: percent_____eligible_frpm__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_frpm__ages_5_17__count_distinct:
+    aggregation: count_distinct
+    field: percent_____eligible_frpm__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_frpm__ages_5_17__max:
+    aggregation: max
+    field: percent_____eligible_frpm__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_frpm__ages_5_17__min:
+    aggregation: min
+    field: percent_____eligible_frpm__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_frpm__ages_5_17__sum:
+    aggregation: sum
+    field: percent_____eligible_frpm__ages_5_17_
+    model: frpm
+  frpm.percent_____eligible_frpm__k_12__avg:
+    aggregation: avg
+    field: percent_____eligible_frpm__k_12_
+    model: frpm
+  frpm.percent_____eligible_frpm__k_12__count_distinct:
+    aggregation: count_distinct
+    field: percent_____eligible_frpm__k_12_
+    model: frpm
+  frpm.percent_____eligible_frpm__k_12__max:
+    aggregation: max
+    field: percent_____eligible_frpm__k_12_
+    model: frpm
+  frpm.percent_____eligible_frpm__k_12__min:
+    aggregation: min
+    field: percent_____eligible_frpm__k_12_
+    model: frpm
+  frpm.percent_____eligible_frpm__k_12__sum:
+    aggregation: sum
+    field: percent_____eligible_frpm__k_12_
+    model: frpm
+  frpm.percent_eligible_free_k12:
+    aggregation: count
+    description: Percent (%) Eligible Free (K-12) = Free Meal Count (K-12) / Enrollment
+      (K-12) * 100
+    expression: SUM({free_meal_count__k_12_}) * 100.0 / NULLIF(SUM({enrollment__k_12_}),
+      0)
+    model: frpm
+  frpm.percent_eligible_frpm_ages_5_17:
+    aggregation: count
+    description: Percent (%) Eligible FRPM (Ages 5-17) = FRPM Count (Ages 5-17) /
+      Enrollment (Ages 5-17) * 100
+    expression: SUM({frpm_count__ages_5_17_}) * 100.0 / NULLIF(SUM({enrollment__ages_5_17_}),
+      0)
+    model: frpm
+  frpm.school_code_count_distinct:
+    aggregation: count_distinct
+    field: school_code
+    model: frpm
+  frpm.school_name_count_distinct:
+    aggregation: count_distinct
+    field: school_name
+    model: frpm
+  frpm.school_type_count_distinct:
+    aggregation: count_distinct
+    field: school_type
+    model: frpm
+  frpm.total_count:
+    aggregation: count_distinct
+    description: Number of distinct frpm.cdscode (see field description)
+    field: cdscode
+    model: frpm
+    synonyms:
+    - số lượng frpm
+    - tổng số frpm
+    - bao nhiêu frpm
+    - frpm
+  frpm.total_enrollment:
+    aggregation: count
+    description: Total enrollment represented by Enrollment (K-12) + Enrollment (Ages
+      5-17)
+    expression: SUM({enrollment__k_12_}) + SUM({enrollment__ages_5_17_})
+    model: frpm
+  satscores.average_of_average_math:
+    aggregation: count
+    description: Average of average math scores across schools, computed as sum of
+      average math scores divided by count of schools.
+    expression: SUM({avgscrmath}) * 1.0 / NULLIF(COUNT(*), 0)
+    model: satscores
+  satscores.avgscrmath_avg:
+    aggregation: avg
+    field: avgscrmath
+    model: satscores
+  satscores.avgscrmath_count_distinct:
+    aggregation: count_distinct
+    field: avgscrmath
+    model: satscores
+  satscores.avgscrmath_max:
+    aggregation: max
+    field: avgscrmath
+    model: satscores
+  satscores.avgscrmath_min:
+    aggregation: min
+    field: avgscrmath
+    model: satscores
+  satscores.avgscrmath_sum:
+    aggregation: sum
+    field: avgscrmath
+    model: satscores
+  satscores.avgscrread_avg:
+    aggregation: avg
+    field: avgscrread
+    model: satscores
+  satscores.avgscrread_count_distinct:
+    aggregation: count_distinct
+    field: avgscrread
+    model: satscores
+  satscores.avgscrread_max:
+    aggregation: max
+    field: avgscrread
+    model: satscores
+  satscores.avgscrread_min:
+    aggregation: min
+    field: avgscrread
+    model: satscores
+  satscores.avgscrread_sum:
+    aggregation: sum
+    field: avgscrread
+    model: satscores
+  satscores.avgscrwrite_avg:
+    aggregation: avg
+    field: avgscrwrite
+    model: satscores
+  satscores.avgscrwrite_count_distinct:
+    aggregation: count_distinct
+    field: avgscrwrite
+    model: satscores
+  satscores.avgscrwrite_max:
+    aggregation: max
+    field: avgscrwrite
+    model: satscores
+  satscores.avgscrwrite_min:
+    aggregation: min
+    field: avgscrwrite
+    model: satscores
+  satscores.avgscrwrite_sum:
+    aggregation: sum
+    field: avgscrwrite
+    model: satscores
+  satscores.cds_count_distinct:
+    aggregation: count_distinct
+    field: cds
+    model: satscores
+  satscores.cname_count_distinct:
+    aggregation: count_distinct
+    field: cname
+    model: satscores
+  satscores.dname_count_distinct:
+    aggregation: count_distinct
+    field: dname
+    model: satscores
+  satscores.enroll12_avg:
+    aggregation: avg
+    field: enroll12
+    model: satscores
+  satscores.enroll12_count_distinct:
+    aggregation: count_distinct
+    field: enroll12
+    model: satscores
+  satscores.enroll12_max:
+    aggregation: max
+    field: enroll12
+    model: satscores
+  satscores.enroll12_min:
+    aggregation: min
+    field: enroll12
+    model: satscores
+  satscores.enroll12_sum:
+    aggregation: sum
+    field: enroll12
+    model: satscores
+  satscores.excellence_rate:
+    aggregation: count
+    description: Excellence rate = NumGE1500 / NumTstTakr
+    expression: SUM({numge1500}) * 1.0 / NULLIF(SUM({numtsttakr}), 0)
+    model: satscores
+  satscores.numge1500_avg:
+    aggregation: avg
+    field: numge1500
+    model: satscores
+  satscores.numge1500_count_distinct:
+    aggregation: count_distinct
+    field: numge1500
+    model: satscores
+  satscores.numge1500_max:
+    aggregation: max
+    field: numge1500
+    model: satscores
+  satscores.numge1500_min:
+    aggregation: min
+    field: numge1500
+    model: satscores
+  satscores.numge1500_sum:
+    aggregation: sum
+    field: numge1500
+    model: satscores
+  satscores.numtsttakr_avg:
+    aggregation: avg
+    field: numtsttakr
+    model: satscores
+  satscores.numtsttakr_count_distinct:
+    aggregation: count_distinct
+    field: numtsttakr
+    model: satscores
+  satscores.numtsttakr_max:
+    aggregation: max
+    field: numtsttakr
+    model: satscores
+  satscores.numtsttakr_min:
+    aggregation: min
+    field: numtsttakr
+    model: satscores
+  satscores.numtsttakr_sum:
+    aggregation: sum
+    field: numtsttakr
+    model: satscores
+  satscores.rtype_count_distinct:
+    aggregation: count_distinct
+    field: rtype
+    model: satscores
+  satscores.sname_count_distinct:
+    aggregation: count_distinct
+    field: sname
+    model: satscores
+  satscores.total_count:
+    aggregation: count_distinct
+    description: Number of distinct satscores.cds (see field description)
+    field: cds
+    model: satscores
+    synonyms:
+    - số lượng satscores
+    - tổng số satscores
+    - bao nhiêu satscores
+    - satscores
+  schools.admemail1_count_distinct:
+    aggregation: count_distinct
+    field: admemail1
+    model: schools
+  schools.admemail2_count_distinct:
+    aggregation: count_distinct
+    field: admemail2
+    model: schools
+  schools.admemail3_count_distinct:
+    aggregation: count_distinct
+    field: admemail3
+    model: schools
+  schools.admfname1_count_distinct:
+    aggregation: count_distinct
+    field: admfname1
+    model: schools
+  schools.admfname2_count_distinct:
+    aggregation: count_distinct
+    field: admfname2
+    model: schools
+  schools.admfname3_count_distinct:
+    aggregation: count_distinct
+    field: admfname3
+    model: schools
+  schools.admlname1_count_distinct:
+    aggregation: count_distinct
+    field: admlname1
+    model: schools
+  schools.admlname2_count_distinct:
+    aggregation: count_distinct
+    field: admlname2
+    model: schools
+  schools.admlname3_count_distinct:
+    aggregation: count_distinct
+    field: admlname3
+    model: schools
+  schools.cdscode_count_distinct:
+    aggregation: count_distinct
+    field: cdscode
+    model: schools
+  schools.charter_avg:
+    aggregation: avg
+    field: charter
+    model: schools
+  schools.charter_count_distinct:
+    aggregation: count_distinct
+    field: charter
+    model: schools
+  schools.charter_max:
+    aggregation: max
+    field: charter
+    model: schools
+  schools.charter_min:
+    aggregation: min
+    field: charter
+    model: schools
+  schools.charter_sum:
+    aggregation: sum
+    field: charter
+    model: schools
+  schools.charternum_count_distinct:
+    aggregation: count_distinct
+    field: charternum
+    model: schools
+  schools.city_count_distinct:
+    aggregation: count_distinct
+    field: city
+    model: schools
+  schools.closeddate_count_distinct:
+    aggregation: count_distinct
+    field: closeddate
+    model: schools
+  schools.county_count_distinct:
+    aggregation: count_distinct
+    field: county
+    model: schools
+  schools.district_count_distinct:
+    aggregation: count_distinct
+    field: district
+    model: schools
+  schools.doc_count_distinct:
+    aggregation: count_distinct
+    field: doc
+    model: schools
+  schools.doctype_count_distinct:
+    aggregation: count_distinct
+    field: doctype
+    model: schools
+  schools.edopscode_count_distinct:
+    aggregation: count_distinct
+    field: edopscode
+    model: schools
+  schools.edopsname_count_distinct:
+    aggregation: count_distinct
+    field: edopsname
+    model: schools
+  schools.eilcode_count_distinct:
+    aggregation: count_distinct
+    field: eilcode
+    model: schools
+  schools.eilname_count_distinct:
+    aggregation: count_distinct
+    field: eilname
+    model: schools
+  schools.ext_count_distinct:
+    aggregation: count_distinct
+    field: ext
+    model: schools
+  schools.fundingtype_count_distinct:
+    aggregation: count_distinct
+    field: fundingtype
+    model: schools
+  schools.gsoffered_count_distinct:
+    aggregation: count_distinct
+    field: gsoffered
+    model: schools
+  schools.gsserved_count_distinct:
+    aggregation: count_distinct
+    field: gsserved
+    model: schools
+  schools.lastupdate_count_distinct:
+    aggregation: count_distinct
+    field: lastupdate
+    model: schools
+  schools.latitude_avg:
+    aggregation: avg
+    field: latitude
+    model: schools
+  schools.latitude_count_distinct:
+    aggregation: count_distinct
+    field: latitude
+    model: schools
+  schools.latitude_max:
+    aggregation: max
+    field: latitude
+    model: schools
+  schools.latitude_min:
+    aggregation: min
+    field: latitude
+    model: schools
+  schools.latitude_sum:
+    aggregation: sum
+    field: latitude
+    model: schools
+  schools.longitude_avg:
+    aggregation: avg
+    field: longitude
+    model: schools
+  schools.longitude_count_distinct:
+    aggregation: count_distinct
+    field: longitude
+    model: schools
+  schools.longitude_max:
+    aggregation: max
+    field: longitude
+    model: schools
+  schools.longitude_min:
+    aggregation: min
+    field: longitude
+    model: schools
+  schools.longitude_sum:
+    aggregation: sum
+    field: longitude
+    model: schools
+  schools.magnet_avg:
+    aggregation: avg
+    field: magnet
+    model: schools
+  schools.magnet_count_distinct:
+    aggregation: count_distinct
+    field: magnet
+    model: schools
+  schools.magnet_max:
+    aggregation: max
+    field: magnet
+    model: schools
+  schools.magnet_min:
+    aggregation: min
+    field: magnet
+    model: schools
+  schools.magnet_sum:
+    aggregation: sum
+    field: magnet
+    model: schools
+  schools.mailcity_count_distinct:
+    aggregation: count_distinct
+    field: mailcity
+    model: schools
+  schools.mailstate_count_distinct:
+    aggregation: count_distinct
+    field: mailstate
+    model: schools
+  schools.mailstrabr_count_distinct:
+    aggregation: count_distinct
+    field: mailstrabr
+    model: schools
+  schools.mailstreet_count_distinct:
+    aggregation: count_distinct
+    field: mailstreet
+    model: schools
+  schools.mailzip_count_distinct:
+    aggregation: count_distinct
+    field: mailzip
+    model: schools
+  schools.ncesdist_count_distinct:
+    aggregation: count_distinct
+    field: ncesdist
+    model: schools
+  schools.ncesschool_count_distinct:
+    aggregation: count_distinct
+    field: ncesschool
+    model: schools
+  schools.opendate_count_distinct:
+    aggregation: count_distinct
+    field: opendate
+    model: schools
+  schools.phone_count_distinct:
+    aggregation: count_distinct
+    field: phone
+    model: schools
+  schools.school_count_distinct:
+    aggregation: count_distinct
+    field: school
+    model: schools
+  schools.soc_count_distinct:
+    aggregation: count_distinct
+    field: soc
+    model: schools
+  schools.soctype_count_distinct:
+    aggregation: count_distinct
+    field: soctype
+    model: schools
+  schools.state_count_distinct:
+    aggregation: count_distinct
+    field: state
+    model: schools
+  schools.statustype_count_distinct:
+    aggregation: count_distinct
+    field: statustype
+    model: schools
+  schools.street_count_distinct:
+    aggregation: count_distinct
+    field: street
+    model: schools
+  schools.streetabr_count_distinct:
+    aggregation: count_distinct
+    field: streetabr
+    model: schools
+  schools.total_count:
+    aggregation: count_distinct
+    description: Number of distinct schools.cdscode (see field description)
+    field: cdscode
+    model: schools
+    synonyms:
+    - số lượng schools
+    - tổng số schools
+    - bao nhiêu schools
+    - schools
+  schools.virtual_count_distinct:
+    aggregation: count_distinct
+    field: virtual
+    model: schools
+  schools.website_count_distinct:
+    aggregation: count_distinct
+    field: website
+    model: schools
+  schools.zip_count_distinct:
+    aggregation: count_distinct
+    field: zip
+    model: schools
+models:
+  frpm:
+    fields:
+      academic_year:
+        column: Academic Year
+        description: Academic Year
+        type: string
+      c_2013_14_calpads_fall_1_certification_status:
+        column: 2013-14 CALPADS Fall 1 Certification Status
+        description: 2013-14 CALPADS Fall 1 Certification Status
+        type: integer
+      cdscode:
+        column: cdscode
+        description: CDSCode
+        type: string
+      charter_funding_type:
+        column: Charter Funding Type
+        description: Charter Funding Type
+        type: string
+      charter_school__y_n_:
+        column: Charter School (Y/N)
+        description: 'Charter School (Y/N). Values: 0: N;
+
+          1: Y'
+        type: integer
+      charter_school_number:
+        column: Charter School Number
+        description: Charter School Number
+        type: string
+      county_code:
+        column: County Code
+        description: County Code
+        type: string
+      county_name:
+        column: County Name
+        description: County Code
+        type: string
+      district_code:
+        column: District Code
+        description: District Code
+        type: integer
+      district_name:
+        column: District Name
+        description: District Name
+        type: string
+      district_type:
+        column: District Type
+        description: District Type
+        type: string
+      educational_option_type:
+        column: Educational Option Type
+        description: Educational Option Type
+        type: string
+      enrollment__ages_5_17_:
+        column: Enrollment (Ages 5-17)
+        description: Enrollment (Ages 5-17)
+        type: number
+      enrollment__k_12_:
+        column: Enrollment (K-12)
+        description: 'Enrollment (K-12). Values: commonsense evidence:
+
+
+          K-12: 1st grade - 12nd grade'
+        type: number
+      free_meal_count__ages_5_17_:
+        column: Free Meal Count (Ages 5-17)
+        description: 'Free Meal Count (Ages 5-17). Values: commonsense evidence:
+
+
+          eligible free rate = Free Meal Count / Enrollment'
+        type: number
+      free_meal_count__k_12_:
+        column: Free Meal Count (K-12)
+        description: 'Free Meal Count (K-12). Values: commonsense evidence:
+
+
+          eligible free rate = Free Meal Count / Enrollment'
+        type: number
+      frpm_count__ages_5_17_:
+        column: FRPM Count (Ages 5-17)
+        type: number
+      frpm_count__k_12_:
+        column: FRPM Count (K-12)
+        description: 'Free or Reduced Price Meal Count (K-12). Values: commonsense
+          evidence:
+
+
+          eligible FRPM rate = FRPM / Enrollment'
+        type: number
+      high_grade:
+        column: High Grade
+        description: High Grade
+        type: string
+      irc:
+        column: irc
+        description: 'Values: Not useful'
+        type: integer
+      low_grade:
+        column: Low Grade
+        description: Low Grade
+        type: string
+      nslp_provision_status:
+        column: NSLP Provision Status
+        description: NSLP Provision Status
+        type: string
+      percent_____eligible_free__ages_5_17_:
+        column: Percent (%) Eligible Free (Ages 5-17)
+        type: number
+      percent_____eligible_free__k_12_:
+        column: Percent (%) Eligible Free (K-12)
+        type: number
+      percent_____eligible_frpm__ages_5_17_:
+        column: Percent (%) Eligible FRPM (Ages 5-17)
+        type: number
+      percent_____eligible_frpm__k_12_:
+        column: Percent (%) Eligible FRPM (K-12)
+        type: number
+      school_code:
+        column: School Code
+        description: School Code
+        type: string
+      school_name:
+        column: School Name
+        description: School Name
+        type: string
+      school_type:
+        column: School Type
+        description: School Type
+        type: string
+    primary_key:
+    - cdscode
+    source:
+      schema: public
+      table: frpm
+  satscores:
+    fields:
+      avgscrmath:
+        column: avgscrmath
+        description: 'average scores in Math. Values: average scores in Math'
+        display_name: average scores in Math
+        type: integer
+      avgscrread:
+        column: avgscrread
+        description: 'average scores in Reading. Values: average scores in Reading'
+        display_name: average scores in Reading
+        type: integer
+      avgscrwrite:
+        column: avgscrwrite
+        description: 'average scores in writing. Values: average scores in writing'
+        display_name: average scores in writing
+        type: integer
+      cds:
+        column: cds
+        description: California Department Schools
+        type: string
+      cname:
+        column: cname
+        description: county name
+        display_name: county name
+        type: string
+      dname:
+        column: dname
+        description: district segment
+        display_name: district name
+        type: string
+      enroll12:
+        column: enroll12
+        description: enrollment (1st-12nd grade)
+        display_name: enrollment (1st-12nd grade)
+        type: integer
+      numge1500:
+        column: numge1500
+        description: 'Number of Test Takers Whose Total SAT Scores Are Greater or
+          Equal to 1500. Values: Number of Test Takers Whose Total SAT Scores Are
+          Greater or Equal to 1500
+
+
+          commonsense evidence:
+
+
+          Excellence Rate = NumGE1500 / NumTstTakr'
+        display_name: Number of Test Takers Whose Total SAT Scores Are Greater or
+          Equal to 1500
+        type: integer
+      numtsttakr:
+        column: numtsttakr
+        description: 'Number of Test Takers in this school. Values: number of test
+          takers in each school'
+        display_name: Number of Test Takers
+        type: integer
+      rtype:
+        column: rtype
+        description: 'rtype. Values: unuseful'
+        type: string
+      sname:
+        column: sname
+        description: school name
+        display_name: school name
+        type: string
+    primary_key:
+    - cds
+    source:
+      schema: public
+      table: satscores
+  schools:
+    fields:
+      admemail1:
+        column: admemail1
+        description: 'administrator''s email address. Values: The superintendent’s
+          or principal’s email address.
+
+
+          commonsense evidence:
+
+
+          Only active and pending districts and schools will display administrator
+          information, if applicable'
+        display_name: administrator's email address
+        type: string
+      admemail2:
+        column: admemail2
+        type: string
+      admemail3:
+        column: admemail3
+        description: 'Values: not useful'
+        type: string
+      admfname1:
+        column: admfname1
+        description: 'administrator''s first name. Values: The superintendent’s or
+          principal’s first name.
+
+
+          commonsense evidence:
+
+
+          Only active and pending districts and schools will display administrator
+          information, if applicable'
+        display_name: administrator's first name
+        type: string
+      admfname2:
+        column: admfname2
+        description: 'Values: SAME as 1'
+        type: string
+      admfname3:
+        column: admfname3
+        description: 'Values: not useful'
+        type: string
+      admlname1:
+        column: admlname1
+        description: 'administrator''s last name. Values: The superintendent’s or
+          principal’s last name.
+
+
+          commonsense evidence:
+
+          Only active and pending districts and schools will display administrator
+          information, if applicable'
+        display_name: administrator's last name
+        type: string
+      admlname2:
+        column: admlname2
+        type: string
+      admlname3:
+        column: admlname3
+        description: 'Values: not useful'
+        type: string
+      cdscode:
+        column: cdscode
+        description: CDSCode
+        type: string
+      charter:
+        column: charter
+        description: 'This field identifies a charter school.. Values: The field is
+          coded as follows:
+
+
+          ·       1 = The school is a charter
+
+
+          ·       0 = The school is not a charter'
+        type: integer
+      charternum:
+        column: charternum
+        description: 'The charter school number,. Values: 4-digit number assigned
+          to a charter school'
+        type: string
+      city:
+        column: city
+        description: City
+        type: string
+      closeddate:
+        column: closeddate
+        description: The date the school closed
+        type: string
+      county:
+        column: county
+        description: County name
+        type: string
+      district:
+        column: district
+        description: District
+        type: string
+      doc:
+        column: doc
+        description: 'District Ownership Code. Values: The District Ownership Code
+          (DOC) is the numeric code used to identify the category of the Administrative
+          Authority.
+
+          •       00 - County Office of Education
+
+          •       02 – State Board of Education
+
+          •       03 – Statewide Benefit Charter
+
+          •       31 – State Special Schools
+
+          •       34 – Non-school Location*
+
+          •       52 – Elementary School District
+
+          •       54 – Unified School District
+
+          •       56 – High School District
+
+          •       98 – Regional Occupational Center/Program (ROC/P)
+
+          commonsense evidence:
+
+          *Only the California Education Authority has been included in the non-school
+          location category'
+        display_name: District Ownership Code
+        type: string
+      doctype:
+        column: doctype
+        description: 'The District Ownership Code Type is the text description of
+          the DOC category.. Values: (See text values in DOC field description above)'
+        display_name: The District Ownership Code Type
+        type: string
+      edopscode:
+        column: edopscode
+        description: 'The Education Option Code is a short text description of the
+          type of education offered.. Values: •      ALTSOC – Alternative School of
+          Choice
+
+          •      COMM – County Community School
+
+          •       COMMDAY – Community Day School
+
+          •       CON – Continuation School
+
+          •       JUV – Juvenile Court School
+
+          •       OPP – Opportunity School
+
+          •       YTH – Youth Authority School
+
+          •       SSS – State Special School
+
+          •       SPEC – Special Education School
+
+          •       TRAD – Traditional
+
+          •       ROP – Regional Occupational Program
+
+          •       HOMHOS – Home and Hospital
+
+          •       SPECON – District Consortia Special Education School'
+        display_name: Education Option Code
+        type: string
+      edopsname:
+        column: edopsname
+        description: 'Educational Option Name. Values: The Educational Option Name
+          is the long text description of the type of education being offered'
+        display_name: Educational Option Name
+        type: string
+      eilcode:
+        column: eilcode
+        description: 'The Educational Instruction Level Code is a short text description
+          of the institution''s type relative to the grade range served.. Values:
+          •       A – Adult
+
+          •       ELEM – Elementary
+
+          •       ELEMHIGH – Elementary-High Combination
+
+          •       HS – High School
+
+          •       INTMIDJR – Intermediate/Middle/Junior High
+
+          •       PS – Preschool
+
+          •       UG – Ungraded'
+        display_name: Educational Instruction Level Code
+        type: string
+      eilname:
+        column: eilname
+        description: 'The Educational Instruction Level Name is the long text description
+          of the institution’s type relative to the grade range served.. Values: The
+          Educational Instruction Level Name is the long text description of the institution’s
+          type relative to the grade range served'
+        display_name: Educational Instruction Level Name
+        type: string
+      ext:
+        column: ext
+        description: 'The phone number extension of the school, district, or administrative
+          authority.. Values: The phone number extension of the school, district,
+          or administrative authority'
+        display_name: extension
+        type: string
+      fundingtype:
+        column: fundingtype
+        description: 'Indicates the charter school funding type. Values: Values are
+          as follows:
+
+
+          ·       Not in CS (California School) funding model
+
+
+          ·       Locally funded
+
+
+          ·       Directly funded'
+        type: string
+      gsoffered:
+        column: gsoffered
+        description: 'The grade span offered is the lowest grade and the highest grade
+          offered or supported by the school, district, or administrative authority.
+          This field might differ from the grade span served as reported in the most
+          recent certified California Longitudinal Pupil Achievement (CALPADS) Fall
+          1 data collection.. Values: For example XYZ School might display the following
+          data:
+
+
+          GSoffered = P–Adult
+
+
+          GSserved = K–12'
+        display_name: grade span offered
+        type: string
+      gsserved:
+        column: gsserved
+        description: 'It is the lowest grade and the highest grade of student enrollment
+          as reported in the most recent certified CALPADS Fall 1 data collection.
+          Only K–12 enrollment is reported through CALPADS. This field may differ
+          from the grade span offered.. Values: commonsense evidence:
+
+
+          1.     Only K–12 enrollment is reported through CALPADS
+
+
+          2.     Note: Special programs at independent study, alternative education,
+          and special education schools will often exceed the typical grade span for
+          schools of that type'
+        display_name: grade span served.
+        type: string
+      lastupdate:
+        column: lastupdate
+        description: 'Values: when is this record updated last time'
+        type: string
+      latitude:
+        column: latitude
+        description: 'The angular distance (expressed in degrees) between the location
+          of the school, district, or administrative authority and the equator measured
+          north to south.. Values: The angular distance (expressed in degrees) between
+          the location of the school, district, or administrative authority and the
+          equator measured north to south'
+        type: number
+      longitude:
+        column: longitude
+        description: 'The angular distance (expressed in degrees) between the location
+          of the school, district, or administrative authority and the prime meridian
+          (Greenwich, England) measured from west to east.. Values: The angular distance
+          (expressed in degrees) between the location of the school, district, or
+          administrative authority and the prime meridian (Greenwich, England) measured
+          from west to east'
+        type: number
+      magnet:
+        column: magnet
+        description: 'This field identifies whether a school is a magnet school and/or
+          provides a magnet program.. Values: The field is coded as follows:
+
+
+          ·       1 = Magnet - The school is a magnet school and/or offers a magnet
+          program.
+
+
+          ·       0 = Not Magnet - The school is not a magnet school and/or does not
+          offer a magnet program.
+
+
+          commonsense evidence:
+
+
+          Note: Preschools and adult education centers do not contain a magnet school
+          indicator'
+        type: integer
+      mailcity:
+        column: mailcity
+        description: 'Values: The city associated with the mailing address of the
+          school, district, or administrative authority. Note: Many entities have
+          not provided a mailing address city. For your convenience we have filled
+          the unpopulated MailCity cells with City data'
+        display_name: mailing city
+        type: string
+      mailstate:
+        column: mailstate
+        description: 'Values: The state within the mailing address. For your convenience
+          we have filled the unpopulated MailState cells with State data'
+        display_name: mailing state
+        type: string
+      mailstrabr:
+        column: mailstrabr
+        description: 'Values: the abbreviated mailing street address of the school,
+          district, or administrative authority.Note: Many active entities have not
+          provided a mailing street address. For your convenience we have filled the
+          unpopulated MailStrAbr cells with StreetAbr data'
+        display_name: mailing street address
+        type: string
+      mailstreet:
+        column: mailstreet
+        description: 'MailStreet. Values: The unabbreviated mailing address of the
+          school, district, or administrative authority. Note: 1) Some entities (primarily
+          closed or retired schools) may not have data in this field; 2) Many active
+          entities have not provided a mailing street address. For your convenience
+          we have filled the unpopulated MailStreet cells with Street data'
+        type: string
+      mailzip:
+        column: mailzip
+        description: 'Values: The zip code associated with the mailing address of
+          the school, district, or administrative authority. Note: Many entities have
+          not provided a mailing address zip code. For your convenience we have filled
+          the unpopulated MailZip cells with Zip data'
+        display_name: mailing zip
+        type: string
+      ncesdist:
+        column: ncesdist
+        description: This field represents the 7-digit National Center for Educational
+          Statistics (NCES) school district identification number. The first 2 digits
+          identify the state and the last 5 digits identify the school district. Combined,
+          they make a unique 7-digit ID for each school district
+        display_name: National Center for Educational Statistics school district identification
+          number
+        type: string
+      ncesschool:
+        column: ncesschool
+        description: This field represents the 5-digit NCES school identification
+          number. The NCESSchool combined with the NCESDist form a unique 12-digit
+          ID for each school
+        display_name: National Center for Educational Statistics school identification
+          number
+        type: string
+      opendate:
+        column: opendate
+        description: The date the school opened
+        type: string
+      phone:
+        column: phone
+        description: Phone
+        type: string
+      school:
+        column: school
+        description: School
+        type: string
+      soc:
+        column: soc
+        description: "The School Ownership Code is a numeric code used to identify\
+          \ the type of school.. Values: •      08 - Preschool      \n•       09 –\
+          \ Special Education Schools (Public)\n•      11 – Youth Authority Facilities\
+          \ (CEA)\n•       13 – Opportunity Schools\n•       14 – Juvenile Court Schools\n\
+          •       15 – Other County or District Programs\n•       31 – State Special\
+          \ Schools\n•       60 – Elementary School (Public)\n•       61 – Elementary\
+          \ School in 1 School District (Public)\n•       62 – Intermediate/Middle\
+          \ Schools (Public)\n•       63 – Alternative Schools of Choice\n•      \
+          \ 64 – Junior High Schools (Public)\n•       65 – K-12 Schools (Public)\n\
+          •       66 – High Schools (Public)\n•       67 – High Schools in 1 School\
+          \ District (Public)\n•       68 – Continuation High Schools\n•       69\
+          \ – District Community Day Schools\n•       70 – Adult Education Centers\n\
+          •       98 – Regional Occupational Center/Program (ROC/P)"
+        display_name: School Ownership Code
+        type: string
+      soctype:
+        column: soctype
+        description: 'The School Ownership Code Type is the text description of the
+          type of school.. Values: The School Ownership Code Type is the text description
+          of the type of school'
+        display_name: School Ownership Code Type
+        type: string
+      state:
+        column: state
+        description: State
+        type: string
+      statustype:
+        column: statustype
+        description: 'This field identifies the status of the district.. Values: Definitions
+          of the valid status types are listed below:
+
+          ·       Active: The district is in operation and providing instructional
+          services.
+
+          ·       Closed: The district is not in operation and no longer providing
+          instructional services.
+
+          ·       Merged: The district has combined with another district or districts.
+
+          ·       Pending: The district has not opened for operation and instructional
+          services yet, but plans to open within the next 9–12 months'
+        type: string
+      street:
+        column: street
+        description: Street
+        type: string
+      streetabr:
+        column: streetabr
+        description: 'The abbreviated street address of the school, district, or administrative
+          authority’s physical location.. Values: The abbreviated street address of
+          the school, district, or administrative authority’s physical location. Note:
+          Some records (primarily records of closed or retired schools) may not have
+          data in this field'
+        display_name: street address
+        type: string
+      virtual:
+        column: virtual
+        description: 'This field identifies the type of virtual instruction offered
+          by the school. Virtual instruction is instruction in which students and
+          teachers are separated by time and/or location, and interaction occurs via
+          computers and/or telecommunications technologies.. Values: The field is
+          coded as follows:
+
+
+          ·       F = Exclusively Virtual – The school has no physical building where
+          students meet with each other or with teachers, all instruction is virtual.
+
+
+          ·       V = Primarily Virtual – The school focuses on a systematic program
+          of virtual instruction but includes some physical meetings among students
+          or with teachers.
+
+
+          ·       C = Primarily Classroom – The school offers virtual courses but
+          virtual instruction is not the primary means of instruction.
+
+
+          ·       N = Not Virtual – The school does not offer any virtual instruction.
+
+
+          ·       P = Partial Virtual – The school offers some, but not all, instruction
+          through virtual instruction. Note: This value was retired and replaced with
+          the Primarily Virtual and Primarily Classroom values beginning with the
+          2016–17 school year'
+        type: string
+      website:
+        column: website
+        description: 'The website address of the school, district, or administrative
+          authority.. Values: The website address of the school, district, or administrative
+          authority'
+        type: string
+      zip:
+        column: zip
+        description: Zip
+        type: string
+    primary_key:
+    - cdscode
+    source:
+      schema: public
+      table: schools
+relationships:
+- cardinality: one_to_one
+  from_fields:
+  - cdscode
+  from_model: frpm
+  name: frpm_cdscode_to_schools_cdscode
+  to_fields:
+  - cdscode
+  to_model: schools
+- cardinality: one_to_one
+  from_fields:
+  - cds
+  from_model: satscores
+  name: satscores_cds_to_schools_cdscode
+  to_fields:
+  - cdscode
+  to_model: schools
+schema_version: 1
+views: {}

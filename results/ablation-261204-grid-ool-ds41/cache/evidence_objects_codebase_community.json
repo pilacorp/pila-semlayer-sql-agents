@@ -1,0 +1,299 @@
+{
+ "metrics": [
+  {
+   "name": "percentage_difference_student_badges_2010_2011",
+   "model": "badges",
+   "description": "Percentage difference between count of Student badges in 2010 and 2011",
+   "expression": "(COUNT(CASE WHEN {name} = 'Student' AND YEAR({date}) = 2010 THEN 1 END) * 100.0 / NULLIF(COUNT(CASE WHEN {name} = 'Student' THEN 1 END), 0)) - (COUNT(CASE WHEN {name} = 'Student' AND YEAR({date}) = 2011 THEN 1 END) * 100.0 / NULLIF(COUNT(CASE WHEN {name} = 'Student' THEN 1 END), 0))"
+  },
+  {
+   "name": "max_sum_viewcount_harvey_motulsky_noah_snyder",
+   "model": "posts",
+   "description": "Maximum of sum of view count for posts by Harvey Motulsky or Noah Snyder",
+   "expression": "MAX(SUM(CASE WHEN {ownerdisplayname} IN ('Harvey Motulsky', 'Noah Snyder') THEN {viewcount} ELSE 0 END))"
+  },
+  {
+   "name": "percentage_r_tag_vs_community_user",
+   "model": "posts",
+   "description": "Percentage of posts with tag 'r' divided by posts by Community user",
+   "expression": "COUNT(CASE WHEN {tags} LIKE '%r%' THEN {id} END) * 1.0 / NULLIF(COUNT(CASE WHEN {ownerdisplayname} = 'Community' THEN {id} END), 0)"
+  },
+  {
+   "name": "percentage_high_score_max_reputation",
+   "model": "posts",
+   "description": "Percentage of posts with score > 50 among users with max reputation",
+   "expression": "COUNT(CASE WHEN {score} > 50 AND {owneruserid} IN (SELECT id FROM users WHERE reputation = (SELECT MAX(reputation) FROM users)) THEN {id} END) * 1.0 / NULLIF(COUNT(CASE WHEN {owneruserid} IN (SELECT id FROM users WHERE reputation = (SELECT MAX(reputation) FROM users)) THEN {id} END), 0)"
+  },
+  {
+   "name": "percentage_elder_users",
+   "model": "users",
+   "description": "Percentage of users with age > 65",
+   "expression": "COUNT(CASE WHEN {age} > 65 THEN {id} END) * 100.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "post_to_vote_ratio_user_24",
+   "model": "posts",
+   "description": "Ratio of posts to votes for user 24",
+   "expression": "COUNT({id}) * 1.0 / NULLIF((SELECT COUNT(*) FROM votes WHERE userid = 24), 0)",
+   "filters": [
+    {
+     "field": "owneruserid",
+     "operator": "eq",
+     "value": 24
+    }
+   ]
+  },
+  {
+   "name": "average_upvotes_per_user",
+   "model": "users",
+   "description": "Average up votes per user",
+   "expression": "SUM({upvotes}) * 1.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "average_age",
+   "model": "users",
+   "description": "Average age of users",
+   "expression": "SUM({age}) * 1.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "max_answercount_slashnick",
+   "model": "posts",
+   "description": "Maximum answer count for posts by slashnick",
+   "aggregation": "max",
+   "field": "answercount",
+   "filters": [
+    {
+     "field": "ownerdisplayname",
+     "operator": "eq",
+     "value": "slashnick"
+    }
+   ]
+  },
+  {
+   "name": "viewcount_diff_mornington_amos",
+   "model": "posts",
+   "description": "Difference in sum of view count between Mornington and Amos",
+   "expression": "SUM(CASE WHEN {ownerdisplayname} = 'Mornington' THEN {viewcount} ELSE 0 END) - SUM(CASE WHEN {ownerdisplayname} = 'Amos' THEN {viewcount} ELSE 0 END)"
+  },
+  {
+   "name": "percentage_2010_low_answercount",
+   "model": "posts",
+   "description": "Percentage of posts in 2010 with answer count <= 2",
+   "expression": "COUNT(CASE WHEN YEAR({creaiondate}) = 2010 AND {answercount} <= 2 THEN {id} END) * 1.0 / 12"
+  },
+  {
+   "name": "max_favoritecount_2015",
+   "model": "posts",
+   "description": "Maximum favorite count for posts in 2015",
+   "aggregation": "max",
+   "field": "favoritecount",
+   "filters": [
+    {
+     "field": "creaiondate",
+     "operator": "gte",
+     "value": "2015-01-01"
+    },
+    {
+     "field": "creaiondate",
+     "operator": "lt",
+     "value": "2016-01-01"
+    }
+   ]
+  },
+  {
+   "name": "percentage_2011_high_reputation",
+   "model": "users",
+   "description": "Percentage of users created in 2011 with reputation > 1000",
+   "expression": "COUNT(CASE WHEN YEAR({creationdate}) = 2011 AND {reputation} > 1000 THEN {id} END) * 100.0 / NULLIF(COUNT({id}), 0)"
+  },
+  {
+   "name": "percentage_zero_upvotes_score_5_10",
+   "model": "users",
+   "description": "Percentage of users with zero up votes among those with score between 5 and 10",
+   "expression": "COUNT(CASE WHEN {upvotes} = 0 AND {id} IN (SELECT owneruserid FROM posts WHERE score BETWEEN 5 AND 10) THEN {id} END) * 100.0 / NULLIF(COUNT(CASE WHEN {id} IN (SELECT owneruserid FROM posts WHERE score BETWEEN 5 AND 10) THEN {id} END), 0)"
+  },
+  {
+   "name": "max_reputation",
+   "model": "users",
+   "description": "Maximum reputation of users",
+   "aggregation": "max",
+   "field": "reputation"
+  },
+  {
+   "name": "ratio_votes_2010_2011",
+   "model": "votes",
+   "description": "Ratio of votes in 2010 to votes in 2011",
+   "expression": "COUNT(CASE WHEN YEAR({creationdate}) = 2010 THEN {id} END) * 1.0 / NULLIF(COUNT(CASE WHEN YEAR({creationdate}) = 2011 THEN {id} END), 0)"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "bounty_amount_50",
+   "model": "votes",
+   "description": "Bounty amount equals 50",
+   "type": "boolean",
+   "expression": "{bountyamount} = 50"
+  },
+  {
+   "name": "user_displayname",
+   "model": "users",
+   "description": "User display name",
+   "type": "string",
+   "expression": "{displayname}"
+  },
+  {
+   "name": "title_contains_variance",
+   "model": "posts",
+   "description": "Title includes 'variance'",
+   "type": "boolean",
+   "expression": "{title} LIKE '%variance%'"
+  },
+  {
+   "name": "student_badge",
+   "model": "badges",
+   "description": "Badge name is Student",
+   "type": "boolean",
+   "expression": "{name} = 'Student'"
+  },
+  {
+   "name": "badge_year_2010",
+   "model": "badges",
+   "description": "Badge awarded in year 2010",
+   "type": "boolean",
+   "expression": "YEAR({date}) = 2010"
+  },
+  {
+   "name": "badge_year_2011",
+   "model": "badges",
+   "description": "Badge awarded in year 2011",
+   "type": "boolean",
+   "expression": "YEAR({date}) = 2011"
+  },
+  {
+   "name": "r_tag",
+   "model": "posts",
+   "description": "Post has tag 'r'",
+   "type": "boolean",
+   "expression": "{tags} LIKE '%r%'"
+  },
+  {
+   "name": "score_over_5",
+   "model": "posts",
+   "description": "Score greater than 5",
+   "type": "boolean",
+   "expression": "{score} > 5"
+  },
+  {
+   "name": "elder_user",
+   "model": "users",
+   "description": "User age greater than 65",
+   "type": "boolean",
+   "expression": "{age} > 65"
+  },
+  {
+   "name": "user_23853",
+   "model": "votes",
+   "description": "User ID equals 23853",
+   "type": "boolean",
+   "expression": "{userid} = 23853"
+  },
+  {
+   "name": "creation_2013_07_12_09_08_18",
+   "model": "votes",
+   "description": "Creation date equals 2013-07-12 09:08:18",
+   "type": "boolean",
+   "expression": "{creationdate} = '2013-07-12 09:08:18.0'"
+  },
+  {
+   "name": "not_well_finished",
+   "model": "posts",
+   "description": "Post is not well-finished (closed date is null)",
+   "type": "boolean",
+   "expression": "{closeddate} IS NULL"
+  },
+  {
+   "name": "user_24_owner",
+   "model": "posts",
+   "description": "Owner user ID equals 24",
+   "type": "boolean",
+   "expression": "{owneruserid} = 24"
+  },
+  {
+   "name": "view_at_least_1000",
+   "model": "users",
+   "description": "Views greater than or equal to 1000",
+   "type": "boolean",
+   "expression": "{views} >= 1000"
+  },
+  {
+   "name": "user_id",
+   "model": "users",
+   "description": "User ID",
+   "type": "number",
+   "expression": "{id}"
+  },
+  {
+   "name": "more_than_10_posts",
+   "model": "posts",
+   "description": "User has more than 10 posts",
+   "type": "boolean",
+   "expression": "COUNT({owneruserid}) > 10"
+  },
+  {
+   "name": "post_by_slashnick",
+   "model": "posts",
+   "description": "Post by user slashnick",
+   "type": "boolean",
+   "expression": "{ownerdisplayname} = 'slashnick'"
+  },
+  {
+   "name": "views_100_150",
+   "model": "posts",
+   "description": "View count between 100 and 150",
+   "type": "boolean",
+   "expression": "{viewcount} BETWEEN 100 AND 150"
+  },
+  {
+   "name": "comment_highest_score",
+   "model": "comments",
+   "description": "Comment with the highest score",
+   "type": "boolean",
+   "expression": "{score} = (SELECT MAX(score) FROM comments)"
+  },
+  {
+   "name": "displayname_harlan",
+   "model": "users",
+   "description": "Display name is Harlan",
+   "type": "boolean",
+   "expression": "{displayname} = 'Harlan'"
+  },
+  {
+   "name": "displayname_jarrod_dixon",
+   "model": "users",
+   "description": "Display name is Jarrod Dixon",
+   "type": "boolean",
+   "expression": "{displayname} = 'Jarrod Dixon'"
+  },
+  {
+   "name": "account_created_2011",
+   "model": "users",
+   "description": "Account created in year 2011",
+   "type": "boolean",
+   "expression": "YEAR({creationdate}) = 2011"
+  },
+  {
+   "name": "last_accessed_after_2014_09_01",
+   "model": "users",
+   "description": "Last access date after 2014-09-01",
+   "type": "boolean",
+   "expression": "{lastaccessdate} > '2014-09-01'"
+  },
+  {
+   "name": "more_than_5_badges",
+   "model": "badges",
+   "description": "User has more than 5 badges",
+   "type": "boolean",
+   "expression": "COUNT({name}) > 5"
+  }
+ ]
+}

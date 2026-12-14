@@ -1,0 +1,61 @@
+{
+ "metrics": [],
+ "concepts": [
+  {
+   "name": "is_exclusively_virtual",
+   "model": "schools",
+   "description": "Exclusively virtual refers to Virtual = 'F'",
+   "type": "boolean",
+   "expression": "{virtual} = 'F'"
+  },
+  {
+   "name": "is_state_special_school_doc",
+   "model": "schools",
+   "description": "State Special Schools refers to DOC = 31",
+   "type": "boolean",
+   "expression": "{doc} = '31'"
+  },
+  {
+   "name": "is_state_special_school_edops",
+   "model": "schools",
+   "description": "State Special School means EdOpsCode = 'SSS'",
+   "type": "boolean",
+   "expression": "{edopscode} = 'SSS'"
+  },
+  {
+   "name": "is_k_12",
+   "model": "frpm",
+   "description": "Grades 1 through 12 means K-12",
+   "type": "boolean",
+   "expression": "{low_grade} = 'K' AND {high_grade} = '12'"
+  },
+  {
+   "name": "is_k_8",
+   "model": "frpm",
+   "description": "Kindergarten to 8th grade refers to K-8",
+   "type": "boolean",
+   "expression": "{low_grade} = 'K' AND {high_grade} = '8'"
+  },
+  {
+   "name": "offers_magnet_program",
+   "model": "schools",
+   "description": "'Offers a magnet program' means Magnet = 1",
+   "type": "boolean",
+   "expression": "{magnet} = 1"
+  },
+  {
+   "name": "is_multiple_provision_types",
+   "model": "frpm",
+   "description": "Multiple Provision Types refers to NSLP Provision Status = 'Multiple Provision Types'",
+   "type": "boolean",
+   "expression": "{nslp_provision_status} = 'Multiple Provision Types'"
+  },
+  {
+   "name": "sat_score_ge_1500",
+   "model": "satscores",
+   "description": "SAT Scores are greater or equal to 1500 refers to NumGE1500",
+   "type": "boolean",
+   "expression": "{numge1500} >= 1500"
+  }
+ ]
+}

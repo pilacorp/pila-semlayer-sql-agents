@@ -1,0 +1,1556 @@
+metrics:
+  badges.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: badges
+  badges.first_badge_date:
+    aggregation: min
+    description: Earliest badge date
+    field: date
+    model: badges
+  badges.id_avg:
+    aggregation: avg
+    field: id
+    model: badges
+  badges.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: badges
+  badges.id_max:
+    aggregation: max
+    field: id
+    model: badges
+  badges.id_min:
+    aggregation: min
+    field: id
+    model: badges
+  badges.id_sum:
+    aggregation: sum
+    field: id
+    model: badges
+  badges.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: badges
+  badges.total_count:
+    aggregation: count_distinct
+    description: Number of distinct badges.id (see field description)
+    field: id
+    model: badges
+    synonyms:
+    - số lượng badges
+    - tổng số badges
+    - bao nhiêu badges
+    - badges
+  badges.userid_avg:
+    aggregation: avg
+    field: userid
+    model: badges
+  badges.userid_count_distinct:
+    aggregation: count_distinct
+    field: userid
+    model: badges
+  badges.userid_max:
+    aggregation: max
+    field: userid
+    model: badges
+  badges.userid_min:
+    aggregation: min
+    field: userid
+    model: badges
+  badges.userid_sum:
+    aggregation: sum
+    field: userid
+    model: badges
+  comments.creationdate_count_distinct:
+    aggregation: count_distinct
+    field: creationdate
+    model: comments
+  comments.id_avg:
+    aggregation: avg
+    field: id
+    model: comments
+  comments.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: comments
+  comments.id_max:
+    aggregation: max
+    field: id
+    model: comments
+  comments.id_min:
+    aggregation: min
+    field: id
+    model: comments
+  comments.id_sum:
+    aggregation: sum
+    field: id
+    model: comments
+  comments.latest_comment_date:
+    aggregation: max
+    description: Most recent comment creation date
+    field: creationdate
+    model: comments
+  comments.postid_avg:
+    aggregation: avg
+    field: postid
+    model: comments
+  comments.postid_count_distinct:
+    aggregation: count_distinct
+    field: postid
+    model: comments
+  comments.postid_max:
+    aggregation: max
+    field: postid
+    model: comments
+  comments.postid_min:
+    aggregation: min
+    field: postid
+    model: comments
+  comments.postid_sum:
+    aggregation: sum
+    field: postid
+    model: comments
+  comments.score_avg:
+    aggregation: avg
+    field: score
+    model: comments
+  comments.score_count_distinct:
+    aggregation: count_distinct
+    field: score
+    model: comments
+  comments.score_max:
+    aggregation: max
+    field: score
+    model: comments
+  comments.score_min:
+    aggregation: min
+    field: score
+    model: comments
+  comments.score_sum:
+    aggregation: sum
+    field: score
+    model: comments
+  comments.text_count_distinct:
+    aggregation: count_distinct
+    field: text
+    model: comments
+  comments.total_count:
+    aggregation: count_distinct
+    description: Number of distinct comments.id (see field description)
+    field: id
+    model: comments
+    synonyms:
+    - số lượng comments
+    - tổng số comments
+    - bao nhiêu comments
+    - comments
+  comments.userdisplayname_count_distinct:
+    aggregation: count_distinct
+    field: userdisplayname
+    model: comments
+  comments.userid_avg:
+    aggregation: avg
+    field: userid
+    model: comments
+  comments.userid_count_distinct:
+    aggregation: count_distinct
+    field: userid
+    model: comments
+  comments.userid_max:
+    aggregation: max
+    field: userid
+    model: comments
+  comments.userid_min:
+    aggregation: min
+    field: userid
+    model: comments
+  comments.userid_sum:
+    aggregation: sum
+    field: userid
+    model: comments
+  posthistory.comment_count_distinct:
+    aggregation: count_distinct
+    field: comment
+    model: posthistory
+  posthistory.creationdate_count_distinct:
+    aggregation: count_distinct
+    field: creationdate
+    model: posthistory
+  posthistory.id_avg:
+    aggregation: avg
+    field: id
+    model: posthistory
+  posthistory.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: posthistory
+  posthistory.id_max:
+    aggregation: max
+    field: id
+    model: posthistory
+  posthistory.id_min:
+    aggregation: min
+    field: id
+    model: posthistory
+  posthistory.id_sum:
+    aggregation: sum
+    field: id
+    model: posthistory
+  posthistory.posthistorytypeid_avg:
+    aggregation: avg
+    field: posthistorytypeid
+    model: posthistory
+  posthistory.posthistorytypeid_count_distinct:
+    aggregation: count_distinct
+    field: posthistorytypeid
+    model: posthistory
+  posthistory.posthistorytypeid_max:
+    aggregation: max
+    field: posthistorytypeid
+    model: posthistory
+  posthistory.posthistorytypeid_min:
+    aggregation: min
+    field: posthistorytypeid
+    model: posthistory
+  posthistory.posthistorytypeid_sum:
+    aggregation: sum
+    field: posthistorytypeid
+    model: posthistory
+  posthistory.postid_avg:
+    aggregation: avg
+    field: postid
+    model: posthistory
+  posthistory.postid_count_distinct:
+    aggregation: count_distinct
+    field: postid
+    model: posthistory
+  posthistory.postid_max:
+    aggregation: max
+    field: postid
+    model: posthistory
+  posthistory.postid_min:
+    aggregation: min
+    field: postid
+    model: posthistory
+  posthistory.postid_sum:
+    aggregation: sum
+    field: postid
+    model: posthistory
+  posthistory.revisionguid_count_distinct:
+    aggregation: count_distinct
+    field: revisionguid
+    model: posthistory
+  posthistory.text_count_distinct:
+    aggregation: count_distinct
+    field: text
+    model: posthistory
+  posthistory.total_count:
+    aggregation: count_distinct
+    description: Number of distinct posthistory.id (see field description)
+    field: id
+    model: posthistory
+    synonyms:
+    - số lượng posthistory
+    - tổng số posthistory
+    - bao nhiêu posthistory
+    - posthistory
+  posthistory.userdisplayname_count_distinct:
+    aggregation: count_distinct
+    field: userdisplayname
+    model: posthistory
+  posthistory.userid_avg:
+    aggregation: avg
+    field: userid
+    model: posthistory
+  posthistory.userid_count_distinct:
+    aggregation: count_distinct
+    field: userid
+    model: posthistory
+  posthistory.userid_max:
+    aggregation: max
+    field: userid
+    model: posthistory
+  posthistory.userid_min:
+    aggregation: min
+    field: userid
+    model: posthistory
+  posthistory.userid_sum:
+    aggregation: sum
+    field: userid
+    model: posthistory
+  postlinks.creationdate_count_distinct:
+    aggregation: count_distinct
+    field: creationdate
+    model: postlinks
+  postlinks.id_avg:
+    aggregation: avg
+    field: id
+    model: postlinks
+  postlinks.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: postlinks
+  postlinks.id_max:
+    aggregation: max
+    field: id
+    model: postlinks
+  postlinks.id_min:
+    aggregation: min
+    field: id
+    model: postlinks
+  postlinks.id_sum:
+    aggregation: sum
+    field: id
+    model: postlinks
+  postlinks.linktypeid_avg:
+    aggregation: avg
+    field: linktypeid
+    model: postlinks
+  postlinks.linktypeid_count_distinct:
+    aggregation: count_distinct
+    field: linktypeid
+    model: postlinks
+  postlinks.linktypeid_max:
+    aggregation: max
+    field: linktypeid
+    model: postlinks
+  postlinks.linktypeid_min:
+    aggregation: min
+    field: linktypeid
+    model: postlinks
+  postlinks.linktypeid_sum:
+    aggregation: sum
+    field: linktypeid
+    model: postlinks
+  postlinks.postid_avg:
+    aggregation: avg
+    field: postid
+    model: postlinks
+  postlinks.postid_count_distinct:
+    aggregation: count_distinct
+    field: postid
+    model: postlinks
+  postlinks.postid_max:
+    aggregation: max
+    field: postid
+    model: postlinks
+  postlinks.postid_min:
+    aggregation: min
+    field: postid
+    model: postlinks
+  postlinks.postid_sum:
+    aggregation: sum
+    field: postid
+    model: postlinks
+  postlinks.relatedpostid_avg:
+    aggregation: avg
+    field: relatedpostid
+    model: postlinks
+  postlinks.relatedpostid_count_distinct:
+    aggregation: count_distinct
+    field: relatedpostid
+    model: postlinks
+  postlinks.relatedpostid_max:
+    aggregation: max
+    field: relatedpostid
+    model: postlinks
+  postlinks.relatedpostid_min:
+    aggregation: min
+    field: relatedpostid
+    model: postlinks
+  postlinks.relatedpostid_sum:
+    aggregation: sum
+    field: relatedpostid
+    model: postlinks
+  postlinks.total_count:
+    aggregation: count_distinct
+    description: Number of distinct postlinks.id (see field description)
+    field: id
+    model: postlinks
+    synonyms:
+    - số lượng postlinks
+    - tổng số postlinks
+    - bao nhiêu postlinks
+    - postlinks
+  posts.acceptedanswerid_avg:
+    aggregation: avg
+    field: acceptedanswerid
+    model: posts
+  posts.acceptedanswerid_count_distinct:
+    aggregation: count_distinct
+    field: acceptedanswerid
+    model: posts
+  posts.acceptedanswerid_max:
+    aggregation: max
+    field: acceptedanswerid
+    model: posts
+  posts.acceptedanswerid_min:
+    aggregation: min
+    field: acceptedanswerid
+    model: posts
+  posts.acceptedanswerid_sum:
+    aggregation: sum
+    field: acceptedanswerid
+    model: posts
+  posts.answercount_avg:
+    aggregation: avg
+    field: answercount
+    model: posts
+  posts.answercount_count_distinct:
+    aggregation: count_distinct
+    field: answercount
+    model: posts
+  posts.answercount_max:
+    aggregation: max
+    field: answercount
+    model: posts
+  posts.answercount_min:
+    aggregation: min
+    field: answercount
+    model: posts
+  posts.answercount_sum:
+    aggregation: sum
+    field: answercount
+    model: posts
+  posts.average_score:
+    aggregation: avg
+    description: Average score of posts
+    field: score
+    model: posts
+  posts.average_view_count:
+    aggregation: avg
+    description: Average view count of posts
+    field: viewcount
+    model: posts
+  posts.body_count_distinct:
+    aggregation: count_distinct
+    field: body
+    model: posts
+  posts.closeddate_count_distinct:
+    aggregation: count_distinct
+    field: closeddate
+    model: posts
+  posts.commentcount_avg:
+    aggregation: avg
+    field: commentcount
+    model: posts
+  posts.commentcount_count_distinct:
+    aggregation: count_distinct
+    field: commentcount
+    model: posts
+  posts.commentcount_max:
+    aggregation: max
+    field: commentcount
+    model: posts
+  posts.commentcount_min:
+    aggregation: min
+    field: commentcount
+    model: posts
+  posts.commentcount_sum:
+    aggregation: sum
+    field: commentcount
+    model: posts
+  posts.communityowneddate_count_distinct:
+    aggregation: count_distinct
+    field: communityowneddate
+    model: posts
+  posts.creaiondate_count_distinct:
+    aggregation: count_distinct
+    field: creaiondate
+    model: posts
+  posts.favoritecount_avg:
+    aggregation: avg
+    field: favoritecount
+    model: posts
+  posts.favoritecount_count_distinct:
+    aggregation: count_distinct
+    field: favoritecount
+    model: posts
+  posts.favoritecount_max:
+    aggregation: max
+    field: favoritecount
+    model: posts
+  posts.favoritecount_min:
+    aggregation: min
+    field: favoritecount
+    model: posts
+  posts.favoritecount_sum:
+    aggregation: sum
+    field: favoritecount
+    model: posts
+  posts.id_avg:
+    aggregation: avg
+    field: id
+    model: posts
+  posts.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: posts
+  posts.id_max:
+    aggregation: max
+    field: id
+    model: posts
+  posts.id_min:
+    aggregation: min
+    field: id
+    model: posts
+  posts.id_sum:
+    aggregation: sum
+    field: id
+    model: posts
+  posts.lasactivitydate_count_distinct:
+    aggregation: count_distinct
+    field: lasactivitydate
+    model: posts
+  posts.lasteditdate_count_distinct:
+    aggregation: count_distinct
+    field: lasteditdate
+    model: posts
+  posts.lasteditordisplayname_count_distinct:
+    aggregation: count_distinct
+    field: lasteditordisplayname
+    model: posts
+  posts.lasteditoruserid_avg:
+    aggregation: avg
+    field: lasteditoruserid
+    model: posts
+  posts.lasteditoruserid_count_distinct:
+    aggregation: count_distinct
+    field: lasteditoruserid
+    model: posts
+  posts.lasteditoruserid_max:
+    aggregation: max
+    field: lasteditoruserid
+    model: posts
+  posts.lasteditoruserid_min:
+    aggregation: min
+    field: lasteditoruserid
+    model: posts
+  posts.lasteditoruserid_sum:
+    aggregation: sum
+    field: lasteditoruserid
+    model: posts
+  posts.max_view_count:
+    aggregation: max
+    description: Maximum view count of posts
+    field: viewcount
+    model: posts
+  posts.ownerdisplayname_count_distinct:
+    aggregation: count_distinct
+    field: ownerdisplayname
+    model: posts
+  posts.owneruserid_avg:
+    aggregation: avg
+    field: owneruserid
+    model: posts
+  posts.owneruserid_count_distinct:
+    aggregation: count_distinct
+    field: owneruserid
+    model: posts
+  posts.owneruserid_max:
+    aggregation: max
+    field: owneruserid
+    model: posts
+  posts.owneruserid_min:
+    aggregation: min
+    field: owneruserid
+    model: posts
+  posts.owneruserid_sum:
+    aggregation: sum
+    field: owneruserid
+    model: posts
+  posts.parentid_avg:
+    aggregation: avg
+    field: parentid
+    model: posts
+  posts.parentid_count_distinct:
+    aggregation: count_distinct
+    field: parentid
+    model: posts
+  posts.parentid_max:
+    aggregation: max
+    field: parentid
+    model: posts
+  posts.parentid_min:
+    aggregation: min
+    field: parentid
+    model: posts
+  posts.parentid_sum:
+    aggregation: sum
+    field: parentid
+    model: posts
+  posts.posttypeid_avg:
+    aggregation: avg
+    field: posttypeid
+    model: posts
+  posts.posttypeid_count_distinct:
+    aggregation: count_distinct
+    field: posttypeid
+    model: posts
+  posts.posttypeid_max:
+    aggregation: max
+    field: posttypeid
+    model: posts
+  posts.posttypeid_min:
+    aggregation: min
+    field: posttypeid
+    model: posts
+  posts.posttypeid_sum:
+    aggregation: sum
+    field: posttypeid
+    model: posts
+  posts.score_avg:
+    aggregation: avg
+    field: score
+    model: posts
+  posts.score_count_distinct:
+    aggregation: count_distinct
+    field: score
+    model: posts
+  posts.score_max:
+    aggregation: max
+    field: score
+    model: posts
+  posts.score_min:
+    aggregation: min
+    field: score
+    model: posts
+  posts.score_sum:
+    aggregation: sum
+    field: score
+    model: posts
+  posts.tags_count_distinct:
+    aggregation: count_distinct
+    field: tags
+    model: posts
+  posts.title_count_distinct:
+    aggregation: count_distinct
+    field: title
+    model: posts
+  posts.total_count:
+    aggregation: count_distinct
+    description: Number of distinct posts.id (see field description)
+    field: id
+    model: posts
+    synonyms:
+    - số lượng posts
+    - tổng số posts
+    - bao nhiêu posts
+    - posts
+  posts.viewcount_avg:
+    aggregation: avg
+    field: viewcount
+    model: posts
+  posts.viewcount_count_distinct:
+    aggregation: count_distinct
+    field: viewcount
+    model: posts
+  posts.viewcount_max:
+    aggregation: max
+    field: viewcount
+    model: posts
+  posts.viewcount_min:
+    aggregation: min
+    field: viewcount
+    model: posts
+  posts.viewcount_sum:
+    aggregation: sum
+    field: viewcount
+    model: posts
+  tags.count_avg:
+    aggregation: avg
+    field: count
+    model: tags
+  tags.count_count_distinct:
+    aggregation: count_distinct
+    field: count
+    model: tags
+  tags.count_max:
+    aggregation: max
+    field: count
+    model: tags
+  tags.count_min:
+    aggregation: min
+    field: count
+    model: tags
+  tags.count_sum:
+    aggregation: sum
+    field: count
+    model: tags
+  tags.excerptpostid_avg:
+    aggregation: avg
+    field: excerptpostid
+    model: tags
+  tags.excerptpostid_count_distinct:
+    aggregation: count_distinct
+    field: excerptpostid
+    model: tags
+  tags.excerptpostid_max:
+    aggregation: max
+    field: excerptpostid
+    model: tags
+  tags.excerptpostid_min:
+    aggregation: min
+    field: excerptpostid
+    model: tags
+  tags.excerptpostid_sum:
+    aggregation: sum
+    field: excerptpostid
+    model: tags
+  tags.id_avg:
+    aggregation: avg
+    field: id
+    model: tags
+  tags.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: tags
+  tags.id_max:
+    aggregation: max
+    field: id
+    model: tags
+  tags.id_min:
+    aggregation: min
+    field: id
+    model: tags
+  tags.id_sum:
+    aggregation: sum
+    field: id
+    model: tags
+  tags.tagname_count_distinct:
+    aggregation: count_distinct
+    field: tagname
+    model: tags
+  tags.total_count:
+    aggregation: count_distinct
+    description: Number of distinct tags.id (see field description)
+    field: id
+    model: tags
+    synonyms:
+    - số lượng tags
+    - tổng số tags
+    - bao nhiêu tags
+    - tags
+  tags.wikipostid_avg:
+    aggregation: avg
+    field: wikipostid
+    model: tags
+  tags.wikipostid_count_distinct:
+    aggregation: count_distinct
+    field: wikipostid
+    model: tags
+  tags.wikipostid_max:
+    aggregation: max
+    field: wikipostid
+    model: tags
+  tags.wikipostid_min:
+    aggregation: min
+    field: wikipostid
+    model: tags
+  tags.wikipostid_sum:
+    aggregation: sum
+    field: wikipostid
+    model: tags
+  users.aboutme_count_distinct:
+    aggregation: count_distinct
+    field: aboutme
+    model: users
+  users.accountid_avg:
+    aggregation: avg
+    field: accountid
+    model: users
+  users.accountid_count_distinct:
+    aggregation: count_distinct
+    field: accountid
+    model: users
+  users.accountid_max:
+    aggregation: max
+    field: accountid
+    model: users
+  users.accountid_min:
+    aggregation: min
+    field: accountid
+    model: users
+  users.accountid_sum:
+    aggregation: sum
+    field: accountid
+    model: users
+  users.age_avg:
+    aggregation: avg
+    field: age
+    model: users
+  users.age_count_distinct:
+    aggregation: count_distinct
+    field: age
+    model: users
+  users.age_max:
+    aggregation: max
+    field: age
+    model: users
+  users.age_min:
+    aggregation: min
+    field: age
+    model: users
+  users.age_sum:
+    aggregation: sum
+    field: age
+    model: users
+  users.creationdate_count_distinct:
+    aggregation: count_distinct
+    field: creationdate
+    model: users
+  users.displayname_count_distinct:
+    aggregation: count_distinct
+    field: displayname
+    model: users
+  users.downvotes_avg:
+    aggregation: avg
+    field: downvotes
+    model: users
+  users.downvotes_count_distinct:
+    aggregation: count_distinct
+    field: downvotes
+    model: users
+  users.downvotes_max:
+    aggregation: max
+    field: downvotes
+    model: users
+  users.downvotes_min:
+    aggregation: min
+    field: downvotes
+    model: users
+  users.downvotes_sum:
+    aggregation: sum
+    field: downvotes
+    model: users
+  users.id_avg:
+    aggregation: avg
+    field: id
+    model: users
+  users.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: users
+  users.id_max:
+    aggregation: max
+    field: id
+    model: users
+  users.id_min:
+    aggregation: min
+    field: id
+    model: users
+  users.id_sum:
+    aggregation: sum
+    field: id
+    model: users
+  users.lastaccessdate_count_distinct:
+    aggregation: count_distinct
+    field: lastaccessdate
+    model: users
+  users.location_count_distinct:
+    aggregation: count_distinct
+    field: location
+    model: users
+  users.profileimageurl_count_distinct:
+    aggregation: count_distinct
+    field: profileimageurl
+    model: users
+  users.reputation_avg:
+    aggregation: avg
+    field: reputation
+    model: users
+  users.reputation_count_distinct:
+    aggregation: count_distinct
+    field: reputation
+    model: users
+  users.reputation_max:
+    aggregation: max
+    field: reputation
+    model: users
+  users.reputation_min:
+    aggregation: min
+    field: reputation
+    model: users
+  users.reputation_sum:
+    aggregation: sum
+    field: reputation
+    model: users
+  users.total_count:
+    aggregation: count_distinct
+    description: Number of distinct users.id (see field description)
+    field: id
+    model: users
+    synonyms:
+    - số lượng users
+    - tổng số users
+    - bao nhiêu users
+    - users
+  users.upvotes_avg:
+    aggregation: avg
+    field: upvotes
+    model: users
+  users.upvotes_count_distinct:
+    aggregation: count_distinct
+    field: upvotes
+    model: users
+  users.upvotes_max:
+    aggregation: max
+    field: upvotes
+    model: users
+  users.upvotes_min:
+    aggregation: min
+    field: upvotes
+    model: users
+  users.upvotes_sum:
+    aggregation: sum
+    field: upvotes
+    model: users
+  users.views_avg:
+    aggregation: avg
+    field: views
+    model: users
+  users.views_count_distinct:
+    aggregation: count_distinct
+    field: views
+    model: users
+  users.views_max:
+    aggregation: max
+    field: views
+    model: users
+  users.views_min:
+    aggregation: min
+    field: views
+    model: users
+  users.views_sum:
+    aggregation: sum
+    field: views
+    model: users
+  users.websiteurl_count_distinct:
+    aggregation: count_distinct
+    field: websiteurl
+    model: users
+  votes.bountyamount_avg:
+    aggregation: avg
+    field: bountyamount
+    model: votes
+  votes.bountyamount_count_distinct:
+    aggregation: count_distinct
+    field: bountyamount
+    model: votes
+  votes.bountyamount_max:
+    aggregation: max
+    field: bountyamount
+    model: votes
+  votes.bountyamount_min:
+    aggregation: min
+    field: bountyamount
+    model: votes
+  votes.bountyamount_sum:
+    aggregation: sum
+    field: bountyamount
+    model: votes
+  votes.creationdate_count_distinct:
+    aggregation: count_distinct
+    field: creationdate
+    model: votes
+  votes.first_vote_date:
+    aggregation: min
+    description: Earliest vote creation date
+    field: creationdate
+    model: votes
+  votes.id_avg:
+    aggregation: avg
+    field: id
+    model: votes
+  votes.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: votes
+  votes.id_max:
+    aggregation: max
+    field: id
+    model: votes
+  votes.id_min:
+    aggregation: min
+    field: id
+    model: votes
+  votes.id_sum:
+    aggregation: sum
+    field: id
+    model: votes
+  votes.postid_avg:
+    aggregation: avg
+    field: postid
+    model: votes
+  votes.postid_count_distinct:
+    aggregation: count_distinct
+    field: postid
+    model: votes
+  votes.postid_max:
+    aggregation: max
+    field: postid
+    model: votes
+  votes.postid_min:
+    aggregation: min
+    field: postid
+    model: votes
+  votes.postid_sum:
+    aggregation: sum
+    field: postid
+    model: votes
+  votes.total_count:
+    aggregation: count_distinct
+    description: Number of distinct votes.id (see field description)
+    field: id
+    model: votes
+    synonyms:
+    - số lượng votes
+    - tổng số votes
+    - bao nhiêu votes
+    - votes
+  votes.userid_avg:
+    aggregation: avg
+    field: userid
+    model: votes
+  votes.userid_count_distinct:
+    aggregation: count_distinct
+    field: userid
+    model: votes
+  votes.userid_max:
+    aggregation: max
+    field: userid
+    model: votes
+  votes.userid_min:
+    aggregation: min
+    field: userid
+    model: votes
+  votes.userid_sum:
+    aggregation: sum
+    field: userid
+    model: votes
+  votes.votetypeid_avg:
+    aggregation: avg
+    field: votetypeid
+    model: votes
+  votes.votetypeid_count_distinct:
+    aggregation: count_distinct
+    field: votetypeid
+    model: votes
+  votes.votetypeid_max:
+    aggregation: max
+    field: votetypeid
+    model: votes
+  votes.votetypeid_min:
+    aggregation: min
+    field: votetypeid
+    model: votes
+  votes.votetypeid_sum:
+    aggregation: sum
+    field: votetypeid
+    model: votes
+models:
+  badges:
+    fields:
+      date:
+        column: date
+        description: the date that the user obtained the badge
+        type: string
+      id:
+        column: id
+        description: the badge id
+        type: integer
+      name:
+        column: name
+        description: the badge name the user obtained
+        type: string
+      userid:
+        column: userid
+        description: the unique id of the user
+        display_name: User Id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: badges
+  comments:
+    fields:
+      creationdate:
+        column: creationdate
+        description: the creation date of the comment
+        display_name: Creation Date
+        type: string
+      id:
+        column: id
+        description: the comment Id
+        type: integer
+      postid:
+        column: postid
+        description: the unique id of the post
+        display_name: Post Id
+        type: integer
+      score:
+        column: score
+        description: 'rating score. Values: commonsense evidence:
+
+          The score is from 0 to 100. The score more than 60 refers that the comment
+          is a positive comment. The score less than 60 refers that the comment is
+          a negative comment'
+        type: integer
+      text:
+        column: text
+        description: the detailed content of the comment
+        type: string
+      userdisplayname:
+        column: userdisplayname
+        description: user's display name
+        display_name: User Display Name
+        type: string
+      userid:
+        column: userid
+        description: the id of the user who post the comment
+        display_name: User Id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: comments
+  posthistory:
+    fields:
+      comment:
+        column: comment
+        description: comments of the post
+        type: string
+      creationdate:
+        column: creationdate
+        description: the creation date of the post
+        display_name: Creation Date
+        type: string
+      id:
+        column: id
+        description: the post history id
+        type: integer
+      posthistorytypeid:
+        column: posthistorytypeid
+        description: the id of the post history type
+        display_name: Post History Type Id
+        type: integer
+      postid:
+        column: postid
+        description: the unique id of the post
+        display_name: Post Id
+        type: integer
+      revisionguid:
+        column: revisionguid
+        description: the revision globally unique id of the post
+        display_name: Revision GUID
+        type: string
+      text:
+        column: text
+        description: the detailed content of the post
+        type: string
+      userdisplayname:
+        column: userdisplayname
+        description: user's display name
+        display_name: User Display Name
+        type: string
+      userid:
+        column: userid
+        description: the user who post the post
+        display_name: User Id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: posthistory
+  postlinks:
+    fields:
+      creationdate:
+        column: creationdate
+        description: the creation date of the post link
+        display_name: Creation Date
+        type: string
+      id:
+        column: id
+        description: the post link id
+        type: integer
+      linktypeid:
+        column: linktypeid
+        description: the id of the link type
+        display_name: Link Type Id
+        type: integer
+      postid:
+        column: postid
+        description: the post id
+        display_name: Post Id
+        type: integer
+      relatedpostid:
+        column: relatedpostid
+        description: the id of the related post
+        display_name: Related Post Id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: postlinks
+  posts:
+    fields:
+      acceptedanswerid:
+        column: acceptedanswerid
+        description: the accepted answer id of the post
+        display_name: Accepted Answer Id
+        type: integer
+      answercount:
+        column: answercount
+        description: the total number of answers of the post
+        display_name: Answer Count
+        type: integer
+      body:
+        column: body
+        description: the body of the post
+        type: string
+      closeddate:
+        column: closeddate
+        description: 'the closed date of the post. Values: commonsense evidence:
+
+          if ClosedDate is null or empty, it means this post is not well-finished
+
+          if CloseDate is not null or empty, it means this post has well-finished'
+        display_name: Closed Date
+        type: string
+      commentcount:
+        column: commentcount
+        description: the total number of comments of the post
+        display_name: Comment Count
+        type: integer
+      communityowneddate:
+        column: communityowneddate
+        description: the community owned date
+        display_name: Community Owned Date
+        type: string
+      creaiondate:
+        column: creaiondate
+        description: the creation date of the post
+        display_name: Creation Date
+        type: string
+      favoritecount:
+        column: favoritecount
+        description: 'the total number of favorites of the post. Values: commonsense
+          evidence:
+
+          more favorite count refers to more valuable posts'
+        display_name: Favorite Count
+        type: integer
+      id:
+        column: id
+        description: the post id
+        type: integer
+      lasactivitydate:
+        column: lasactivitydate
+        description: the last activity date
+        display_name: Last Activity Date
+        type: string
+      lasteditdate:
+        column: lasteditdate
+        description: the last edit date
+        display_name: Last Edit Date
+        type: string
+      lasteditordisplayname:
+        column: lasteditordisplayname
+        description: the display name of the last editor
+        display_name: Last Editor Display Name
+        type: string
+      lasteditoruserid:
+        column: lasteditoruserid
+        description: the id of the last editor
+        display_name: Last Editor User Id
+        type: integer
+      ownerdisplayname:
+        column: ownerdisplayname
+        description: the display name of the post owner
+        display_name: Owner Display Name
+        type: string
+      owneruserid:
+        column: owneruserid
+        description: the id of the owner user
+        display_name: Owner User Id
+        type: integer
+      parentid:
+        column: parentid
+        description: 'the id of the parent post. Values: commonsense evidence:
+
+          If the parent id is null, the post is the root post. Otherwise, the post
+          is the child post of other post'
+        type: integer
+      posttypeid:
+        column: posttypeid
+        description: the id of the post type
+        display_name: Post Type Id
+        type: integer
+      score:
+        column: score
+        description: the score of the post
+        type: integer
+      tags:
+        column: tags
+        description: the tag of the post
+        type: string
+      title:
+        column: title
+        description: the title of the post
+        type: string
+      viewcount:
+        column: viewcount
+        description: 'the view count of the post. Values: commonsense evidence:
+
+          Higher view count means the post has higher popularity'
+        display_name: View Count
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: posts
+  tags:
+    fields:
+      count:
+        column: count
+        description: 'the count of posts that contain this tag. Values: more counts
+          --> this tag is more popular'
+        type: integer
+      excerptpostid:
+        column: excerptpostid
+        description: the excerpt post id of the tag
+        display_name: Excerpt Post Id
+        type: integer
+      id:
+        column: id
+        description: the tag id
+        type: integer
+      tagname:
+        column: tagname
+        description: the name of the tag
+        display_name: Tag Name
+        type: string
+      wikipostid:
+        column: wikipostid
+        description: the wiki post id of the tag
+        display_name: Wiki Post Id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: tags
+  users:
+    fields:
+      aboutme:
+        column: aboutme
+        description: the self introduction of the user
+        display_name: About Me
+        type: string
+      accountid:
+        column: accountid
+        description: the unique id of the account
+        display_name: Account Id
+        type: integer
+      age:
+        column: age
+        description: "user's age. Values: \x95 teenager: 13-18\n\x95 adult: 19-65\n\
+          \x95 elder: > 65"
+        type: integer
+      creationdate:
+        column: creationdate
+        description: the creation date of the user account
+        display_name: Creation Date
+        type: string
+      displayname:
+        column: displayname
+        description: the user's display name
+        display_name: Display Name
+        type: string
+      downvotes:
+        column: downvotes
+        description: the number of downvotes
+        type: integer
+      id:
+        column: id
+        description: the user id
+        type: integer
+      lastaccessdate:
+        column: lastaccessdate
+        description: the last access date of the user account
+        display_name: Last Access Date
+        type: string
+      location:
+        column: location
+        description: user's location
+        type: string
+      profileimageurl:
+        column: profileimageurl
+        description: the profile image url
+        display_name: Profile Image Url
+        type: string
+      reputation:
+        column: reputation
+        description: 'the user''s reputation. Values: commonsense evidence:
+
+          The user with higher reputation has more influence'
+        type: integer
+      upvotes:
+        column: upvotes
+        description: the number of upvotes
+        type: integer
+      views:
+        column: views
+        description: the number of views
+        type: integer
+      websiteurl:
+        column: websiteurl
+        description: the website url of the user account
+        display_name: Website Url
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: users
+  votes:
+    fields:
+      bountyamount:
+        column: bountyamount
+        description: the amount of bounty
+        display_name: Bounty Amount
+        type: integer
+      creationdate:
+        column: creationdate
+        description: the creation date of the vote
+        display_name: Creation Date
+        type: string
+      id:
+        column: id
+        description: the vote id
+        type: integer
+      postid:
+        column: postid
+        description: the id of the post that is voted
+        display_name: Post Id
+        type: integer
+      userid:
+        column: userid
+        description: the id of the voter
+        display_name: User Id
+        type: integer
+      votetypeid:
+        column: votetypeid
+        description: the id of the vote type
+        display_name: Vote Type Id
+        type: integer
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: votes
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - userid
+  from_model: badges
+  name: badges_userid_to_users_id
+  to_fields:
+  - id
+  to_model: users
+- cardinality: many_to_one
+  from_fields:
+  - postid
+  from_model: comments
+  name: comments_postid_to_posts_id
+  to_fields:
+  - id
+  to_model: posts
+- cardinality: many_to_one
+  from_fields:
+  - userid
+  from_model: comments
+  name: comments_userid_to_users_id
+  to_fields:
+  - id
+  to_model: users
+- cardinality: many_to_one
+  from_fields:
+  - postid
+  from_model: posthistory
+  name: posthistory_postid_to_posts_id
+  to_fields:
+  - id
+  to_model: posts
+- cardinality: many_to_one
+  from_fields:
+  - userid
+  from_model: posthistory
+  name: posthistory_userid_to_users_id
+  to_fields:
+  - id
+  to_model: users
+- cardinality: many_to_one
+  from_fields:
+  - postid
+  from_model: postlinks
+  name: postlinks_postid_to_posts_id
+  to_fields:
+  - id
+  to_model: posts
+- cardinality: many_to_one
+  from_fields:
+  - relatedpostid
+  from_model: postlinks
+  name: postlinks_relatedpostid_to_posts_id
+  to_fields:
+  - id
+  to_model: posts
+- cardinality: many_to_one
+  from_fields:
+  - lasteditoruserid
+  from_model: posts
+  name: posts_lasteditoruserid_to_users_id
+  to_fields:
+  - id
+  to_model: users
+- cardinality: many_to_one
+  from_fields:
+  - owneruserid
+  from_model: posts
+  name: posts_owneruserid_to_users_id
+  to_fields:
+  - id
+  to_model: users
+- cardinality: many_to_one
+  from_fields:
+  - excerptpostid
+  from_model: tags
+  name: tags_excerptpostid_to_posts_id
+  to_fields:
+  - id
+  to_model: posts
+- cardinality: many_to_one
+  from_fields:
+  - postid
+  from_model: votes
+  name: votes_postid_to_posts_id
+  to_fields:
+  - id
+  to_model: posts
+- cardinality: many_to_one
+  from_fields:
+  - userid
+  from_model: votes
+  name: votes_userid_to_users_id
+  to_fields:
+  - id
+  to_model: users
+schema_version: 1
+views: {}

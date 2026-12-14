@@ -1,0 +1,251 @@
+{
+ "metrics": [
+  {
+   "name": "highest_converted_mana_cost",
+   "model": "cards",
+   "description": "The maximum converted mana cost among cards.",
+   "aggregation": "max",
+   "field": "convertedmanacost"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "incredibly_powerful_foils",
+   "model": "cards",
+   "description": "Cards that have both a Card Kingdom foil ID and a Card Kingdom ID.",
+   "type": "boolean",
+   "expression": "{cardkingdomfoilid} IS NOT NULL AND {cardkingdomid} IS NOT NULL"
+  },
+  {
+   "name": "missing_or_degraded_properties",
+   "model": "cards",
+   "description": "Cards flagged with a content warning.",
+   "type": "boolean",
+   "expression": "{hascontentwarning} = 1"
+  },
+  {
+   "name": "infinite_power",
+   "model": "cards",
+   "description": "Cards with power equal to an asterisk.",
+   "type": "boolean",
+   "expression": "{power} = '*'"
+  },
+  {
+   "name": "subtype_other_than_angel",
+   "model": "cards",
+   "description": "Cards whose subtypes are not exactly 'Angel'.",
+   "type": "boolean",
+   "expression": "{subtypes} != 'Angel'"
+  },
+  {
+   "name": "duel_deck_a",
+   "model": "cards",
+   "description": "Cards that belong to duel deck 'a'.",
+   "type": "boolean",
+   "expression": "{dueldeck} = 'a'"
+  },
+  {
+   "name": "banned_card",
+   "model": "legalities",
+   "description": "Cards with a banned status in a format.",
+   "type": "boolean",
+   "expression": "{status} = 'Banned'"
+  },
+  {
+   "name": "white_border",
+   "model": "cards",
+   "description": "Cards with a white border color.",
+   "type": "boolean",
+   "expression": "{bordercolor} = 'white'"
+  },
+  {
+   "name": "available_in_paper_and_mtgo",
+   "model": "cards",
+   "description": "Cards available in both paper and MTGO.",
+   "type": "boolean",
+   "expression": "{availability} = 'mtgo,paper'"
+  },
+  {
+   "name": "frame_version_2003",
+   "model": "cards",
+   "description": "Cards with frame version 2003.",
+   "type": "boolean",
+   "expression": "{frameversion} = '2003'"
+  },
+  {
+   "name": "black_border",
+   "model": "cards",
+   "description": "Cards with a black border color.",
+   "type": "boolean",
+   "expression": "{bordercolor} = 'black'"
+  },
+  {
+   "name": "commander_block",
+   "model": "sets",
+   "description": "Sets in the Commander block.",
+   "type": "boolean",
+   "expression": "{block} = 'Commander'"
+  },
+  {
+   "name": "portuguese_brazil",
+   "model": "foreign_data",
+   "description": "Foreign data in Portuguese (Brazil).",
+   "type": "boolean",
+   "expression": "{language} = 'Portuguese (Brasil)'"
+  },
+  {
+   "name": "german_language",
+   "model": "foreign_data",
+   "description": "Foreign data in German.",
+   "type": "boolean",
+   "expression": "{language} = 'German'"
+  },
+  {
+   "name": "has_subtypes_and_supertypes",
+   "model": "cards",
+   "description": "Cards that have both subtypes and supertypes.",
+   "type": "boolean",
+   "expression": "{subtypes} IS NOT NULL AND {supertypes} IS NOT NULL"
+  },
+  {
+   "name": "premodern_format",
+   "model": "legalities",
+   "description": "Cards legal in the premodern format.",
+   "type": "boolean",
+   "expression": "{format} = 'premodern'"
+  },
+  {
+   "name": "no_multiple_faces",
+   "model": "cards",
+   "description": "Cards that do not have a side (i.e., not part of a multi-faced card).",
+   "type": "boolean",
+   "expression": "{side} IS NULL"
+  },
+  {
+   "name": "base_set_size_180",
+   "model": "sets",
+   "description": "Sets with a base set size of 180.",
+   "type": "boolean",
+   "expression": "{basesetsize} = 180"
+  },
+  {
+   "name": "multiverse_number_149934",
+   "model": "cards",
+   "description": "Cards with multiverse ID 149934.",
+   "type": "boolean",
+   "expression": "{multiverseid} = '149934'"
+  },
+  {
+   "name": "known_as_archenemy",
+   "model": "sets",
+   "description": "Sets known as Archenemy by their MCM name.",
+   "type": "boolean",
+   "expression": "{mcmname} = 'Archenemy'"
+  },
+  {
+   "name": "code_arc",
+   "model": "cards",
+   "description": "Cards with set code 'ARC'.",
+   "type": "boolean",
+   "expression": "{setcode} = 'ARC'"
+  },
+  {
+   "name": "serra_angel",
+   "model": "cards",
+   "description": "Cards named 'Serra Angel'.",
+   "type": "boolean",
+   "expression": "{name} = 'Serra Angel'"
+  },
+  {
+   "name": "shrine_keeper",
+   "model": "cards",
+   "description": "Cards named 'Shrine Keeper'.",
+   "type": "boolean",
+   "expression": "{name} = 'Shrine Keeper'"
+  },
+  {
+   "name": "hauptset_zehnte_edition",
+   "model": "set_translations",
+   "description": "Set translations with the translation 'Hauptset Zehnte Edition'.",
+   "type": "boolean",
+   "expression": "{translation} = 'Hauptset Zehnte Edition'"
+  },
+  {
+   "name": "designed_by_adam",
+   "model": "cards",
+   "description": "Cards designed by Adam Rex.",
+   "type": "boolean",
+   "expression": "{artist} = 'Adam Rex'"
+  },
+  {
+   "name": "eighth_edition",
+   "model": "sets",
+   "description": "Sets named 'Eighth Edition'.",
+   "type": "boolean",
+   "expression": "{name} = 'Eighth Edition'"
+  },
+  {
+   "name": "simplified_chinese",
+   "model": "foreign_data",
+   "description": "Foreign data in Simplified Chinese.",
+   "type": "boolean",
+   "expression": "{language} = 'Chinese Simplified'"
+  },
+  {
+   "name": "ice_age_block",
+   "model": "sets",
+   "description": "Sets in the Ice Age block.",
+   "type": "boolean",
+   "expression": "{block} = 'Ice Age'"
+  },
+  {
+   "name": "italian_translation",
+   "model": "set_translations",
+   "description": "Set translations in Italian.",
+   "type": "boolean",
+   "expression": "{language} = 'Italian'"
+  },
+  {
+   "name": "has_translation",
+   "model": "set_translations",
+   "description": "Set translations that have a translation value.",
+   "type": "boolean",
+   "expression": "{translation} IS NOT NULL"
+  },
+  {
+   "name": "base_set_size_under_100",
+   "model": "sets",
+   "description": "Sets with a base set size less than 100.",
+   "type": "boolean",
+   "expression": "{basesetsize} < 100"
+  },
+  {
+   "name": "italian_language",
+   "model": "foreign_data",
+   "description": "Foreign data in Italian.",
+   "type": "boolean",
+   "expression": "{language} = 'Italian'"
+  },
+  {
+   "name": "ancestors_chosen",
+   "model": "cards",
+   "description": "Cards named 'Ancestor''s Chosen'.",
+   "type": "boolean",
+   "expression": "{name} = 'Ancestor''s Chosen'"
+  },
+  {
+   "name": "coldsnap_set",
+   "model": "sets",
+   "description": "Sets named 'Coldsnap'.",
+   "type": "boolean",
+   "expression": "{name} = 'Coldsnap'"
+  },
+  {
+   "name": "ranked_1st_on_edhrec",
+   "model": "cards",
+   "description": "Cards with an EDHRec rank of 1.",
+   "type": "boolean",
+   "expression": "{edhrecrank} = 1"
+  }
+ ]
+}

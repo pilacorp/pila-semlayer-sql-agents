@@ -1,0 +1,26 @@
+{
+ "metrics": [],
+ "concepts": [
+  {
+   "name": "is_triple_bond",
+   "model": "bond",
+   "description": "Indicates whether the bond type is a triple bond.",
+   "type": "boolean",
+   "expression": "{bond_type} = '#'"
+  },
+  {
+   "name": "is_phosphorus",
+   "model": "atom",
+   "description": "Indicates whether the element is phosphorus.",
+   "type": "boolean",
+   "expression": "{element} = 'p'"
+  },
+  {
+   "name": "is_bromine",
+   "model": "atom",
+   "description": "Indicates whether the element is bromine.",
+   "type": "boolean",
+   "expression": "{element} = 'br'"
+  }
+ ]
+}

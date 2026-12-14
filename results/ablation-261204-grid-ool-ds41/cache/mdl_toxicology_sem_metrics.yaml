@@ -1,0 +1,195 @@
+metrics:
+  atom.atom_id_count_distinct:
+    aggregation: count_distinct
+    field: atom_id
+    model: atom
+  atom.average_oxygen_indicator:
+    aggregation: count
+    description: Average indicator of oxygen atoms (AVG of element = 'o').
+    expression: AVG(CASE WHEN {element} = 'o' THEN 1 ELSE 0 END)
+    model: atom
+  atom.carbon_percentage:
+    aggregation: count
+    description: Percentage of carbon atoms among all atoms.
+    expression: SUM(CASE WHEN {element} = 'c' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({atom_id}),
+      0)
+    model: atom
+  atom.element_count_distinct:
+    aggregation: count_distinct
+    field: element
+    model: atom
+  atom.molecule_id_count_distinct:
+    aggregation: count_distinct
+    field: molecule_id
+    model: atom
+  atom.total_count:
+    aggregation: count_distinct
+    field: atom_id
+    model: atom
+    synonyms:
+    - số lượng atom
+    - tổng số atom
+    - bao nhiêu atom
+    - atom
+  bond.bond_id_count_distinct:
+    aggregation: count_distinct
+    field: bond_id
+    model: bond
+  bond.bond_type_count_distinct:
+    aggregation: count_distinct
+    field: bond_type
+    model: bond
+  bond.molecule_id_count_distinct:
+    aggregation: count_distinct
+    field: molecule_id
+    model: bond
+  bond.total_count:
+    aggregation: count_distinct
+    field: bond_id
+    model: bond
+    synonyms:
+    - số lượng bond
+    - tổng số bond
+    - bao nhiêu bond
+    - bond
+  connected.atom_id2_count_distinct:
+    aggregation: count_distinct
+    field: atom_id2
+    model: connected
+  connected.atom_id_count_distinct:
+    aggregation: count_distinct
+    field: atom_id
+    model: connected
+  connected.bond_id_count_distinct:
+    aggregation: count_distinct
+    field: bond_id
+    model: connected
+  molecule.carcinogenic_molecule_percentage:
+    aggregation: count
+    description: Percentage of carcinogenic molecules (label = '+') among all molecules.
+    expression: SUM(CASE WHEN {label} = '+' THEN 1 ELSE 0 END) * 1.0 / NULLIF(COUNT({molecule_id}),
+      0)
+    model: molecule
+  molecule.label_count_distinct:
+    aggregation: count_distinct
+    field: label
+    model: molecule
+  molecule.molecule_id_count_distinct:
+    aggregation: count_distinct
+    field: molecule_id
+    model: molecule
+  molecule.total_count:
+    aggregation: count_distinct
+    field: molecule_id
+    model: molecule
+    synonyms:
+    - số lượng molecule
+    - tổng số molecule
+    - bao nhiêu molecule
+    - molecule
+models:
+  atom:
+    fields:
+      atom_id:
+        column: atom_id
+        type: string
+      element:
+        column: element
+        type: string
+      molecule_id:
+        column: molecule_id
+        type: string
+    primary_key:
+    - atom_id
+    source:
+      schema: public
+      table: atom
+  bond:
+    fields:
+      bond_id:
+        column: bond_id
+        type: string
+      bond_type:
+        column: bond_type
+        type: string
+      molecule_id:
+        column: molecule_id
+        type: string
+    primary_key:
+    - bond_id
+    source:
+      schema: public
+      table: bond
+  connected:
+    fields:
+      atom_id:
+        column: atom_id
+        type: string
+      atom_id2:
+        column: atom_id2
+        type: string
+      bond_id:
+        column: bond_id
+        type: string
+    primary_key:
+    - atom_id
+    - atom_id2
+    source:
+      schema: public
+      table: connected
+  molecule:
+    fields:
+      label:
+        column: label
+        type: string
+      molecule_id:
+        column: molecule_id
+        type: string
+    primary_key:
+    - molecule_id
+    source:
+      schema: public
+      table: molecule
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - molecule_id
+  from_model: atom
+  name: atom_molecule_id_to_molecule_molecule_id
+  to_fields:
+  - molecule_id
+  to_model: molecule
+- cardinality: many_to_one
+  from_fields:
+  - molecule_id
+  from_model: bond
+  name: bond_molecule_id_to_molecule_molecule_id
+  to_fields:
+  - molecule_id
+  to_model: molecule
+- cardinality: many_to_one
+  from_fields:
+  - atom_id
+  from_model: connected
+  name: connected_atom_id_to_atom_atom_id
+  to_fields:
+  - atom_id
+  to_model: atom
+- cardinality: many_to_one
+  from_fields:
+  - atom_id2
+  from_model: connected
+  name: connected_atom_id2_to_atom_atom_id
+  to_fields:
+  - atom_id
+  to_model: atom
+- cardinality: many_to_one
+  from_fields:
+  - bond_id
+  from_model: connected
+  name: connected_bond_id_to_bond_bond_id
+  to_fields:
+  - bond_id
+  to_model: bond
+schema_version: 1
+views: {}

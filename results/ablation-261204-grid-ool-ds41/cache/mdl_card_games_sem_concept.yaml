@@ -1,0 +1,1750 @@
+metrics:
+  cards.artist_count_distinct:
+    aggregation: count_distinct
+    field: artist
+    model: cards
+  cards.asciiname_count_distinct:
+    aggregation: count_distinct
+    field: asciiname
+    model: cards
+  cards.availability_count_distinct:
+    aggregation: count_distinct
+    field: availability
+    model: cards
+  cards.bordercolor_count_distinct:
+    aggregation: count_distinct
+    field: bordercolor
+    model: cards
+  cards.cardkingdomfoilid_count_distinct:
+    aggregation: count_distinct
+    field: cardkingdomfoilid
+    model: cards
+  cards.cardkingdomid_count_distinct:
+    aggregation: count_distinct
+    field: cardkingdomid
+    model: cards
+  cards.coloridentity_count_distinct:
+    aggregation: count_distinct
+    field: coloridentity
+    model: cards
+  cards.colorindicator_count_distinct:
+    aggregation: count_distinct
+    field: colorindicator
+    model: cards
+  cards.colors_count_distinct:
+    aggregation: count_distinct
+    field: colors
+    model: cards
+  cards.convertedmanacost_avg:
+    aggregation: avg
+    field: convertedmanacost
+    model: cards
+  cards.convertedmanacost_count_distinct:
+    aggregation: count_distinct
+    field: convertedmanacost
+    model: cards
+  cards.convertedmanacost_max:
+    aggregation: max
+    field: convertedmanacost
+    model: cards
+  cards.convertedmanacost_min:
+    aggregation: min
+    field: convertedmanacost
+    model: cards
+  cards.convertedmanacost_sum:
+    aggregation: sum
+    field: convertedmanacost
+    model: cards
+  cards.dueldeck_count_distinct:
+    aggregation: count_distinct
+    field: dueldeck
+    model: cards
+  cards.edhrecrank_avg:
+    aggregation: avg
+    field: edhrecrank
+    model: cards
+  cards.edhrecrank_count_distinct:
+    aggregation: count_distinct
+    field: edhrecrank
+    model: cards
+  cards.edhrecrank_max:
+    aggregation: max
+    field: edhrecrank
+    model: cards
+  cards.edhrecrank_min:
+    aggregation: min
+    field: edhrecrank
+    model: cards
+  cards.edhrecrank_sum:
+    aggregation: sum
+    field: edhrecrank
+    model: cards
+  cards.faceconvertedmanacost_avg:
+    aggregation: avg
+    field: faceconvertedmanacost
+    model: cards
+  cards.faceconvertedmanacost_count_distinct:
+    aggregation: count_distinct
+    field: faceconvertedmanacost
+    model: cards
+  cards.faceconvertedmanacost_max:
+    aggregation: max
+    field: faceconvertedmanacost
+    model: cards
+  cards.faceconvertedmanacost_min:
+    aggregation: min
+    field: faceconvertedmanacost
+    model: cards
+  cards.faceconvertedmanacost_sum:
+    aggregation: sum
+    field: faceconvertedmanacost
+    model: cards
+  cards.facename_count_distinct:
+    aggregation: count_distinct
+    field: facename
+    model: cards
+  cards.flavorname_count_distinct:
+    aggregation: count_distinct
+    field: flavorname
+    model: cards
+  cards.flavortext_count_distinct:
+    aggregation: count_distinct
+    field: flavortext
+    model: cards
+  cards.frameeffects_count_distinct:
+    aggregation: count_distinct
+    field: frameeffects
+    model: cards
+  cards.frameversion_count_distinct:
+    aggregation: count_distinct
+    field: frameversion
+    model: cards
+  cards.hand_count_distinct:
+    aggregation: count_distinct
+    field: hand
+    model: cards
+  cards.hasalternativedecklimit_avg:
+    aggregation: avg
+    field: hasalternativedecklimit
+    model: cards
+  cards.hasalternativedecklimit_count_distinct:
+    aggregation: count_distinct
+    field: hasalternativedecklimit
+    model: cards
+  cards.hasalternativedecklimit_max:
+    aggregation: max
+    field: hasalternativedecklimit
+    model: cards
+  cards.hasalternativedecklimit_min:
+    aggregation: min
+    field: hasalternativedecklimit
+    model: cards
+  cards.hasalternativedecklimit_sum:
+    aggregation: sum
+    field: hasalternativedecklimit
+    model: cards
+  cards.hascontentwarning_avg:
+    aggregation: avg
+    field: hascontentwarning
+    model: cards
+  cards.hascontentwarning_count_distinct:
+    aggregation: count_distinct
+    field: hascontentwarning
+    model: cards
+  cards.hascontentwarning_max:
+    aggregation: max
+    field: hascontentwarning
+    model: cards
+  cards.hascontentwarning_min:
+    aggregation: min
+    field: hascontentwarning
+    model: cards
+  cards.hascontentwarning_sum:
+    aggregation: sum
+    field: hascontentwarning
+    model: cards
+  cards.hasfoil_avg:
+    aggregation: avg
+    field: hasfoil
+    model: cards
+  cards.hasfoil_count_distinct:
+    aggregation: count_distinct
+    field: hasfoil
+    model: cards
+  cards.hasfoil_max:
+    aggregation: max
+    field: hasfoil
+    model: cards
+  cards.hasfoil_min:
+    aggregation: min
+    field: hasfoil
+    model: cards
+  cards.hasfoil_sum:
+    aggregation: sum
+    field: hasfoil
+    model: cards
+  cards.hasnonfoil_avg:
+    aggregation: avg
+    field: hasnonfoil
+    model: cards
+  cards.hasnonfoil_count_distinct:
+    aggregation: count_distinct
+    field: hasnonfoil
+    model: cards
+  cards.hasnonfoil_max:
+    aggregation: max
+    field: hasnonfoil
+    model: cards
+  cards.hasnonfoil_min:
+    aggregation: min
+    field: hasnonfoil
+    model: cards
+  cards.hasnonfoil_sum:
+    aggregation: sum
+    field: hasnonfoil
+    model: cards
+  cards.id_avg:
+    aggregation: avg
+    field: id
+    model: cards
+  cards.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: cards
+  cards.id_max:
+    aggregation: max
+    field: id
+    model: cards
+  cards.id_min:
+    aggregation: min
+    field: id
+    model: cards
+  cards.id_sum:
+    aggregation: sum
+    field: id
+    model: cards
+  cards.isalternative_avg:
+    aggregation: avg
+    field: isalternative
+    model: cards
+  cards.isalternative_count_distinct:
+    aggregation: count_distinct
+    field: isalternative
+    model: cards
+  cards.isalternative_max:
+    aggregation: max
+    field: isalternative
+    model: cards
+  cards.isalternative_min:
+    aggregation: min
+    field: isalternative
+    model: cards
+  cards.isalternative_sum:
+    aggregation: sum
+    field: isalternative
+    model: cards
+  cards.isfullart_avg:
+    aggregation: avg
+    field: isfullart
+    model: cards
+  cards.isfullart_count_distinct:
+    aggregation: count_distinct
+    field: isfullart
+    model: cards
+  cards.isfullart_max:
+    aggregation: max
+    field: isfullart
+    model: cards
+  cards.isfullart_min:
+    aggregation: min
+    field: isfullart
+    model: cards
+  cards.isfullart_sum:
+    aggregation: sum
+    field: isfullart
+    model: cards
+  cards.isonlineonly_avg:
+    aggregation: avg
+    field: isonlineonly
+    model: cards
+  cards.isonlineonly_count_distinct:
+    aggregation: count_distinct
+    field: isonlineonly
+    model: cards
+  cards.isonlineonly_max:
+    aggregation: max
+    field: isonlineonly
+    model: cards
+  cards.isonlineonly_min:
+    aggregation: min
+    field: isonlineonly
+    model: cards
+  cards.isonlineonly_sum:
+    aggregation: sum
+    field: isonlineonly
+    model: cards
+  cards.isoversized_avg:
+    aggregation: avg
+    field: isoversized
+    model: cards
+  cards.isoversized_count_distinct:
+    aggregation: count_distinct
+    field: isoversized
+    model: cards
+  cards.isoversized_max:
+    aggregation: max
+    field: isoversized
+    model: cards
+  cards.isoversized_min:
+    aggregation: min
+    field: isoversized
+    model: cards
+  cards.isoversized_sum:
+    aggregation: sum
+    field: isoversized
+    model: cards
+  cards.ispromo_avg:
+    aggregation: avg
+    field: ispromo
+    model: cards
+  cards.ispromo_count_distinct:
+    aggregation: count_distinct
+    field: ispromo
+    model: cards
+  cards.ispromo_max:
+    aggregation: max
+    field: ispromo
+    model: cards
+  cards.ispromo_min:
+    aggregation: min
+    field: ispromo
+    model: cards
+  cards.ispromo_sum:
+    aggregation: sum
+    field: ispromo
+    model: cards
+  cards.isreprint_avg:
+    aggregation: avg
+    field: isreprint
+    model: cards
+  cards.isreprint_count_distinct:
+    aggregation: count_distinct
+    field: isreprint
+    model: cards
+  cards.isreprint_max:
+    aggregation: max
+    field: isreprint
+    model: cards
+  cards.isreprint_min:
+    aggregation: min
+    field: isreprint
+    model: cards
+  cards.isreprint_sum:
+    aggregation: sum
+    field: isreprint
+    model: cards
+  cards.isreserved_avg:
+    aggregation: avg
+    field: isreserved
+    model: cards
+  cards.isreserved_count_distinct:
+    aggregation: count_distinct
+    field: isreserved
+    model: cards
+  cards.isreserved_max:
+    aggregation: max
+    field: isreserved
+    model: cards
+  cards.isreserved_min:
+    aggregation: min
+    field: isreserved
+    model: cards
+  cards.isreserved_sum:
+    aggregation: sum
+    field: isreserved
+    model: cards
+  cards.isstarter_avg:
+    aggregation: avg
+    field: isstarter
+    model: cards
+  cards.isstarter_count_distinct:
+    aggregation: count_distinct
+    field: isstarter
+    model: cards
+  cards.isstarter_max:
+    aggregation: max
+    field: isstarter
+    model: cards
+  cards.isstarter_min:
+    aggregation: min
+    field: isstarter
+    model: cards
+  cards.isstarter_sum:
+    aggregation: sum
+    field: isstarter
+    model: cards
+  cards.isstoryspotlight_avg:
+    aggregation: avg
+    field: isstoryspotlight
+    model: cards
+  cards.isstoryspotlight_count_distinct:
+    aggregation: count_distinct
+    field: isstoryspotlight
+    model: cards
+  cards.isstoryspotlight_max:
+    aggregation: max
+    field: isstoryspotlight
+    model: cards
+  cards.isstoryspotlight_min:
+    aggregation: min
+    field: isstoryspotlight
+    model: cards
+  cards.isstoryspotlight_sum:
+    aggregation: sum
+    field: isstoryspotlight
+    model: cards
+  cards.istextless_avg:
+    aggregation: avg
+    field: istextless
+    model: cards
+  cards.istextless_count_distinct:
+    aggregation: count_distinct
+    field: istextless
+    model: cards
+  cards.istextless_max:
+    aggregation: max
+    field: istextless
+    model: cards
+  cards.istextless_min:
+    aggregation: min
+    field: istextless
+    model: cards
+  cards.istextless_sum:
+    aggregation: sum
+    field: istextless
+    model: cards
+  cards.istimeshifted_avg:
+    aggregation: avg
+    field: istimeshifted
+    model: cards
+  cards.istimeshifted_count_distinct:
+    aggregation: count_distinct
+    field: istimeshifted
+    model: cards
+  cards.istimeshifted_max:
+    aggregation: max
+    field: istimeshifted
+    model: cards
+  cards.istimeshifted_min:
+    aggregation: min
+    field: istimeshifted
+    model: cards
+  cards.istimeshifted_sum:
+    aggregation: sum
+    field: istimeshifted
+    model: cards
+  cards.keywords_count_distinct:
+    aggregation: count_distinct
+    field: keywords
+    model: cards
+  cards.layout_count_distinct:
+    aggregation: count_distinct
+    field: layout
+    model: cards
+  cards.leadershipskills_count_distinct:
+    aggregation: count_distinct
+    field: leadershipskills
+    model: cards
+  cards.life_count_distinct:
+    aggregation: count_distinct
+    field: life
+    model: cards
+  cards.loyalty_count_distinct:
+    aggregation: count_distinct
+    field: loyalty
+    model: cards
+  cards.manacost_count_distinct:
+    aggregation: count_distinct
+    field: manacost
+    model: cards
+  cards.mcmid_count_distinct:
+    aggregation: count_distinct
+    field: mcmid
+    model: cards
+  cards.mcmmetaid_count_distinct:
+    aggregation: count_distinct
+    field: mcmmetaid
+    model: cards
+  cards.mtgarenaid_count_distinct:
+    aggregation: count_distinct
+    field: mtgarenaid
+    model: cards
+  cards.mtgjsonv4id_count_distinct:
+    aggregation: count_distinct
+    field: mtgjsonv4id
+    model: cards
+  cards.mtgofoilid_count_distinct:
+    aggregation: count_distinct
+    field: mtgofoilid
+    model: cards
+  cards.mtgoid_count_distinct:
+    aggregation: count_distinct
+    field: mtgoid
+    model: cards
+  cards.multiverseid_count_distinct:
+    aggregation: count_distinct
+    field: multiverseid
+    model: cards
+  cards.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: cards
+  cards.number_count_distinct:
+    aggregation: count_distinct
+    field: number
+    model: cards
+  cards.originalreleasedate_count_distinct:
+    aggregation: count_distinct
+    field: originalreleasedate
+    model: cards
+  cards.originaltext_count_distinct:
+    aggregation: count_distinct
+    field: originaltext
+    model: cards
+  cards.originaltype_count_distinct:
+    aggregation: count_distinct
+    field: originaltype
+    model: cards
+  cards.otherfaceids_count_distinct:
+    aggregation: count_distinct
+    field: otherfaceids
+    model: cards
+  cards.power_count_distinct:
+    aggregation: count_distinct
+    field: power
+    model: cards
+  cards.printings_count_distinct:
+    aggregation: count_distinct
+    field: printings
+    model: cards
+  cards.promotypes_count_distinct:
+    aggregation: count_distinct
+    field: promotypes
+    model: cards
+  cards.purchaseurls_count_distinct:
+    aggregation: count_distinct
+    field: purchaseurls
+    model: cards
+  cards.rarity_count_distinct:
+    aggregation: count_distinct
+    field: rarity
+    model: cards
+  cards.scryfallid_count_distinct:
+    aggregation: count_distinct
+    field: scryfallid
+    model: cards
+  cards.scryfallillustrationid_count_distinct:
+    aggregation: count_distinct
+    field: scryfallillustrationid
+    model: cards
+  cards.scryfalloracleid_count_distinct:
+    aggregation: count_distinct
+    field: scryfalloracleid
+    model: cards
+  cards.setcode_count_distinct:
+    aggregation: count_distinct
+    field: setcode
+    model: cards
+  cards.side_count_distinct:
+    aggregation: count_distinct
+    field: side
+    model: cards
+  cards.subtypes_count_distinct:
+    aggregation: count_distinct
+    field: subtypes
+    model: cards
+  cards.supertypes_count_distinct:
+    aggregation: count_distinct
+    field: supertypes
+    model: cards
+  cards.tcgplayerproductid_count_distinct:
+    aggregation: count_distinct
+    field: tcgplayerproductid
+    model: cards
+  cards.text_count_distinct:
+    aggregation: count_distinct
+    field: text
+    model: cards
+  cards.total_count:
+    aggregation: count_distinct
+    field: id
+    model: cards
+    synonyms:
+    - số lượng cards
+    - tổng số cards
+    - bao nhiêu cards
+    - cards
+  cards.toughness_count_distinct:
+    aggregation: count_distinct
+    field: toughness
+    model: cards
+  cards.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: cards
+  cards.types_count_distinct:
+    aggregation: count_distinct
+    field: types
+    model: cards
+  cards.uuid_count_distinct:
+    aggregation: count_distinct
+    field: uuid
+    model: cards
+  cards.variations_count_distinct:
+    aggregation: count_distinct
+    field: variations
+    model: cards
+  cards.watermark_count_distinct:
+    aggregation: count_distinct
+    field: watermark
+    model: cards
+  foreign_data.flavortext_count_distinct:
+    aggregation: count_distinct
+    field: flavortext
+    model: foreign_data
+  foreign_data.id_avg:
+    aggregation: avg
+    field: id
+    model: foreign_data
+  foreign_data.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: foreign_data
+  foreign_data.id_max:
+    aggregation: max
+    field: id
+    model: foreign_data
+  foreign_data.id_min:
+    aggregation: min
+    field: id
+    model: foreign_data
+  foreign_data.id_sum:
+    aggregation: sum
+    field: id
+    model: foreign_data
+  foreign_data.language_count_distinct:
+    aggregation: count_distinct
+    field: language
+    model: foreign_data
+  foreign_data.multiverseid_avg:
+    aggregation: avg
+    field: multiverseid
+    model: foreign_data
+  foreign_data.multiverseid_count_distinct:
+    aggregation: count_distinct
+    field: multiverseid
+    model: foreign_data
+  foreign_data.multiverseid_max:
+    aggregation: max
+    field: multiverseid
+    model: foreign_data
+  foreign_data.multiverseid_min:
+    aggregation: min
+    field: multiverseid
+    model: foreign_data
+  foreign_data.multiverseid_sum:
+    aggregation: sum
+    field: multiverseid
+    model: foreign_data
+  foreign_data.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: foreign_data
+  foreign_data.text_count_distinct:
+    aggregation: count_distinct
+    field: text
+    model: foreign_data
+  foreign_data.total_count:
+    aggregation: count_distinct
+    field: id
+    model: foreign_data
+    synonyms:
+    - số lượng foreign_data
+    - tổng số foreign_data
+    - bao nhiêu foreign_data
+    - foreign_data
+  foreign_data.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: foreign_data
+  foreign_data.uuid_count_distinct:
+    aggregation: count_distinct
+    field: uuid
+    model: foreign_data
+  legalities.format_count_distinct:
+    aggregation: count_distinct
+    field: format
+    model: legalities
+  legalities.id_avg:
+    aggregation: avg
+    field: id
+    model: legalities
+  legalities.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: legalities
+  legalities.id_max:
+    aggregation: max
+    field: id
+    model: legalities
+  legalities.id_min:
+    aggregation: min
+    field: id
+    model: legalities
+  legalities.id_sum:
+    aggregation: sum
+    field: id
+    model: legalities
+  legalities.status_count_distinct:
+    aggregation: count_distinct
+    field: status
+    model: legalities
+  legalities.total_count:
+    aggregation: count_distinct
+    field: id
+    model: legalities
+    synonyms:
+    - số lượng legalities
+    - tổng số legalities
+    - bao nhiêu legalities
+    - legalities
+  legalities.uuid_count_distinct:
+    aggregation: count_distinct
+    field: uuid
+    model: legalities
+  rulings.date_count_distinct:
+    aggregation: count_distinct
+    field: date
+    model: rulings
+  rulings.id_avg:
+    aggregation: avg
+    field: id
+    model: rulings
+  rulings.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: rulings
+  rulings.id_max:
+    aggregation: max
+    field: id
+    model: rulings
+  rulings.id_min:
+    aggregation: min
+    field: id
+    model: rulings
+  rulings.id_sum:
+    aggregation: sum
+    field: id
+    model: rulings
+  rulings.text_count_distinct:
+    aggregation: count_distinct
+    field: text
+    model: rulings
+  rulings.total_count:
+    aggregation: count_distinct
+    field: id
+    model: rulings
+    synonyms:
+    - số lượng rulings
+    - tổng số rulings
+    - bao nhiêu rulings
+    - rulings
+  rulings.uuid_count_distinct:
+    aggregation: count_distinct
+    field: uuid
+    model: rulings
+  set_translations.id_avg:
+    aggregation: avg
+    field: id
+    model: set_translations
+  set_translations.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: set_translations
+  set_translations.id_max:
+    aggregation: max
+    field: id
+    model: set_translations
+  set_translations.id_min:
+    aggregation: min
+    field: id
+    model: set_translations
+  set_translations.id_sum:
+    aggregation: sum
+    field: id
+    model: set_translations
+  set_translations.language_count_distinct:
+    aggregation: count_distinct
+    field: language
+    model: set_translations
+  set_translations.setcode_count_distinct:
+    aggregation: count_distinct
+    field: setcode
+    model: set_translations
+  set_translations.total_count:
+    aggregation: count_distinct
+    field: id
+    model: set_translations
+    synonyms:
+    - số lượng set_translations
+    - tổng số set_translations
+    - bao nhiêu set_translations
+    - set_translations
+  set_translations.translation_count_distinct:
+    aggregation: count_distinct
+    field: translation
+    model: set_translations
+  sets.basesetsize_avg:
+    aggregation: avg
+    field: basesetsize
+    model: sets
+  sets.basesetsize_count_distinct:
+    aggregation: count_distinct
+    field: basesetsize
+    model: sets
+  sets.basesetsize_max:
+    aggregation: max
+    field: basesetsize
+    model: sets
+  sets.basesetsize_min:
+    aggregation: min
+    field: basesetsize
+    model: sets
+  sets.basesetsize_sum:
+    aggregation: sum
+    field: basesetsize
+    model: sets
+  sets.block_count_distinct:
+    aggregation: count_distinct
+    field: block
+    model: sets
+  sets.booster_count_distinct:
+    aggregation: count_distinct
+    field: booster
+    model: sets
+  sets.code_count_distinct:
+    aggregation: count_distinct
+    field: code
+    model: sets
+  sets.id_avg:
+    aggregation: avg
+    field: id
+    model: sets
+  sets.id_count_distinct:
+    aggregation: count_distinct
+    field: id
+    model: sets
+  sets.id_max:
+    aggregation: max
+    field: id
+    model: sets
+  sets.id_min:
+    aggregation: min
+    field: id
+    model: sets
+  sets.id_sum:
+    aggregation: sum
+    field: id
+    model: sets
+  sets.isfoilonly_avg:
+    aggregation: avg
+    field: isfoilonly
+    model: sets
+  sets.isfoilonly_count_distinct:
+    aggregation: count_distinct
+    field: isfoilonly
+    model: sets
+  sets.isfoilonly_max:
+    aggregation: max
+    field: isfoilonly
+    model: sets
+  sets.isfoilonly_min:
+    aggregation: min
+    field: isfoilonly
+    model: sets
+  sets.isfoilonly_sum:
+    aggregation: sum
+    field: isfoilonly
+    model: sets
+  sets.isforeignonly_avg:
+    aggregation: avg
+    field: isforeignonly
+    model: sets
+  sets.isforeignonly_count_distinct:
+    aggregation: count_distinct
+    field: isforeignonly
+    model: sets
+  sets.isforeignonly_max:
+    aggregation: max
+    field: isforeignonly
+    model: sets
+  sets.isforeignonly_min:
+    aggregation: min
+    field: isforeignonly
+    model: sets
+  sets.isforeignonly_sum:
+    aggregation: sum
+    field: isforeignonly
+    model: sets
+  sets.isnonfoilonly_avg:
+    aggregation: avg
+    field: isnonfoilonly
+    model: sets
+  sets.isnonfoilonly_count_distinct:
+    aggregation: count_distinct
+    field: isnonfoilonly
+    model: sets
+  sets.isnonfoilonly_max:
+    aggregation: max
+    field: isnonfoilonly
+    model: sets
+  sets.isnonfoilonly_min:
+    aggregation: min
+    field: isnonfoilonly
+    model: sets
+  sets.isnonfoilonly_sum:
+    aggregation: sum
+    field: isnonfoilonly
+    model: sets
+  sets.isonlineonly_avg:
+    aggregation: avg
+    field: isonlineonly
+    model: sets
+  sets.isonlineonly_count_distinct:
+    aggregation: count_distinct
+    field: isonlineonly
+    model: sets
+  sets.isonlineonly_max:
+    aggregation: max
+    field: isonlineonly
+    model: sets
+  sets.isonlineonly_min:
+    aggregation: min
+    field: isonlineonly
+    model: sets
+  sets.isonlineonly_sum:
+    aggregation: sum
+    field: isonlineonly
+    model: sets
+  sets.ispartialpreview_avg:
+    aggregation: avg
+    field: ispartialpreview
+    model: sets
+  sets.ispartialpreview_count_distinct:
+    aggregation: count_distinct
+    field: ispartialpreview
+    model: sets
+  sets.ispartialpreview_max:
+    aggregation: max
+    field: ispartialpreview
+    model: sets
+  sets.ispartialpreview_min:
+    aggregation: min
+    field: ispartialpreview
+    model: sets
+  sets.ispartialpreview_sum:
+    aggregation: sum
+    field: ispartialpreview
+    model: sets
+  sets.keyrunecode_count_distinct:
+    aggregation: count_distinct
+    field: keyrunecode
+    model: sets
+  sets.mcmid_avg:
+    aggregation: avg
+    field: mcmid
+    model: sets
+  sets.mcmid_count_distinct:
+    aggregation: count_distinct
+    field: mcmid
+    model: sets
+  sets.mcmid_max:
+    aggregation: max
+    field: mcmid
+    model: sets
+  sets.mcmid_min:
+    aggregation: min
+    field: mcmid
+    model: sets
+  sets.mcmid_sum:
+    aggregation: sum
+    field: mcmid
+    model: sets
+  sets.mcmidextras_avg:
+    aggregation: avg
+    field: mcmidextras
+    model: sets
+  sets.mcmidextras_count_distinct:
+    aggregation: count_distinct
+    field: mcmidextras
+    model: sets
+  sets.mcmidextras_max:
+    aggregation: max
+    field: mcmidextras
+    model: sets
+  sets.mcmidextras_min:
+    aggregation: min
+    field: mcmidextras
+    model: sets
+  sets.mcmidextras_sum:
+    aggregation: sum
+    field: mcmidextras
+    model: sets
+  sets.mcmname_count_distinct:
+    aggregation: count_distinct
+    field: mcmname
+    model: sets
+  sets.mtgocode_count_distinct:
+    aggregation: count_distinct
+    field: mtgocode
+    model: sets
+  sets.name_count_distinct:
+    aggregation: count_distinct
+    field: name
+    model: sets
+  sets.parentcode_count_distinct:
+    aggregation: count_distinct
+    field: parentcode
+    model: sets
+  sets.releasedate_count_distinct:
+    aggregation: count_distinct
+    field: releasedate
+    model: sets
+  sets.tcgplayergroupid_avg:
+    aggregation: avg
+    field: tcgplayergroupid
+    model: sets
+  sets.tcgplayergroupid_count_distinct:
+    aggregation: count_distinct
+    field: tcgplayergroupid
+    model: sets
+  sets.tcgplayergroupid_max:
+    aggregation: max
+    field: tcgplayergroupid
+    model: sets
+  sets.tcgplayergroupid_min:
+    aggregation: min
+    field: tcgplayergroupid
+    model: sets
+  sets.tcgplayergroupid_sum:
+    aggregation: sum
+    field: tcgplayergroupid
+    model: sets
+  sets.total_count:
+    aggregation: count_distinct
+    field: id
+    model: sets
+    synonyms:
+    - số lượng sets
+    - tổng số sets
+    - bao nhiêu sets
+    - sets
+  sets.totalsetsize_avg:
+    aggregation: avg
+    field: totalsetsize
+    model: sets
+  sets.totalsetsize_count_distinct:
+    aggregation: count_distinct
+    field: totalsetsize
+    model: sets
+  sets.totalsetsize_max:
+    aggregation: max
+    field: totalsetsize
+    model: sets
+  sets.totalsetsize_min:
+    aggregation: min
+    field: totalsetsize
+    model: sets
+  sets.totalsetsize_sum:
+    aggregation: sum
+    field: totalsetsize
+    model: sets
+  sets.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: sets
+models:
+  cards:
+    fields:
+      a_pedra_fellwar_card:
+        calculated: true
+        column: name
+        description: Card named A Pedra Fellwar
+        expression: '{name} = ''A Pedra Fellwar'''
+        type: boolean
+      adarkar_valkyrie_card:
+        calculated: true
+        column: name
+        description: Card named Adarkar Valkyrie
+        expression: '{name} = ''Adarkar Valkyrie'''
+        type: boolean
+      allen_williams_artist:
+        calculated: true
+        column: artist
+        description: Card artist is Allen Williams
+        expression: '{artist} = ''Allen Williams'''
+        type: boolean
+      ancestors_chosen_card:
+        calculated: true
+        column: name
+        description: Card named Ancestor's Chosen
+        expression: '{name} = ''Ancestor''''s Chosen'''
+        type: boolean
+      angel_of_mercy_card:
+        calculated: true
+        column: name
+        description: Card named Angel of Mercy
+        expression: '{name} = ''Angel of Mercy'''
+        type: boolean
+      artifact_original_type:
+        calculated: true
+        column: originaltype
+        description: Card original type is Artifact
+        expression: '{originaltype} = ''Artifact'''
+        type: boolean
+      artifact_type:
+        calculated: true
+        column: types
+        description: Card has Artifact type
+        expression: '{types} = ''Artifact'''
+        type: boolean
+      artist:
+        column: artist
+        type: string
+      artist_jeremy_jarvis_aaron_miller_chippy:
+        calculated: true
+        column: artist
+        description: Artist is Jeremy Jarvis, Aaron Miller, or Chippy
+        expression: '{artist} IN (''Jeremy Jarvis'', ''Aaron Miller'', ''Chippy'')'
+        type: boolean
+      asciiname:
+        column: asciiname
+        type: string
+      availability:
+        column: availability
+        type: string
+      black_border_color:
+        calculated: true
+        column: bordercolor
+        description: Card border color is black
+        expression: '{bordercolor} = ''black'''
+        type: boolean
+      black_color:
+        calculated: true
+        column: colors
+        description: Card color is black
+        expression: '{colors} = ''B'''
+        type: boolean
+      bordercolor:
+        column: bordercolor
+        type: string
+      borderless:
+        calculated: true
+        column: bordercolor
+        description: Card is borderless
+        expression: '{bordercolor} = ''borderless'''
+        type: boolean
+      cardkingdomfoilid:
+        column: cardkingdomfoilid
+        type: string
+      cardkingdomid:
+        column: cardkingdomid
+        type: string
+      coloridentity:
+        column: coloridentity
+        type: string
+      colorindicator:
+        column: colorindicator
+        type: string
+      colors:
+        column: colors
+        type: string
+      contains_triggered_ability:
+        calculated: true
+        column: text
+        description: Card text contains 'triggered ability'
+        expression: '{text} LIKE ''%triggered ability%'''
+        type: boolean
+      converted_mana_cost_7:
+        calculated: true
+        column: convertedmanacost
+        description: Converted mana cost of 7
+        expression: '{convertedmanacost} = 7'
+        type: boolean
+      converted_mana_cost_gt_5:
+        calculated: true
+        column: convertedmanacost
+        description: Converted mana cost higher than 5
+        expression: '{convertedmanacost} > 5'
+        type: boolean
+      convertedmanacost:
+        column: convertedmanacost
+        type: number
+      dueldeck:
+        column: dueldeck
+        type: string
+      edhrecrank:
+        column: edhrecrank
+        type: integer
+      faceconvertedmanacost:
+        column: faceconvertedmanacost
+        type: number
+      facename:
+        column: facename
+        type: string
+      flavorname:
+        column: flavorname
+        type: string
+      flavortext:
+        column: flavortext
+        type: string
+      frame_style:
+        calculated: true
+        column: frameversion
+        description: Frame style
+        expression: '{frameversion}'
+        type: string
+      frameeffects:
+        column: frameeffects
+        type: string
+      frameversion:
+        column: frameversion
+        type: string
+      hand:
+        column: hand
+        type: string
+      hasalternativedecklimit:
+        column: hasalternativedecklimit
+        type: integer
+      hascontentwarning:
+        column: hascontentwarning
+        type: integer
+      hasfoil:
+        column: hasfoil
+        type: integer
+      hasnonfoil:
+        column: hasnonfoil
+        type: integer
+      id:
+        column: id
+        type: integer
+      incredibly_powerful_foil:
+        calculated: true
+        column: cardkingdomfoilid
+        description: Card is incredibly powerful (has both cardKingdomFoilId and cardKingdomId)
+        expression: '{cardkingdomfoilid} IS NOT NULL AND {cardkingdomid} IS NOT NULL'
+        type: boolean
+      isalternative:
+        column: isalternative
+        type: integer
+      isfullart:
+        column: isfullart
+        type: integer
+      isonlineonly:
+        column: isonlineonly
+        type: integer
+      isoversized:
+        column: isoversized
+        type: integer
+      ispromo:
+        column: ispromo
+        type: integer
+      isreprint:
+        column: isreprint
+        type: integer
+      isreserved:
+        column: isreserved
+        type: integer
+      isstarter:
+        column: isstarter
+        type: integer
+      isstoryspotlight:
+        column: isstoryspotlight
+        type: integer
+      istextless:
+        column: istextless
+        type: integer
+      istimeshifted:
+        column: istimeshifted
+        type: integer
+      keywords:
+        column: keywords
+        type: string
+      layout:
+        column: layout
+        type: string
+      leadershipskills:
+        column: leadershipskills
+        type: string
+      life:
+        column: life
+        type: string
+      loyalty:
+        column: loyalty
+        type: string
+      manacost:
+        column: manacost
+        type: string
+      mcmid:
+        column: mcmid
+        type: string
+      mcmmetaid:
+        column: mcmmetaid
+        type: string
+      mtgarenaid:
+        column: mtgarenaid
+        type: string
+      mtgjsonv4id:
+        column: mtgjsonv4id
+        type: string
+      mtgofoilid:
+        column: mtgofoilid
+        type: string
+      mtgoid:
+        column: mtgoid
+        type: string
+      multiverseid:
+        column: multiverseid
+        type: string
+      mythic_rarity:
+        calculated: true
+        column: rarity
+        description: Card has mythic rarity
+        expression: '{rarity} = ''mythic'''
+        type: boolean
+      name:
+        column: name
+        type: string
+      no_content_warning:
+        calculated: true
+        column: hascontentwarning
+        description: Card does not have a content warning
+        expression: '{hascontentwarning} = 0'
+        type: boolean
+      no_multiple_faces:
+        calculated: true
+        column: side
+        description: Card does not have multiple faces (side is null)
+        expression: '{side} IS NULL'
+        type: boolean
+      number:
+        column: number
+        type: string
+      originalreleasedate:
+        column: originalreleasedate
+        type: string
+      originaltext:
+        column: originaltext
+        type: string
+      originaltype:
+        column: originaltype
+        type: string
+      otherfaceids:
+        column: otherfaceids
+        type: string
+      power:
+        column: power
+        type: string
+      printings:
+        column: printings
+        type: string
+      promotional_printing:
+        calculated: true
+        column: ispromo
+        description: Card is a promotional printing
+        expression: '{ispromo} = 1'
+        type: boolean
+      promotypes:
+        column: promotypes
+        type: string
+      purchaseurls:
+        column: purchaseurls
+        type: string
+      rarity:
+        column: rarity
+        type: string
+      scryfallid:
+        column: scryfallid
+        type: string
+      scryfallillustrationid:
+        column: scryfallillustrationid
+        type: string
+      scryfalloracleid:
+        column: scryfalloracleid
+        type: string
+      setcode:
+        column: setcode
+        type: string
+      side:
+        column: side
+        type: string
+      story_spotlight_card:
+        calculated: true
+        column: isstoryspotlight
+        description: Card that is a Story Spotlight
+        expression: '{isstoryspotlight} = 1'
+        type: boolean
+      story_spotlight_no_textbox:
+        calculated: true
+        column: isstoryspotlight
+        description: Story Spotlight card that does not have a text box
+        expression: '{isstoryspotlight} = 1 AND {istextless} = 0'
+        type: boolean
+      subtypes:
+        column: subtypes
+        type: string
+      supertypes:
+        column: supertypes
+        type: string
+      tcgplayerproductid:
+        column: tcgplayerproductid
+        type: string
+      text:
+        column: text
+        type: string
+      textless:
+        calculated: true
+        column: istextless
+        description: Card does not have a text box
+        expression: '{istextless} = 1'
+        type: boolean
+      toughness:
+        column: toughness
+        type: string
+      type:
+        column: type
+        type: string
+      types:
+        column: types
+        type: string
+      unknown_power:
+        calculated: true
+        column: power
+        description: Card has unknown power (null or '*')
+        expression: '{power} IS NULL OR {power} = ''*'''
+        type: boolean
+      uuid:
+        column: uuid
+        type: string
+      variations:
+        column: variations
+        type: string
+      watermark:
+        column: watermark
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: cards
+  foreign_data:
+    fields:
+      chinese_simplified_language:
+        calculated: true
+        column: language
+        description: Chinese Simplified language
+        expression: '{language} = ''Chinese Simplified'''
+        type: boolean
+      flavortext:
+        column: flavortext
+        type: string
+      foreign_language:
+        calculated: true
+        column: language
+        description: Card is in a foreign language
+        expression: '{language} IS NOT NULL'
+        type: boolean
+      french_language:
+        calculated: true
+        column: language
+        description: French language
+        expression: '{language} = ''French'''
+        type: boolean
+      id:
+        column: id
+        type: integer
+      italian_language:
+        calculated: true
+        column: language
+        description: Italian language
+        expression: '{language} = ''Italian'''
+        type: boolean
+      korean_language:
+        calculated: true
+        column: language
+        description: Korean language
+        expression: '{language} = ''Korean'''
+        type: boolean
+      language:
+        column: language
+        type: string
+      multiverseid:
+        column: multiverseid
+        type: integer
+      name:
+        column: name
+        type: string
+      text:
+        column: text
+        type: string
+      type:
+        column: type
+        type: string
+      uuid:
+        column: uuid
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: foreign_data
+  legalities:
+    fields:
+      banned_card:
+        calculated: true
+        column: status
+        description: Card is banned in a format
+        expression: '{status} = ''Banned'''
+        type: boolean
+      commander_format:
+        calculated: true
+        column: format
+        description: Format is commander
+        expression: '{format} = ''commander'''
+        type: boolean
+      format:
+        column: format
+        type: string
+      gladiator_format:
+        calculated: true
+        column: format
+        description: Format is gladiator
+        expression: '{format} = ''gladiator'''
+        type: boolean
+      id:
+        column: id
+        type: integer
+      legal_card:
+        calculated: true
+        column: status
+        description: Card is legal in a format
+        expression: '{status} = ''Legal'''
+        type: boolean
+      legal_for_commander:
+        calculated: true
+        column: format
+        description: Card is legal in commander format
+        expression: '{format} = ''commander'' AND {status} = ''Legal'''
+        type: boolean
+      play_format:
+        calculated: true
+        column: format
+        description: Play format
+        expression: '{format}'
+        type: string
+      status:
+        column: status
+        type: string
+      uuid:
+        column: uuid
+        type: string
+      vintage_format:
+        calculated: true
+        column: format
+        description: Format is vintage
+        expression: '{format} = ''vintage'''
+        type: boolean
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: legalities
+  rulings:
+    fields:
+      date:
+        column: date
+        type: string
+      id:
+        column: id
+        type: integer
+      text:
+        column: text
+        type: string
+      uuid:
+        column: uuid
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: rulings
+  set_translations:
+    fields:
+      has_korean_translation:
+        calculated: true
+        column: language
+        description: Set has Korean translation
+        expression: '{language} = ''Korean'''
+        type: boolean
+      id:
+        column: id
+        type: integer
+      language:
+        column: language
+        type: string
+      no_japanese_translation:
+        calculated: true
+        column: language
+        description: Set does not have Japanese translation
+        expression: '{language} NOT LIKE ''%Japanese%'''
+        type: boolean
+      setcode:
+        column: setcode
+        type: string
+      translation:
+        column: translation
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: set_translations
+  sets:
+    fields:
+      available_on_mtgo:
+        calculated: true
+        column: mtgocode
+        description: 'Set is available on Magic: The Gathering Online'
+        expression: '{mtgocode} IS NOT NULL'
+        type: boolean
+      basesetsize:
+        column: basesetsize
+        type: integer
+      block:
+        column: block
+        type: string
+      booster:
+        column: booster
+        type: string
+      code:
+        column: code
+        type: string
+      coldsnap_set:
+        calculated: true
+        column: name
+        description: Card set Coldsnap
+        expression: '{name} = ''Coldsnap'''
+        type: boolean
+      foreign_only:
+        calculated: true
+        column: isforeignonly
+        description: Set is only available outside the United States
+        expression: '{isforeignonly} = 1'
+        type: boolean
+      hour_of_devastation_set:
+        calculated: true
+        column: name
+        description: Set Hour of Devastation
+        expression: '{name} = ''Hour of Devastation'''
+        type: boolean
+      id:
+        column: id
+        type: integer
+      isfoilonly:
+        column: isfoilonly
+        type: integer
+      isforeignonly:
+        column: isforeignonly
+        type: integer
+      isnonfoilonly:
+        column: isnonfoilonly
+        type: integer
+      isonlineonly:
+        column: isonlineonly
+        type: integer
+      ispartialpreview:
+        column: ispartialpreview
+        type: integer
+      keyrunecode:
+        column: keyrunecode
+        type: string
+      mcmid:
+        column: mcmid
+        type: integer
+      mcmidextras:
+        column: mcmidextras
+        type: integer
+      mcmname:
+        column: mcmname
+        type: string
+      mtgocode:
+        column: mtgocode
+        type: string
+      name:
+        column: name
+        type: string
+      parentcode:
+        column: parentcode
+        type: string
+      releasedate:
+        column: releasedate
+        type: string
+      tcgplayergroupid:
+        column: tcgplayergroupid
+        type: integer
+      totalsetsize:
+        column: totalsetsize
+        type: integer
+      type:
+        column: type
+        type: string
+    primary_key:
+    - id
+    source:
+      schema: public
+      table: sets
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - uuid
+  from_model: foreign_data
+  name: foreign_data_uuid_to_cards_uuid
+  to_fields:
+  - uuid
+  to_model: cards
+- cardinality: many_to_one
+  from_fields:
+  - uuid
+  from_model: legalities
+  name: legalities_uuid_to_cards_uuid
+  to_fields:
+  - uuid
+  to_model: cards
+- cardinality: many_to_one
+  from_fields:
+  - uuid
+  from_model: rulings
+  name: rulings_uuid_to_cards_uuid
+  to_fields:
+  - uuid
+  to_model: cards
+- cardinality: many_to_one
+  from_fields:
+  - setcode
+  from_model: set_translations
+  name: set_translations_setcode_to_sets_code
+  to_fields:
+  - code
+  to_model: sets
+schema_version: 1
+views: {}

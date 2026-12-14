@@ -1,0 +1,813 @@
+metrics:
+  attendance.link_to_event_count_distinct:
+    aggregation: count_distinct
+    field: link_to_event
+    model: attendance
+  attendance.link_to_member_count_distinct:
+    aggregation: count_distinct
+    field: link_to_member
+    model: attendance
+  budget.amount_avg:
+    aggregation: avg
+    field: amount
+    model: budget
+  budget.amount_count_distinct:
+    aggregation: count_distinct
+    field: amount
+    model: budget
+  budget.amount_max:
+    aggregation: max
+    field: amount
+    model: budget
+  budget.amount_min:
+    aggregation: min
+    field: amount
+    model: budget
+  budget.amount_sum:
+    aggregation: sum
+    field: amount
+    model: budget
+  budget.budget_id_count_distinct:
+    aggregation: count_distinct
+    field: budget_id
+    model: budget
+  budget.category_count_distinct:
+    aggregation: count_distinct
+    field: category
+    model: budget
+  budget.event_status_count_distinct:
+    aggregation: count_distinct
+    field: event_status
+    model: budget
+  budget.link_to_event_count_distinct:
+    aggregation: count_distinct
+    field: link_to_event
+    model: budget
+  budget.remaining_avg:
+    aggregation: avg
+    field: remaining
+    model: budget
+  budget.remaining_count_distinct:
+    aggregation: count_distinct
+    field: remaining
+    model: budget
+  budget.remaining_max:
+    aggregation: max
+    field: remaining
+    model: budget
+  budget.remaining_min:
+    aggregation: min
+    field: remaining
+    model: budget
+  budget.remaining_sum:
+    aggregation: sum
+    field: remaining
+    model: budget
+  budget.spent_avg:
+    aggregation: avg
+    field: spent
+    model: budget
+  budget.spent_count_distinct:
+    aggregation: count_distinct
+    field: spent
+    model: budget
+  budget.spent_max:
+    aggregation: max
+    field: spent
+    model: budget
+  budget.spent_min:
+    aggregation: min
+    field: spent
+    model: budget
+  budget.spent_sum:
+    aggregation: sum
+    field: spent
+    model: budget
+  budget.total_count:
+    aggregation: count_distinct
+    description: Number of distinct budget.budget_id (see field description)
+    field: budget_id
+    model: budget
+    synonyms:
+    - số lượng budget
+    - tổng số budget
+    - bao nhiêu budget
+    - budget
+  event.event_date_count_distinct:
+    aggregation: count_distinct
+    field: event_date
+    model: event
+  event.event_id_count_distinct:
+    aggregation: count_distinct
+    field: event_id
+    model: event
+  event.event_name_count_distinct:
+    aggregation: count_distinct
+    field: event_name
+    model: event
+  event.location_count_distinct:
+    aggregation: count_distinct
+    field: location
+    model: event
+  event.notes_count_distinct:
+    aggregation: count_distinct
+    field: notes
+    model: event
+  event.status_count_distinct:
+    aggregation: count_distinct
+    field: status
+    model: event
+  event.total_count:
+    aggregation: count_distinct
+    description: Number of distinct event.event_id (see field description)
+    field: event_id
+    model: event
+    synonyms:
+    - số lượng event
+    - tổng số event
+    - bao nhiêu event
+    - event
+  event.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: event
+  expense.approved_count_distinct:
+    aggregation: count_distinct
+    field: approved
+    model: expense
+  expense.cost_avg:
+    aggregation: avg
+    field: cost
+    model: expense
+  expense.cost_count_distinct:
+    aggregation: count_distinct
+    field: cost
+    model: expense
+  expense.cost_max:
+    aggregation: max
+    field: cost
+    model: expense
+  expense.cost_min:
+    aggregation: min
+    field: cost
+    model: expense
+  expense.cost_sum:
+    aggregation: sum
+    field: cost
+    model: expense
+  expense.expense_date_count_distinct:
+    aggregation: count_distinct
+    field: expense_date
+    model: expense
+  expense.expense_description_count_distinct:
+    aggregation: count_distinct
+    field: expense_description
+    model: expense
+  expense.expense_id_count_distinct:
+    aggregation: count_distinct
+    field: expense_id
+    model: expense
+  expense.link_to_budget_count_distinct:
+    aggregation: count_distinct
+    field: link_to_budget
+    model: expense
+  expense.link_to_member_count_distinct:
+    aggregation: count_distinct
+    field: link_to_member
+    model: expense
+  expense.total_count:
+    aggregation: count_distinct
+    description: Number of distinct expense.expense_id (see field description)
+    field: expense_id
+    model: expense
+    synonyms:
+    - số lượng expense
+    - tổng số expense
+    - bao nhiêu expense
+    - expense
+  income.amount_avg:
+    aggregation: avg
+    field: amount
+    model: income
+  income.amount_count_distinct:
+    aggregation: count_distinct
+    field: amount
+    model: income
+  income.amount_max:
+    aggregation: max
+    field: amount
+    model: income
+  income.amount_min:
+    aggregation: min
+    field: amount
+    model: income
+  income.amount_sum:
+    aggregation: sum
+    field: amount
+    model: income
+  income.date_received_count_distinct:
+    aggregation: count_distinct
+    field: date_received
+    model: income
+  income.income_id_count_distinct:
+    aggregation: count_distinct
+    field: income_id
+    model: income
+  income.link_to_member_count_distinct:
+    aggregation: count_distinct
+    field: link_to_member
+    model: income
+  income.notes_count_distinct:
+    aggregation: count_distinct
+    field: notes
+    model: income
+  income.source_count_distinct:
+    aggregation: count_distinct
+    field: source
+    model: income
+  income.total_count:
+    aggregation: count_distinct
+    description: Number of distinct income.income_id (see field description)
+    field: income_id
+    model: income
+    synonyms:
+    - số lượng income
+    - tổng số income
+    - bao nhiêu income
+    - income
+  major.college_count_distinct:
+    aggregation: count_distinct
+    field: college
+    model: major
+  major.department_count_distinct:
+    aggregation: count_distinct
+    field: department
+    model: major
+  major.major_id_count_distinct:
+    aggregation: count_distinct
+    field: major_id
+    model: major
+  major.major_name_count_distinct:
+    aggregation: count_distinct
+    field: major_name
+    model: major
+  major.total_count:
+    aggregation: count_distinct
+    description: Number of distinct major.major_id (see field description)
+    field: major_id
+    model: major
+    synonyms:
+    - số lượng major
+    - tổng số major
+    - bao nhiêu major
+    - major
+  member.email_count_distinct:
+    aggregation: count_distinct
+    field: email
+    model: member
+  member.first_name_count_distinct:
+    aggregation: count_distinct
+    field: first_name
+    model: member
+  member.last_name_count_distinct:
+    aggregation: count_distinct
+    field: last_name
+    model: member
+  member.link_to_major_count_distinct:
+    aggregation: count_distinct
+    field: link_to_major
+    model: member
+  member.member_id_count_distinct:
+    aggregation: count_distinct
+    field: member_id
+    model: member
+  member.phone_count_distinct:
+    aggregation: count_distinct
+    field: phone
+    model: member
+  member.position_count_distinct:
+    aggregation: count_distinct
+    field: position
+    model: member
+  member.t_shirt_size_count_distinct:
+    aggregation: count_distinct
+    field: t_shirt_size
+    model: member
+  member.total_count:
+    aggregation: count_distinct
+    description: Number of distinct member.member_id (see field description)
+    field: member_id
+    model: member
+    synonyms:
+    - số lượng member
+    - tổng số member
+    - bao nhiêu member
+    - member
+  member.zip_avg:
+    aggregation: avg
+    field: zip
+    model: member
+  member.zip_count_distinct:
+    aggregation: count_distinct
+    field: zip
+    model: member
+  member.zip_max:
+    aggregation: max
+    field: zip
+    model: member
+  member.zip_min:
+    aggregation: min
+    field: zip
+    model: member
+  member.zip_sum:
+    aggregation: sum
+    field: zip
+    model: member
+  zip_code.city_count_distinct:
+    aggregation: count_distinct
+    field: city
+    model: zip_code
+  zip_code.county_count_distinct:
+    aggregation: count_distinct
+    field: county
+    model: zip_code
+  zip_code.short_state_count_distinct:
+    aggregation: count_distinct
+    field: short_state
+    model: zip_code
+  zip_code.state_count_distinct:
+    aggregation: count_distinct
+    field: state
+    model: zip_code
+  zip_code.total_count:
+    aggregation: count_distinct
+    description: Number of distinct zip_code.zip_code (see field description)
+    field: zip_code
+    model: zip_code
+    synonyms:
+    - số lượng zip_code
+    - tổng số zip_code
+    - bao nhiêu zip_code
+    - zip_code
+  zip_code.type_count_distinct:
+    aggregation: count_distinct
+    field: type
+    model: zip_code
+  zip_code.zip_code_avg:
+    aggregation: avg
+    field: zip_code
+    model: zip_code
+  zip_code.zip_code_count_distinct:
+    aggregation: count_distinct
+    field: zip_code
+    model: zip_code
+  zip_code.zip_code_max:
+    aggregation: max
+    field: zip_code
+    model: zip_code
+  zip_code.zip_code_min:
+    aggregation: min
+    field: zip_code
+    model: zip_code
+  zip_code.zip_code_sum:
+    aggregation: sum
+    field: zip_code
+    model: zip_code
+models:
+  attendance:
+    fields:
+      link_to_event:
+        column: link_to_event
+        description: 'The unique identifier of the event which was attended. Values:
+          References the Event table'
+        display_name: link to event
+        type: string
+      link_to_member:
+        column: link_to_member
+        description: 'The unique identifier of the member who attended the event.
+          Values: References the Member table'
+        display_name: link to member
+        type: string
+    primary_key:
+    - link_to_event
+    - link_to_member
+    source:
+      schema: public
+      table: attendance
+  budget:
+    fields:
+      advertisement_budget:
+        calculated: true
+        column: category
+        description: Budget category is Advertisement
+        expression: '{category} = ''Advertisement'''
+        type: boolean
+      amount:
+        column: amount
+        description: "The amount budgeted for the specified category and event. Values:\
+          \ the unit is dollar \ncommonsense evidence:\nsome computation like: amount\
+          \ = spent + remaining"
+        type: integer
+      budget_id:
+        column: budget_id
+        description: A unique identifier for the budget entry
+        display_name: budget id
+        type: string
+      category:
+        column: category
+        description: The area for which the amount is budgeted, such as, advertisement,
+          food, parking
+        type: string
+      event_status:
+        column: event_status
+        description: "the status of the event. Values: Closed / Open/ Planning \n\
+          commonsense evidence: \n\x95 Closed: It means that the event is closed.\
+          \ The spent and the remaining won't change anymore.\n\x95 Open: It means\
+          \ that the event is already opened. The spent and the remaining will change\
+          \ with new expenses.\n\x95 Planning: The event is not started yet but is\
+          \ planning. The spent and the remaining won't change at this stage"
+        display_name: event status
+        type: string
+      link_to_event:
+        column: link_to_event
+        description: 'The unique identifier of the event to which the budget line
+          applies.. Values: References the Event table'
+        display_name: link to event
+        type: string
+      remaining:
+        column: remaining
+        description: "A value calculated as the amount budgeted minus the amount spent.\
+          \ Values: the unit is dollar \ncommonsense evidence: If the remaining <\
+          \ 0, it means that the cost has exceeded the budget"
+        type: number
+      spent:
+        column: spent
+        description: 'The total amount spent in the budgeted category for an event..
+          Values: the unit is dollar. This is summarized from the Expense table'
+        type: number
+      zero_budget_spent:
+        calculated: true
+        column: spent
+        description: Budget spent is zero
+        expression: '{spent} = 0'
+        type: boolean
+    primary_key:
+    - budget_id
+    source:
+      schema: public
+      table: budget
+  event:
+    fields:
+      closed_event:
+        calculated: true
+        column: status
+        description: Event status is Closed
+        expression: '{status} = ''Closed'''
+        type: boolean
+      event_date:
+        column: event_date
+        description: 'The date the event took place or is scheduled to take place.
+          Values: e.g. 2020-03-10T12:00:00'
+        display_name: event date
+        type: string
+      event_id:
+        column: event_id
+        description: A unique identifier for the event
+        display_name: event id
+        type: string
+      event_name:
+        column: event_name
+        description: event name
+        display_name: event name
+        type: string
+      event_year:
+        calculated: true
+        column: event_date
+        description: Year extracted from event date
+        expression: CAST(SUBSTR({event_date}, 1, 4) AS INTEGER)
+        type: number
+      game_event:
+        calculated: true
+        column: type
+        description: Event type is Game
+        expression: '{type} = ''Game'''
+        type: boolean
+      guest_speaker_event:
+        calculated: true
+        column: type
+        description: Event type is Guest Speaker
+        expression: '{type} = ''Guest Speaker'''
+        type: boolean
+      location:
+        column: location
+        description: Address where the event was held or is to be held or the name
+          of such a location
+        type: string
+      meeting_event:
+        calculated: true
+        column: type
+        description: Event type is Meeting
+        expression: '{type} = ''Meeting'''
+        type: boolean
+      notes:
+        column: notes
+        description: A free text field for any notes about the event
+        type: string
+      status:
+        column: status
+        description: 'One of three values indicating if the event is in planning,
+          is opened, or is closed. Values: Open/ Closed/ Planning'
+        type: string
+      type:
+        column: type
+        description: The kind of event, such as game, social, election
+        type: string
+    primary_key:
+    - event_id
+    source:
+      schema: public
+      table: event
+  expense:
+    fields:
+      approved:
+        column: approved
+        description: 'A true or false value indicating if the expense was approved.
+          Values: true/ false'
+        type: string
+      approved_expense:
+        calculated: true
+        column: approved
+        description: Expense is approved
+        expression: '{approved} = ''True'''
+        type: boolean
+      cost:
+        column: cost
+        description: 'The dollar amount of the expense. Values: the unit is dollar'
+        type: number
+      expense_date:
+        column: expense_date
+        description: 'The date the expense was incurred. Values: e.g. YYYY-MM-DD'
+        display_name: expense date
+        type: string
+      expense_description:
+        column: expense_description
+        description: A textual description of what the money was spend for
+        display_name: expense description
+        type: string
+      expense_id:
+        column: expense_id
+        description: unique id of income
+        display_name: expense id
+        type: string
+      expense_month:
+        calculated: true
+        column: expense_date
+        description: Month extracted from expense date
+        expression: CAST(SUBSTR({expense_date}, 5, 2) AS INTEGER)
+        type: number
+      link_to_budget:
+        column: link_to_budget
+        description: 'The unique identifier of the record in the Budget table that
+          indicates the expected total expenditure for a given category and event..
+          Values: References the Budget table'
+        display_name: link to budget
+        type: string
+      link_to_member:
+        column: link_to_member
+        description: The member who incurred the expense
+        display_name: link to member
+        type: string
+    primary_key:
+    - expense_id
+    source:
+      schema: public
+      table: expense
+  income:
+    fields:
+      amount:
+        column: amount
+        description: 'amount of funds. Values: the unit is dollar'
+        type: integer
+      date_received:
+        column: date_received
+        description: the date that the fund received
+        display_name: date received
+        type: string
+      income_id:
+        column: income_id
+        description: A unique identifier for each record of income
+        display_name: income id
+        type: string
+      link_to_member:
+        column: link_to_member
+        description: link to member
+        display_name: link to member
+        type: string
+      notes:
+        column: notes
+        description: A free-text value giving any needed details about the receipt
+          of funds
+        type: string
+      source:
+        column: source
+        description: A value indicating where the funds come from such as dues, or
+          the annual university allocation
+        type: string
+    primary_key:
+    - income_id
+    source:
+      schema: public
+      table: income
+  major:
+    fields:
+      college:
+        column: college
+        description: The name college that houses the department that offers the major
+        type: string
+      department:
+        column: department
+        description: The name of the department that offers the major
+        type: string
+      major_id:
+        column: major_id
+        description: A unique identifier for each major
+        display_name: major id
+        type: string
+      major_name:
+        column: major_name
+        description: major name
+        display_name: major name
+        type: string
+    primary_key:
+    - major_id
+    source:
+      schema: public
+      table: major
+  member:
+    fields:
+      email:
+        column: email
+        description: member's email
+        type: string
+      first_name:
+        column: first_name
+        description: member's first name
+        display_name: first name
+        type: string
+      full_name:
+        calculated: true
+        column: first_name
+        description: Full name of a member combining first and last name
+        expression: '{first_name} || '' '' || {last_name}'
+        type: string
+      last_name:
+        column: last_name
+        description: "member's last name. Values: commonsense evidence: \nfull name\
+          \ is first_name + last_name. e.g. A member's first name is Angela and last\
+          \ name is Sanders. Thus, his/her full name is Angela Sanders"
+        display_name: last name
+        type: string
+      link_to_major:
+        column: link_to_major
+        description: The unique identifier of the major of the member. References
+          the Major table
+        display_name: link to major
+        type: string
+      medium_tshirt_member:
+        calculated: true
+        column: position
+        description: Member with position Member and t-shirt size Medium
+        expression: '{position} = ''Member'' AND {t_shirt_size} = ''Medium'''
+        type: boolean
+      member_id:
+        column: member_id
+        description: unique id of member
+        display_name: member id
+        type: string
+      phone:
+        column: phone
+        description: The best telephone at which to contact the member
+        type: string
+      position:
+        column: position
+        description: The position the member holds in the club
+        type: string
+      t_shirt_size:
+        column: t_shirt_size
+        description: 'The size of tee shirt that member wants when shirts are ordered.
+          Values: commonsense evidence: usually the student ordered t-shirt with lager
+          size has bigger body shape'
+        type: string
+      zip:
+        column: zip
+        description: the zip code of the member's hometown
+        type: integer
+    primary_key:
+    - member_id
+    source:
+      schema: public
+      table: member
+  zip_code:
+    fields:
+      city:
+        column: city
+        description: The city to which the ZIP pertains
+        type: string
+      county:
+        column: county
+        description: The county to which the ZIP pertains
+        type: string
+      short_state:
+        column: short_state
+        description: The abbreviation of the state to which the ZIP pertains
+        display_name: short state
+        type: string
+      state:
+        column: state
+        description: The name of the state to which the ZIP pertains
+        type: string
+      type:
+        column: type
+        description: "The kind of ZIP code. Values: commonsense evidence: \r\n� Standard:\
+          \ the normal codes with which most people are familiar \r\n� PO Box: zip\
+          \ codes have post office boxes \r\n� Unique: zip codes that are assigned\
+          \ to individual organizations"
+        type: string
+      zip_code:
+        column: zip_code
+        description: The ZIP code itself. A five-digit number identifying a US post
+          office
+        display_name: zip code
+        type: integer
+    primary_key:
+    - zip_code
+    source:
+      schema: public
+      table: zip_code
+relationships:
+- cardinality: many_to_one
+  from_fields:
+  - link_to_event
+  from_model: attendance
+  name: attendance_link_to_event_to_event_event_id
+  to_fields:
+  - event_id
+  to_model: event
+- cardinality: many_to_one
+  from_fields:
+  - link_to_member
+  from_model: attendance
+  name: attendance_link_to_member_to_member_member_id
+  to_fields:
+  - member_id
+  to_model: member
+- cardinality: many_to_one
+  from_fields:
+  - link_to_event
+  from_model: budget
+  name: budget_link_to_event_to_event_event_id
+  to_fields:
+  - event_id
+  to_model: event
+- cardinality: many_to_one
+  from_fields:
+  - link_to_budget
+  from_model: expense
+  name: expense_link_to_budget_to_budget_budget_id
+  to_fields:
+  - budget_id
+  to_model: budget
+- cardinality: many_to_one
+  from_fields:
+  - link_to_member
+  from_model: expense
+  name: expense_link_to_member_to_member_member_id
+  to_fields:
+  - member_id
+  to_model: member
+- cardinality: many_to_one
+  from_fields:
+  - link_to_member
+  from_model: income
+  name: income_link_to_member_to_member_member_id
+  to_fields:
+  - member_id
+  to_model: member
+- cardinality: many_to_one
+  from_fields:
+  - link_to_major
+  from_model: member
+  name: member_link_to_major_to_major_major_id
+  to_fields:
+  - major_id
+  to_model: major
+- cardinality: one_to_one
+  from_fields:
+  - zip
+  from_model: member
+  name: member_zip_to_zip_code_zip_code
+  to_fields:
+  - zip_code
+  to_model: zip_code
+schema_version: 1
+views: {}

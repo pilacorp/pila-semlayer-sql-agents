@@ -1,0 +1,235 @@
+{
+ "metrics": [
+  {
+   "name": "max_q1",
+   "model": "qualifying",
+   "description": "Maximum value of the first qualifying period",
+   "aggregation": "max",
+   "field": "q1"
+  },
+  {
+   "name": "min_q2",
+   "model": "qualifying",
+   "description": "Minimum value of the second qualifying period",
+   "aggregation": "min",
+   "field": "q2"
+  },
+  {
+   "name": "max_constructor_points",
+   "model": "constructorresults",
+   "description": "Maximum points scored by a constructor",
+   "aggregation": "max",
+   "field": "points"
+  },
+  {
+   "name": "max_dob",
+   "model": "drivers",
+   "description": "Maximum date of birth (youngest driver)",
+   "aggregation": "max",
+   "field": "dob"
+  },
+  {
+   "name": "max_points",
+   "model": "results",
+   "description": "Maximum points scored",
+   "aggregation": "max",
+   "field": "points"
+  },
+  {
+   "name": "min_milliseconds",
+   "model": "laptimes",
+   "description": "Minimum lap time in milliseconds",
+   "aggregation": "min",
+   "field": "milliseconds"
+  },
+  {
+   "name": "avg_lap_time",
+   "model": "laptimes",
+   "description": "Average lap time in milliseconds",
+   "aggregation": "avg",
+   "field": "milliseconds"
+  },
+  {
+   "name": "max_wins_count",
+   "model": "driverstandings",
+   "description": "Maximum count of wins",
+   "expression": "MAX(COUNT({wins}))"
+  },
+  {
+   "name": "max_points_constructorstandings",
+   "model": "constructorstandings",
+   "description": "Maximum points in constructor standings",
+   "aggregation": "max",
+   "field": "points"
+  },
+  {
+   "name": "min_year",
+   "model": "races",
+   "description": "Minimum year (first race)",
+   "aggregation": "min",
+   "field": "year"
+  },
+  {
+   "name": "max_fastest_lap_speed",
+   "model": "results",
+   "description": "Maximum fastest lap speed",
+   "aggregation": "max",
+   "field": "fastestlapspeed"
+  },
+  {
+   "name": "max_points_results",
+   "model": "results",
+   "description": "Maximum points in results",
+   "aggregation": "max",
+   "field": "points"
+  },
+  {
+   "name": "min_year_dob",
+   "model": "drivers",
+   "description": "Minimum year of birth (oldest driver)",
+   "expression": "MIN(CAST(SUBSTR({dob}, 1, 4) AS INTEGER))"
+  },
+  {
+   "name": "max_dob_drivers",
+   "model": "drivers",
+   "description": "Maximum date of birth (youngest racer)",
+   "aggregation": "max",
+   "field": "dob"
+  },
+  {
+   "name": "count_statusid_3",
+   "model": "results",
+   "description": "Number of accidents (statusid = 3)",
+   "aggregation": "count",
+   "field": "resultid",
+   "filters": [
+    {
+     "field": "statusid",
+     "operator": "eq",
+     "value": 3
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "name": "full_name",
+   "model": "drivers",
+   "description": "Full name of the driver (forename + surname)",
+   "type": "string",
+   "expression": "{forename} || ' ' || {surname}"
+  },
+  {
+   "name": "finished_race",
+   "model": "results",
+   "description": "Driver finished the race (time is not empty)",
+   "type": "boolean",
+   "expression": "{time} IS NOT NULL"
+  },
+  {
+   "name": "bahrain_grand_prix",
+   "model": "races",
+   "description": "Bahrain Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Bahrain Grand Prix'"
+  },
+  {
+   "name": "malaysian_grand_prix",
+   "model": "races",
+   "description": "Malaysian Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Malaysian Grand Prix'"
+  },
+  {
+   "name": "silverstone_circuit",
+   "model": "circuits",
+   "description": "Silverstone Circuit",
+   "type": "boolean",
+   "expression": "{name} = 'Silverstone Circuit'"
+  },
+  {
+   "name": "marina_bay_street_circuit",
+   "model": "circuits",
+   "description": "Marina Bay Street Circuit",
+   "type": "boolean",
+   "expression": "{name} = 'Marina Bay Street Circuit'"
+  },
+  {
+   "name": "canadian_grand_prix",
+   "model": "races",
+   "description": "Canadian Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Canadian Grand Prix'"
+  },
+  {
+   "name": "spanish_grand_prix",
+   "model": "races",
+   "description": "Spanish Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Spanish Grand Prix'"
+  },
+  {
+   "name": "chinese_grand_prix",
+   "model": "races",
+   "description": "Chinese Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Chinese Grand Prix'"
+  },
+  {
+   "name": "australia_country",
+   "model": "circuits",
+   "description": "Circuit in Australia",
+   "type": "boolean",
+   "expression": "{country} = 'Australia'"
+  },
+  {
+   "name": "melbourne_location",
+   "model": "circuits",
+   "description": "Circuit in Melbourne",
+   "type": "boolean",
+   "expression": "{location} = 'Melbourne'"
+  },
+  {
+   "name": "british_nationality",
+   "model": "constructors",
+   "description": "British nationality",
+   "type": "boolean",
+   "expression": "{nationality} = 'British'"
+  },
+  {
+   "name": "american_nationality",
+   "model": "drivers",
+   "description": "American nationality",
+   "type": "boolean",
+   "expression": "{nationality} = 'American'"
+  },
+  {
+   "name": "race_291",
+   "model": "races",
+   "description": "Race with ID 291",
+   "type": "boolean",
+   "expression": "{raceid} = 291"
+  },
+  {
+   "name": "monaco_grand_prix",
+   "model": "races",
+   "description": "Monaco Grand Prix race",
+   "type": "boolean",
+   "expression": "{name} = 'Monaco Grand Prix'"
+  },
+  {
+   "name": "race_between_1980_2010",
+   "model": "races",
+   "description": "Race in year between 1980 and 2010",
+   "type": "boolean",
+   "expression": "{year} BETWEEN 1980 AND 2010"
+  },
+  {
+   "name": "position_less_than_20",
+   "model": "results",
+   "description": "Position less than 20",
+   "type": "boolean",
+   "expression": "{position} < 20"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "metrics": [
+  {
+   "name": "percentage_of_male_clients",
+   "model": "client",
+   "description": "Percentage of male clients among all clients",
+   "expression": "COUNT(CASE WHEN {gender} = 'M' THEN 1 END) * 100.0 / NULLIF(COUNT(*), 0)"
+  },
+  {
+   "name": "percentage_of_male_clients_weekly_statements",
+   "model": "client",
+   "description": "Percentage of male clients who requested weekly statements among clients who requested weekly statements",
+   "expression": "COUNT(CASE WHEN {gender} = 'M' AND {frequency} = 'POPLATEK TYDNE' THEN 1 END) * 100.0 / NULLIF(COUNT(CASE WHEN {frequency} = 'POPLATEK TYDNE' THEN 1 END), 0)"
+  },
+  {
+   "name": "unemployment_increment_rate",
+   "model": "district",
+   "description": "Unemployment increment rate in percentage from 2015 to 2016",
+   "expression": "(SUM({a13}) - SUM({a12})) * 100.0 / NULLIF(SUM({a12}), 0)"
+  },
+  {
+   "name": "growth_rate",
+   "model": "order",
+   "description": "Growth rate of sum of amounts from 1996 to 1997 in percentage",
+   "expression": "(SUM(CASE WHEN {date} LIKE '1997%' THEN {amount} END) - SUM(CASE WHEN {date} LIKE '1996%' THEN {amount} END)) * 100.0 / NULLIF(SUM(CASE WHEN {date} LIKE '1996%' THEN {amount} END), 0)"
+  },
+  {
+   "name": "percentage_of_accounts_by_condition",
+   "model": "loan",
+   "description": "Percentage of accounts by condition (status) based on total amount",
+   "expression": "SUM(CASE WHEN {status} = 'A' THEN {amount} END) * 100.0 / NULLIF(SUM({amount}), 0)"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "female",
+   "model": "client",
+   "description": "Female client",
+   "type": "boolean",
+   "expression": "{gender} = 'F'"
+  },
+  {
+   "name": "male",
+   "model": "client",
+   "description": "Male client",
+   "type": "boolean",
+   "expression": "{gender} = 'M'"
+  },
+  {
+   "name": "a11_average_salary",
+   "model": "district",
+   "description": "Average salary",
+   "type": "number",
+   "expression": "{a11}"
+  },
+  {
+   "name": "a3_region_name",
+   "model": "district",
+   "description": "Region name",
+   "type": "string",
+   "expression": "{a3}"
+  },
+  {
+   "name": "a4_inhabitants",
+   "model": "district",
+   "description": "Information about inhabitants",
+   "type": "string",
+   "expression": "{a4}"
+  },
+  {
+   "name": "a2_district_name",
+   "model": "district",
+   "description": "District name",
+   "type": "string",
+   "expression": "{a2}"
+  },
+  {
+   "name": "a12_unemployment_rate_2015",
+   "model": "district",
+   "description": "Unemployment rate in 2015",
+   "type": "number",
+   "expression": "{a12}"
+  },
+  {
+   "name": "a13_unemployment_rate_2016",
+   "model": "district",
+   "description": "Unemployment rate in 2016",
+   "type": "number",
+   "expression": "{a13}"
+  },
+  {
+   "name": "a15_crimes_1995",
+   "model": "district",
+   "description": "Number of committed crimes in 1995",
+   "type": "number",
+   "expression": "{a15}"
+  },
+  {
+   "name": "loan_status_d",
+   "model": "loan",
+   "description": "Loan contract running with client in debt",
+   "type": "boolean",
+   "expression": "{status} = 'D'"
+  },
+  {
+   "name": "loan_status_a",
+   "model": "loan",
+   "description": "Loan contract finished with no problems",
+   "type": "boolean",
+   "expression": "{status} = 'A'"
+  },
+  {
+   "name": "loan_status_c",
+   "model": "loan",
+   "description": "Loan contract running, ok so far",
+   "type": "boolean",
+   "expression": "{status} = 'C'"
+  },
+  {
+   "name": "loan_validity_more_than_12_months",
+   "model": "loan",
+   "description": "Loan validity more than 12 months",
+   "type": "boolean",
+   "expression": "{duration} > 12"
+  },
+  {
+   "name": "non_credit_card_withdraw",
+   "model": "trans",
+   "description": "Non-credit card withdrawal",
+   "type": "boolean",
+   "expression": "{type} = 'VYDAJ'"
+  },
+  {
+   "name": "credit_card_withdrawal",
+   "model": "trans",
+   "description": "Credit card withdrawal operation",
+   "type": "boolean",
+   "expression": "{operation} = 'VYBER KARTOU'"
+  },
+  {
+   "name": "january_1996",
+   "model": "trans",
+   "description": "Transaction in January 1996",
+   "type": "boolean",
+   "expression": "{date} LIKE '1996-01%'"
+  },
+  {
+   "name": "weekly_issuance",
+   "model": "account",
+   "description": "Account with weekly statement issuance",
+   "type": "boolean",
+   "expression": "{frequency} = 'POPLATEK TYDNE'"
+  }
+ ]
+}

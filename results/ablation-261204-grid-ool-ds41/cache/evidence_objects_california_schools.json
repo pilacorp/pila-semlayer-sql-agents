@@ -1,0 +1,130 @@
+{
+ "metrics": [
+  {
+   "name": "average_of_average_math",
+   "model": "satscores",
+   "description": "Average of average math scores across schools, computed as sum of average math scores divided by count of schools.",
+   "expression": "SUM({avgscrmath}) * 1.0 / NULLIF(COUNT(*), 0)"
+  },
+  {
+   "name": "excellence_rate",
+   "model": "satscores",
+   "description": "Excellence rate = NumGE1500 / NumTstTakr",
+   "expression": "SUM({numge1500}) * 1.0 / NULLIF(SUM({numtsttakr}), 0)"
+  },
+  {
+   "name": "eligible_free_rate_k12",
+   "model": "frpm",
+   "description": "Eligible free rate for K-12 = Free Meal Count (K-12) / Enrollment (K-12)",
+   "expression": "SUM({free_meal_count__k_12_}) * 1.0 / NULLIF(SUM({enrollment__k_12_}), 0)"
+  },
+  {
+   "name": "percent_eligible_free_k12",
+   "model": "frpm",
+   "description": "Percent (%) Eligible Free (K-12) = Free Meal Count (K-12) / Enrollment (K-12) * 100",
+   "expression": "SUM({free_meal_count__k_12_}) * 100.0 / NULLIF(SUM({enrollment__k_12_}), 0)"
+  },
+  {
+   "name": "eligible_free_rate_ages_5_17",
+   "model": "frpm",
+   "description": "Eligible free rates for students aged 5-17 = Free Meal Count (Ages 5-17) / Enrollment (Ages 5-17)",
+   "expression": "SUM({free_meal_count__ages_5_17_}) * 1.0 / NULLIF(SUM({enrollment__ages_5_17_}), 0)"
+  },
+  {
+   "name": "eligible_frpm_rate_k12",
+   "model": "frpm",
+   "description": "Eligible free or reduced price meal rate for K-12 = FRPM Count (K-12) / Enrollment (K-12)",
+   "expression": "SUM({frpm_count__k_12_}) * 1.0 / NULLIF(SUM({enrollment__k_12_}), 0)"
+  },
+  {
+   "name": "percent_eligible_frpm_ages_5_17",
+   "model": "frpm",
+   "description": "Percent (%) Eligible FRPM (Ages 5-17) = FRPM Count (Ages 5-17) / Enrollment (Ages 5-17) * 100",
+   "expression": "SUM({frpm_count__ages_5_17_}) * 100.0 / NULLIF(SUM({enrollment__ages_5_17_}), 0)"
+  },
+  {
+   "name": "total_enrollment",
+   "model": "frpm",
+   "description": "Total enrollment represented by Enrollment (K-12) + Enrollment (Ages 5-17)",
+   "expression": "SUM({enrollment__k_12_}) + SUM({enrollment__ages_5_17_})"
+  },
+  {
+   "name": "enrollment_difference",
+   "model": "frpm",
+   "description": "Difference between K-12 enrollment and ages 5-17 enrollment = Enrollment (K-12) - Enrollment (Ages 5-17)",
+   "expression": "SUM({enrollment__k_12_}) - SUM({enrollment__ages_5_17_})"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "non_chartered_school",
+   "model": "schools",
+   "description": "Non-chartered schools refer to schools whose Charter = 0",
+   "type": "boolean",
+   "expression": "{charter} = 0"
+  },
+  {
+   "name": "k12",
+   "model": "frpm",
+   "description": "K-12 refers to students in grades 1 through 12",
+   "type": "boolean",
+   "expression": "{low_grade} = 'K' AND {high_grade} = '12'"
+  },
+  {
+   "name": "elementary_school_district",
+   "model": "schools",
+   "description": "Elementary School District refers to DOC = 52",
+   "type": "boolean",
+   "expression": "{doc} = '52'"
+  },
+  {
+   "name": "unified_school_district",
+   "model": "schools",
+   "description": "Unified School District refers to DOC = 54",
+   "type": "boolean",
+   "expression": "{doc} = '54'"
+  },
+  {
+   "name": "does_not_offer_physical_building",
+   "model": "schools",
+   "description": "Does not offer physical building means Virtual = 'F'",
+   "type": "boolean",
+   "expression": "{virtual} = 'F'"
+  },
+  {
+   "name": "exclusively_virtual",
+   "model": "schools",
+   "description": "Exclusively virtual refers to Virtual = 'F'",
+   "type": "boolean",
+   "expression": "{virtual} = 'F'"
+  },
+  {
+   "name": "valid_charter_number",
+   "model": "schools",
+   "description": "Valid charter number means the number is not null",
+   "type": "boolean",
+   "expression": "{charternum} IS NOT NULL"
+  },
+  {
+   "name": "year_1980",
+   "model": "schools",
+   "description": "Between 1/1/1980 and 12/31/1980 means the year = 1980",
+   "type": "boolean",
+   "expression": "EXTRACT(YEAR FROM {opendate}) = 1980"
+  },
+  {
+   "name": "communication_number",
+   "model": "schools",
+   "description": "Communication number refers to phone number",
+   "type": "string",
+   "expression": "{phone}"
+  },
+  {
+   "name": "complete_address",
+   "model": "schools",
+   "description": "Complete address has Street, City, State, Zip code",
+   "type": "string",
+   "expression": "{street}, {city}, {state}, {zip}"
+  }
+ ]
+}

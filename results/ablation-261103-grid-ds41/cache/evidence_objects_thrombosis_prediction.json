@@ -1,0 +1,138 @@
+{
+ "metrics": [
+  {
+   "name": "avg_blood_albumin",
+   "model": "laboratory",
+   "description": "Average blood albumin level",
+   "aggregation": "avg",
+   "field": "alb"
+  },
+  {
+   "name": "patient_list",
+   "model": "examination",
+   "description": "List of distinct patient IDs",
+   "expression": "GROUP_CONCAT(DISTINCT {id})"
+  }
+ ],
+ "concepts": [
+  {
+   "name": "is_female",
+   "model": "patient",
+   "description": "Female patient",
+   "type": "boolean",
+   "expression": "{sex} = 'F'"
+  },
+  {
+   "name": "is_male",
+   "model": "patient",
+   "description": "Male patient",
+   "type": "boolean",
+   "expression": "{sex} = 'M'"
+  },
+  {
+   "name": "has_sle",
+   "model": "patient",
+   "description": "Diagnosed with SLE",
+   "type": "boolean",
+   "expression": "{diagnosis} = 'SLE'"
+  },
+  {
+   "name": "has_aps",
+   "model": "patient",
+   "description": "Diagnosed with APS",
+   "type": "boolean",
+   "expression": "{diagnosis} = 'APS'"
+  },
+  {
+   "name": "has_symptoms",
+   "model": "examination",
+   "description": "Symptoms observed",
+   "type": "boolean",
+   "expression": "{symptoms} IS NOT NULL"
+  },
+  {
+   "name": "has_no_recorded_data",
+   "model": "patient",
+   "description": "No data recorded",
+   "type": "boolean",
+   "expression": "{description} IS NULL"
+  },
+  {
+   "name": "plt_above_400",
+   "model": "laboratory",
+   "description": "Platelet count greater than 400",
+   "type": "boolean",
+   "expression": "{plt} > 400"
+  },
+  {
+   "name": "tbil_abnormal",
+   "model": "laboratory",
+   "description": "Total bilirubin not within normal range",
+   "type": "boolean",
+   "expression": "{t_bil} >= 2.0"
+  },
+  {
+   "name": "hgb_normal",
+   "model": "laboratory",
+   "description": "Normal hemoglobin level",
+   "type": "boolean",
+   "expression": "{hgb} > 10 AND {hgb} < 17"
+  },
+  {
+   "name": "igg_high",
+   "model": "laboratory",
+   "description": "IgG higher than normal",
+   "type": "boolean",
+   "expression": "{igg} >= 2000"
+  },
+  {
+   "name": "igg_normal",
+   "model": "laboratory",
+   "description": "Normal IgG level",
+   "type": "boolean",
+   "expression": "{igg} > 900 AND {igg} < 2000"
+  },
+  {
+   "name": "crp_abnormal",
+   "model": "laboratory",
+   "description": "Abnormal C-reactive protein",
+   "type": "boolean",
+   "expression": "{crp} = '+'"
+  },
+  {
+   "name": "sm_normal",
+   "model": "laboratory",
+   "description": "Normal anti-SM level",
+   "type": "boolean",
+   "expression": "{sm} IN ('-', '+-')"
+  },
+  {
+   "name": "no_thrombosis",
+   "model": "examination",
+   "description": "Does not have thrombosis",
+   "type": "boolean",
+   "expression": "{thrombosis} = 0"
+  },
+  {
+   "name": "centromea_normal",
+   "model": "laboratory",
+   "description": "Normal level of anti-centromere",
+   "type": "boolean",
+   "expression": "{centromea} IN ('-', '+-')"
+  },
+  {
+   "name": "ssb_normal",
+   "model": "laboratory",
+   "description": "Normal level of anti-SSB",
+   "type": "boolean",
+   "expression": "{ssb} IN ('-', '+-')"
+  },
+  {
+   "name": "got_abnormal",
+   "model": "laboratory",
+   "description": "Abnormal level of glutamic oxaloacetic transaminase",
+   "type": "boolean",
+   "expression": "{got} >= 60"
+  }
+ ]
+}

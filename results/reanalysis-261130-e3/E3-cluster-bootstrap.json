@@ -1,0 +1,376 @@
+{
+ "n_per_db": {
+  "california_schools": 9,
+  "card_games": 22,
+  "codebase_community": 26,
+  "debit_card_specializing": 6,
+  "european_football_2": 9,
+  "financial": 10,
+  "formula_1": 30,
+  "student_club": 32,
+  "superhero": 32,
+  "thrombosis_prediction": 12,
+  "toxicology": 5
+ },
+ "series": {
+  "ds41": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": 19.721502590673577,
+    "ci95": [
+     14.8639896373057,
+     24.54663212435233
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": 19.721502590673577,
+    "ci95": [
+     12.012987012987013,
+     24.47089947089947
+    ]
+   },
+   "per_db": {
+    "california_schools": 31.25,
+    "card_games": 31.25,
+    "codebase_community": 22.35576923076923,
+    "debit_card_specializing": -31.25,
+    "european_football_2": 5.555555555555555,
+    "financial": 29.375,
+    "formula_1": 22.5,
+    "student_club": 25.9765625,
+    "superhero": 18.5546875,
+    "thrombosis_prediction": 10.416666666666666,
+    "toxicology": -25.0
+   },
+   "lodo": {
+    "california_schools": 19.157608695652176,
+    "card_games": 18.23830409356725,
+    "codebase_community": 19.311377245508982,
+    "debit_card_specializing": 21.356951871657753,
+    "european_football_2": 20.414402173913043,
+    "financial": 19.193989071038253,
+    "formula_1": 19.210122699386503,
+    "student_club": 18.47826086956522,
+    "superhero": 19.953416149068325,
+    "thrombosis_prediction": 20.33839779005525,
+    "toxicology": 20.91090425531915
+   }
+  },
+  "qwen": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": 15.965025906735752,
+    "ci95": [
+     11.33419689119171,
+     20.69300518134715
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": 15.965025906735752,
+    "ci95": [
+     9.722222222222223,
+     19.98005319148936
+    ]
+   },
+   "per_db": {
+    "california_schools": 19.444444444444443,
+    "card_games": 22.443181818181817,
+    "codebase_community": 23.317307692307693,
+    "debit_card_specializing": -20.833333333333332,
+    "european_football_2": 6.25,
+    "financial": 18.75,
+    "formula_1": 14.166666666666666,
+    "student_club": 23.6328125,
+    "superhero": 16.6015625,
+    "thrombosis_prediction": 4.166666666666667,
+    "toxicology": -15.0
+   },
+   "lodo": {
+    "california_schools": 15.794836956521738,
+    "card_games": 15.131578947368421,
+    "codebase_community": 14.820359281437126,
+    "debit_card_specializing": 17.14572192513369,
+    "european_football_2": 16.440217391304348,
+    "financial": 15.812841530054644,
+    "formula_1": 16.29601226993865,
+    "student_club": 14.440993788819876,
+    "superhero": 15.838509316770187,
+    "thrombosis_prediction": 16.747237569060772,
+    "toxicology": 16.788563829787233
+   }
+  },
+  "haiku": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": 7.41580310880829,
+    "ci95": [
+     1.9753886010362696,
+     12.953367875647666
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": 7.41580310880829,
+    "ci95": [
+     -2.6092233009708736,
+     14.788385826771652
+    ]
+   },
+   "per_db": {
+    "california_schools": 25.0,
+    "card_games": 10.511363636363637,
+    "codebase_community": -7.211538461538462,
+    "debit_card_specializing": -29.166666666666668,
+    "european_football_2": -2.0833333333333335,
+    "financial": 9.375,
+    "formula_1": 23.125,
+    "student_club": 19.3359375,
+    "superhero": 6.640625,
+    "thrombosis_prediction": -2.0833333333333335,
+    "toxicology": -47.5
+   },
+   "lodo": {
+    "california_schools": 6.555706521739131,
+    "card_games": 7.017543859649122,
+    "codebase_community": 9.69311377245509,
+    "debit_card_specializing": 8.58957219251337,
+    "european_football_2": 7.880434782608695,
+    "financial": 7.308743169398907,
+    "formula_1": 4.524539877300613,
+    "student_club": 5.046583850931677,
+    "superhero": 7.569875776397516,
+    "thrombosis_prediction": 8.045580110497237,
+    "toxicology": 8.876329787234043
+   }
+  },
+  "luna": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": -8.387305699481866,
+    "ci95": [
+     -13.503886010362695,
+     -3.270725388601036
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": -8.387305699481866,
+    "ci95": [
+     -19.754464285714285,
+     1.5885416666666665
+    ]
+   },
+   "per_db": {
+    "california_schools": 9.722222222222221,
+    "card_games": 8.522727272727273,
+    "codebase_community": -31.490384615384617,
+    "debit_card_specializing": -51.041666666666664,
+    "european_football_2": 1.3888888888888888,
+    "financial": -19.375,
+    "formula_1": 9.791666666666666,
+    "student_club": -4.296875,
+    "superhero": -16.9921875,
+    "thrombosis_prediction": 4.6875,
+    "toxicology": -51.25
+   },
+   "lodo": {
+    "california_schools": -9.273097826086957,
+    "card_games": -10.562865497076023,
+    "codebase_community": -4.790419161676646,
+    "debit_card_specializing": -7.018716577540107,
+    "european_football_2": -8.865489130434783,
+    "financial": -7.786885245901639,
+    "formula_1": -11.733128834355828,
+    "student_club": -9.200310559006212,
+    "superhero": -6.6770186335403725,
+    "thrombosis_prediction": -9.25414364640884,
+    "toxicology": -7.247340425531915
+   }
+  },
+  "haiku-ds41": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": -12.305699481865284,
+    "ci95": [
+     -17.58419689119171,
+     -6.962435233160622
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": -12.305699481865284,
+    "ci95": [
+     -19.391025641025642,
+     -6.048387096774194
+    ]
+   },
+   "per_db": {
+    "california_schools": -6.25,
+    "card_games": -20.738636363636363,
+    "codebase_community": -29.567307692307693,
+    "debit_card_specializing": 2.0833333333333335,
+    "european_football_2": -7.638888888888889,
+    "financial": -20.0,
+    "formula_1": 0.625,
+    "student_club": -6.640625,
+    "superhero": -11.9140625,
+    "thrombosis_prediction": -12.5,
+    "toxicology": -22.5
+   },
+   "lodo": {
+    "california_schools": -12.601902173913043,
+    "card_games": -11.220760233918128,
+    "codebase_community": -9.618263473053892,
+    "debit_card_specializing": -12.767379679144385,
+    "european_football_2": -12.533967391304348,
+    "financial": -11.885245901639344,
+    "formula_1": -14.68558282208589,
+    "student_club": -13.43167701863354,
+    "superhero": -12.383540372670808,
+    "thrombosis_prediction": -12.292817679558011,
+    "toxicology": -12.034574468085106
+   }
+  },
+  "luna-ds41": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": -28.10880829015544,
+    "ci95": [
+     -34.2940414507772,
+     -22.020725388601036
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": -28.10880829015544,
+    "ci95": [
+     -37.906976744186046,
+     -18.05939226519337
+    ]
+   },
+   "per_db": {
+    "california_schools": -21.52777777777778,
+    "card_games": -22.727272727272727,
+    "codebase_community": -53.84615384615385,
+    "debit_card_specializing": -19.791666666666668,
+    "european_football_2": -4.166666666666667,
+    "financial": -48.75,
+    "formula_1": -12.708333333333334,
+    "student_club": -30.2734375,
+    "superhero": -35.546875,
+    "thrombosis_prediction": -5.729166666666667,
+    "toxicology": -26.25
+   },
+   "lodo": {
+    "california_schools": -28.43070652173913,
+    "card_games": -28.801169590643276,
+    "codebase_community": -24.101796407185628,
+    "debit_card_specializing": -28.37566844919786,
+    "european_football_2": -29.279891304347824,
+    "financial": -26.98087431693989,
+    "formula_1": -30.94325153374233,
+    "student_club": -27.678571428571427,
+    "superhero": -26.630434782608695,
+    "thrombosis_prediction": -29.59254143646409,
+    "toxicology": -28.158244680851062
+   }
+  },
+  "ds41-qwen": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": 3.756476683937824,
+    "ci95": [
+     -0.7124352331606217,
+     8.387305699481866
+    ],
+    "ci_excludes_0": false
+   },
+   "cluster_bootstrap": {
+    "pp": 3.756476683937824,
+    "ci95": [
+     0.8035714285714285,
+     6.60377358490566
+    ]
+   },
+   "per_db": {
+    "california_schools": 11.805555555555555,
+    "card_games": 8.806818181818182,
+    "codebase_community": -0.9615384615384616,
+    "debit_card_specializing": -10.416666666666666,
+    "european_football_2": -0.6944444444444444,
+    "financial": 10.625,
+    "formula_1": 8.333333333333334,
+    "student_club": 2.34375,
+    "superhero": 1.953125,
+    "thrombosis_prediction": 6.25,
+    "toxicology": -10.0
+   },
+   "lodo": {
+    "california_schools": 3.3627717391304346,
+    "card_games": 3.1067251461988303,
+    "codebase_community": 4.491017964071856,
+    "debit_card_specializing": 4.211229946524064,
+    "european_football_2": 3.974184782608696,
+    "financial": 3.3811475409836067,
+    "formula_1": 2.914110429447853,
+    "student_club": 4.037267080745342,
+    "superhero": 4.114906832298137,
+    "thrombosis_prediction": 3.591160220994475,
+    "toxicology": 4.122340425531915
+   }
+  },
+  "ds41 layer main d": {
+   "question_bootstrap": {
+    "n": 193,
+    "pp": 3.4326424870466323,
+    "ci95": [
+     0.9067357512953367,
+     6.023316062176166
+    ],
+    "ci_excludes_0": true
+   },
+   "cluster_bootstrap": {
+    "pp": 3.4326424870466323,
+    "ci95": [
+     1.2907608695652173,
+     5.347222222222222
+    ]
+   },
+   "per_db": {
+    "california_schools": 4.166666666666667,
+    "card_games": 5.681818181818182,
+    "codebase_community": 2.4038461538461537,
+    "debit_card_specializing": -8.333333333333334,
+    "european_football_2": 11.11111111111111,
+    "financial": 11.25,
+    "formula_1": 1.6666666666666667,
+    "student_club": 3.515625,
+    "superhero": 5.078125,
+    "thrombosis_prediction": 2.0833333333333335,
+    "toxicology": -15.0
+   },
+   "lodo": {
+    "california_schools": 3.3967391304347827,
+    "card_games": 3.1432748538011697,
+    "codebase_community": 3.592814371257485,
+    "debit_card_specializing": 3.8101604278074865,
+    "european_football_2": 3.057065217391304,
+    "financial": 3.0054644808743167,
+    "formula_1": 3.7576687116564416,
+    "student_club": 3.4161490683229814,
+    "superhero": 3.1055900621118013,
+    "thrombosis_prediction": 3.522099447513812,
+    "toxicology": 3.922872340425532
+   }
+  }
+ },
+ "order_full": [
+  "ds41",
+  "qwen",
+  "haiku",
+  "luna"
+ ],
+ "order_changes_when_dropping": {}
+}

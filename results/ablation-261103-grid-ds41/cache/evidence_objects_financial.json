@@ -1,0 +1,61 @@
+{
+ "metrics": [],
+ "concepts": [
+  {
+   "name": "is_female",
+   "model": "client",
+   "description": "Indicates if the client is female.",
+   "type": "boolean",
+   "expression": "{gender} = 'F'"
+  },
+  {
+   "name": "is_male",
+   "model": "client",
+   "description": "Indicates if the client is male.",
+   "type": "boolean",
+   "expression": "{gender} = 'M'"
+  },
+  {
+   "name": "monthly_issuance",
+   "model": "account",
+   "description": "Indicates if the account frequency is monthly issuance.",
+   "type": "boolean",
+   "expression": "{frequency} = 'POPLATEK MESICNE'"
+  },
+  {
+   "name": "issuance_after_transaction",
+   "model": "account",
+   "description": "Indicates if the account frequency is issuance after transaction.",
+   "type": "boolean",
+   "expression": "{frequency} = 'POPLATEK PO OBRATU'"
+  },
+  {
+   "name": "is_owner",
+   "model": "disp",
+   "description": "Indicates if the disposition type is owner, eligible for loans.",
+   "type": "boolean",
+   "expression": "{type} = 'OWNER'"
+  },
+  {
+   "name": "is_cash_withdrawal",
+   "model": "trans",
+   "description": "Indicates if the transaction operation is cash withdrawal.",
+   "type": "boolean",
+   "expression": "{operation} = 'VYBER'"
+  },
+  {
+   "name": "status_running_ok",
+   "model": "loan",
+   "description": "Indicates if the loan status is running contract, OK so far.",
+   "type": "boolean",
+   "expression": "{status} = 'C'"
+  },
+  {
+   "name": "status_running_debt",
+   "model": "loan",
+   "description": "Indicates if the loan status is running contract, client in debt.",
+   "type": "boolean",
+   "expression": "{status} = 'D'"
+  }
+ ]
+}
