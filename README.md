@@ -98,3 +98,9 @@ logs, are derived from it and are shared under the same license (CC BY-SA 4.0, h
   The values for the other models' layer arms are not measurements.
 - `r3_answer_text_check.py` and the tier-2 strict re-execution need the BIRD databases and are not shipped; their
   per-turn outputs are.
+
+## License
+
+- Code (`*.py`, `reanalysis/`, `rederive/`, `grounded_bench/`): Apache License 2.0, see `LICENSE`.
+- Data derived from BIRD mini-dev (`data/`, and the question text, gold SQL and gold rows inside the logs):
+  CC BY-SA 4.0, as stated in the BIRD section above.
