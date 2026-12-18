@@ -17,7 +17,7 @@ recompute any table. The agent/product code, its system prompts and model creden
 | `results/reanalysis-261201-r2/` | round 2, seed 0: strict robustness (M2), strict raw arm of DeepSeek/Qwen from pre-grid runs (M2.5), X1 gap uncertainty (M3), off-topic counts and E4 transitions (M4.1, M3.4), E4 with a same-day control (O2) |
 | `results/ablation-261204-grid-ool-ds41/cache/` | tier-2 layers (objects distilled from the tier-2 questions' evidence), same layout; identical for all four models |
 | `results/reanalysis-261204-tier2/` | round 3, seed 0: tier-2 grid (`tier2_grid.{json,md}`), tier-2 strict re-execution per turn (`E1-turns.jsonl`), last-query bound, answer-text check (R1; see note below) |
-| `results/rederive-261201/` | independent re-derivation (M1): `strict-turns.jsonl` = every grid turn's SQL re-executed and scored by a separate scorer; `values-*.json` = numbers recomputed from it and from the logs |
+| `results/rederive-261201/` | separate re-derivation (M1, an internal check): `strict-turns.jsonl` = every grid turn's SQL re-executed and scored by a separate scorer; `values-*.json` = numbers recomputed from it and from the logs |
 | `*.py`, `reanalysis/*.py`, `rederive/*.py` | analysis scripts |
 
 Grid runs (raw + layer run 1 / layer run 2):
@@ -47,8 +47,9 @@ Removed before release: the product grader's `confidence_items`/`confidence_reas
 
 ## Scoring
 
-- Relaxed (headline): the gold row set equals the row set of some projection, of at most 8 columns, of the
-  predicted result; numbers rounded to 4 decimals, strings stripped (`reanalysis/scoring_functions.py`, `rows_match`).
+- Relaxed (headline): the gold row set equals the row set of some projection of the predicted columns; a prediction
+  with more than 8 columns counts as wrong; numbers rounded to 4 decimals, strings stripped
+  (`reanalysis/scoring_functions.py`, `rows_match`).
 - Strict (BIRD EX): predicted row set == gold row set (`strict_bird`).
 - Per question, layer = mean of its two runs (0, 0.5, 1), raw = one run. Accuracy over all 193 questions; a turn
   without a successful query counts as wrong. Bootstrap: 10,000 resamples, paired by question, 95% percentile;
