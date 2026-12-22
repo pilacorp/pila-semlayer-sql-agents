@@ -78,7 +78,7 @@ Removed before release: the product grader's `confidence_items`/`confidence_reas
 Tables of the paper, from the shipped per-turn table (needs numpy):
 
 ```sh
-cd answer_scoring && python3 gap_table.py && python3 mechanisms.py && python3 other_effects.py && python3 score_judges.py
+cd answer_scoring && python3 gap_table.py && python3 mechanisms.py && python3 other_effects.py && python3 score_judges.py && python3 second_reading.py
 ```
 
 The rest of this section recomputes the earlier last-query tables. Python >= 3.9, standard library only (PyYAML for E2 and tier 2, sqlglot for the tier-2 divides split). Bootstrap p-values (Holm) match the shipped
@@ -128,5 +128,5 @@ logs, are derived from it and are shared under the same license (CC BY-SA 4.0, h
 ## License
 
 - Code (`*.py`, `reanalysis/`, `rederive/`, `grounded_bench/`, `answer_scoring/`): Apache License 2.0, see `LICENSE`.
-- Data derived from BIRD mini-dev (`data/`, `answer_scoring/judge/graded_answers.jsonl`, and the question text, gold SQL and gold rows inside the logs):
+- Data derived from BIRD mini-dev (`data/`, `answer_scoring/judge/*.jsonl`, and the question text, gold SQL and gold rows inside the logs):
   CC BY-SA 4.0, as stated in the BIRD section above.

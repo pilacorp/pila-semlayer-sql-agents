@@ -12,11 +12,12 @@ Re-scores the logged grid turns by the agent's written answer. No model is calle
 | `other_effects.py` | Cost of unanswered turns; content main effects under both rules |
 | `judge/graded_answers.jsonl` | 1,410 answers with both judges' labels: C right, W wrong, U undecidable. `judge/prompt.txt` is the instruction |
 | `score_judges.py` | Judge agreement, errors of the text rule and the corrected drop, gaps from judged answers |
+| `second_reading.py` | Second blind reading of 200 of those answers by two Claude Opus 5.6 readers: agreement, corrected drop with their grades. Data in `judge/second_reading.jsonl`, instruction in `judge/second_reading_prompt.txt` |
 | `chance_matches.py` | How often an answer contains another question's gold value; needs the turn logs and PostgreSQL |
 | `question_flags.json` | Questions whose joins the layer refuses, whose gold query looks wrong, or which the Arcwise-Plat release corrects |
 
 ```sh
-python3 gap_table.py; python3 mechanisms.py; python3 other_effects.py; python3 score_judges.py
+python3 gap_table.py; python3 mechanisms.py; python3 other_effects.py; python3 score_judges.py; python3 second_reading.py
 ```
 
 Fields in `turn_flags.jsonl.gz`: `relaxed` and `strict` score the last successful query; `in_text` says whether the logged
