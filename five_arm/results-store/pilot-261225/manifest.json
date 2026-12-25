@@ -1,0 +1,573 @@
+{
+ "run": "pilot-261225",
+ "sessions": {
+  "261225-000135-ds41": {
+   "git_commit": "b620043bfd2bfad160187313171dd4230b28a1ba",
+   "git_dirty": false,
+   "engine_commit": "be9df52b90b2c8a1bcc35d815683e746ef6139ba",
+   "config": {
+    "model": "deepseek-v4.1-flash",
+    "base_url": "https://opencode.ai/zen/go/v1",
+    "decoding": {
+     "temperature": 0.0,
+     "max_tokens": 8000
+    },
+    "arms": [
+     "raw",
+     "raw_full",
+     "sem",
+     "sem_full"
+    ],
+    "questions": "pilot",
+    "question_ids": [
+     46,
+     128,
+     260,
+     356,
+     578,
+     781,
+     846,
+     1030,
+     1267,
+     1387,
+     1483
+    ],
+    "replicate": 1,
+    "workers": 5,
+    "max_turns": 2000,
+    "order_seed": 20261224,
+    "attempts": 3,
+    "layer_cache": "results/ablation-261103-grid-ds41/cache"
+   },
+   "hashes": {
+    "agent_code": "205d728fd37778db684ce7d7ed688fcb4c418bea09f7e47f6bf87879f0ff7f82",
+    "per_db_arm": {
+     "formula_1/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "bf0d5c69de0e90f64b4a901a0f351da421dcf6c0da0c9d8f27646bdbe008b441"
+     },
+     "california_schools/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "f73b3df0e0f38460ed3e8a2e8466892bedc5c639e081953acd34b8bb279f5ba0"
+     },
+     "financial/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "87c7acec5210e5efe06299d51e37e15ddac60c92a1d42bbe9645344f21e0703e"
+     },
+     "student_club/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "d43c903f17b4711224230e1ba73a766fb27b6c98ec83abe1ddbbf51a9c70ed58"
+     },
+     "european_football_2/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "7d860979c7e68b8f1834d3933bca999b65a3bda1b6f15ceb2131e9e80f11fa4d"
+     },
+     "superhero/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "6e0d70f4a2777df5b9f6ecf7a319f11e05278e73ee3815cf29d798450fdb448a"
+     },
+     "toxicology/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "b721c1f01c213450d7fb9ab9a973d1b6c193e5a723ed637822e87ce4e197c89c"
+     },
+     "card_games/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "ece5291307c2fcdca17cd078b3cd9b51b6e67390c1645b02bc597fbf78720baf"
+     },
+     "thrombosis_prediction/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "4a0217fbf011d240562cda4556138e464417439ecd1c0b318e535bdc381f3af0"
+     },
+     "toxicology/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "eaa72d3c54f063d4760ab27a3320a023013cfccca51c967113377babcbd64a9c"
+     },
+     "formula_1/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "f88116c8ea331139cce10f63c15044e3532ad9f973c230b1e527faac7e6efb98"
+     },
+     "codebase_community/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "d527b95ef7a02573f7a9cb14547620c04ce1bd1e139eb2d8a865ecc4216a26b5"
+     },
+     "card_games/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "2ee78f2d867714b996f1ec6ec5d2a1e9894f65d54a9e8724149d9562999d1d7e"
+     },
+     "card_games/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "ce7ac6aef21c2d5521b0da33c98a7aa478b9d3f68267b14225dd158048696428"
+     },
+     "european_football_2/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "653c9dac1538988588533c3d9ff74e82b63a5e4234d6dc9acd90c3a794aaf32a"
+     },
+     "thrombosis_prediction/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "c21445b6b382df43049aea757a35e3d0334859bb0b9f99563287c48566363ae7"
+     },
+     "debit_card_specializing/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "645d8197583d20b77a32d2f2b303241abb572e9d59b131b7e1e5a1484c0a8be8"
+     },
+     "financial/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "2dd603d70b210544e954df54613e8688218837b06635d6abfbe28dbe039ea690"
+     },
+     "european_football_2/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "9819b2a515eeda6782a936cef074162236617613eed428ef624a1d2670ac5752"
+     },
+     "debit_card_specializing/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "2a61843a47718f2cc97a59da33fbe9f3281815078e387dacb7506c4f1ca344bd"
+     },
+     "codebase_community/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "513d07f955dd41a1abc8b58efac4291a9da9677cd6c77487ffcf2537f2db1197"
+     },
+     "student_club/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "4730109b0078ac64a6c5e0d18341f8271c6f97bce3593eee89f4a48dd1c414bc"
+     },
+     "financial/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "1e81eed6b48b0bda33aac2edc84a15f5e805f8958f043b67b01777daa65ca73c"
+     },
+     "codebase_community/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "0161684979dbf78a219a2bd6b7e2e8a35432d5b3912138f7fca04ae3a86ef448"
+     },
+     "debit_card_specializing/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "7cc49c5c4cc919b00f4c518c9d9d4d8f3b84bc6b0835454ab2e0b60ef1987cd7"
+     },
+     "toxicology/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "cf48384d3deff1678670c0394678918116fbb78352f9660bfc64cb6c6b17ccb8"
+     },
+     "superhero/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "1f84e3bb750a02832e05d3f1c553ce9af9a8fd9f6d605abaf6508c16c58004b8"
+     },
+     "superhero/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "7a95e2b50fdceecdf17568030111cb1f962b8fd8336da11acaeed0527357c318"
+     },
+     "debit_card_specializing/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "607228971e3594d2cbf9a18983f3df6e9f9747e889dd247c6a400e1ed046f817"
+     },
+     "formula_1/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "cc953d6db2581651541a88033ed1faef28413bf319cb2234f01edc79e8c23294"
+     },
+     "california_schools/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "54e549badf2e55eae52286672c6949764c6eb3f45b9717aa59d26ca63df42c79"
+     },
+     "card_games/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "fe7003625258b8bf4570980d411660cf9a62ae8b62f4075bba50e9d909cc77ba"
+     },
+     "thrombosis_prediction/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "54daf27fc42bb150467ef04d6abe85b69b2ec8b53ca302e682773ae0a9ec047f"
+     },
+     "california_schools/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "6dd87b870d0377fd7aa2458a81f8fa22cbace68838537df81773811b8a06f5ea"
+     },
+     "toxicology/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "81ce59511686653774223723ee00af7c899c05dba5f5ffab082ff5103c67d610"
+     },
+     "student_club/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "996bacffe3974a84ab67cceb0621e29e29c0b8e805628bfca61caa152c898f95"
+     },
+     "superhero/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "711e2947a114792d4db60fade7e51d6e02e81800d50aa555d0a04aef9ce47de7"
+     },
+     "california_schools/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "541d42e00a050a1f092eb6e7fb76e0a1c448136f7ea438fb4565c18ea374cc7e"
+     },
+     "codebase_community/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "04019b48daaca51a6f67d6ee4a7eb92df136c82de208e4ab7a957ae4079bbc9f"
+     },
+     "thrombosis_prediction/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "9a223da2240aa85fb0ad370f231e04cd5357a7f3ad3234aaf62fe3e291cd8062"
+     },
+     "student_club/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "daa4a8a8f01bfe6a21f7ce839a0b865ea221cfaa07b3298242ad1bf03af62230"
+     },
+     "european_football_2/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "eb24b15471afb948dedf9d1b23219d10a2de29c9a5c7d3ac4b78dca5c3c212e3"
+     },
+     "formula_1/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "5fcfe7926485a24c84d1b06cba141740ff2273c2cb8689351d2a56257f2dc48b"
+     },
+     "financial/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "7c18cb4d187e847e756de97520de8c55ba1098f2a618ffc323b86400d210b1c5"
+     }
+    }
+   },
+   "versions": {
+    "python": "3.13.11",
+    "openai": "2.26.0",
+    "psycopg": "3.3.3",
+    "pydantic": "2.12.5",
+    "sqlglot": "29.0.1",
+    "numpy": "2.4.2"
+   },
+   "started_at": "2026-12-25T00:01:35+0700",
+   "planned_turns": 44,
+   "ended_at": "2026-12-25T00:07:24+0700",
+   "counts": {
+    "finished": 44,
+    "reused": 0,
+    "already_done": 0,
+    "failed_attempts": 0,
+    "given_up": 0
+   },
+   "stopped": null
+  },
+  "261225-000135-qwen": {
+   "git_commit": "b620043bfd2bfad160187313171dd4230b28a1ba",
+   "git_dirty": false,
+   "engine_commit": "be9df52b90b2c8a1bcc35d815683e746ef6139ba",
+   "config": {
+    "model": "qwen3.8-flash",
+    "base_url": "https://opencode.ai/zen/go/v1",
+    "decoding": {
+     "temperature": 0.0,
+     "max_tokens": 8000
+    },
+    "arms": [
+     "raw",
+     "raw_full",
+     "sem",
+     "sem_full"
+    ],
+    "questions": "pilot",
+    "question_ids": [
+     46,
+     128,
+     260,
+     356,
+     578,
+     781,
+     846,
+     1030,
+     1267,
+     1387,
+     1483
+    ],
+    "replicate": 1,
+    "workers": 5,
+    "max_turns": 2000,
+    "order_seed": 20261224,
+    "attempts": 3,
+    "layer_cache": "results/ablation-261103-grid-ds41/cache"
+   },
+   "hashes": {
+    "agent_code": "205d728fd37778db684ce7d7ed688fcb4c418bea09f7e47f6bf87879f0ff7f82",
+    "per_db_arm": {
+     "formula_1/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "bf0d5c69de0e90f64b4a901a0f351da421dcf6c0da0c9d8f27646bdbe008b441"
+     },
+     "california_schools/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "f73b3df0e0f38460ed3e8a2e8466892bedc5c639e081953acd34b8bb279f5ba0"
+     },
+     "financial/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "87c7acec5210e5efe06299d51e37e15ddac60c92a1d42bbe9645344f21e0703e"
+     },
+     "student_club/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "d43c903f17b4711224230e1ba73a766fb27b6c98ec83abe1ddbbf51a9c70ed58"
+     },
+     "european_football_2/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "7d860979c7e68b8f1834d3933bca999b65a3bda1b6f15ceb2131e9e80f11fa4d"
+     },
+     "superhero/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "6e0d70f4a2777df5b9f6ecf7a319f11e05278e73ee3815cf29d798450fdb448a"
+     },
+     "toxicology/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "b721c1f01c213450d7fb9ab9a973d1b6c193e5a723ed637822e87ce4e197c89c"
+     },
+     "card_games/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "ece5291307c2fcdca17cd078b3cd9b51b6e67390c1645b02bc597fbf78720baf"
+     },
+     "thrombosis_prediction/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "4a0217fbf011d240562cda4556138e464417439ecd1c0b318e535bdc381f3af0"
+     },
+     "toxicology/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "eaa72d3c54f063d4760ab27a3320a023013cfccca51c967113377babcbd64a9c"
+     },
+     "formula_1/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "f88116c8ea331139cce10f63c15044e3532ad9f973c230b1e527faac7e6efb98"
+     },
+     "codebase_community/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "d527b95ef7a02573f7a9cb14547620c04ce1bd1e139eb2d8a865ecc4216a26b5"
+     },
+     "card_games/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "2ee78f2d867714b996f1ec6ec5d2a1e9894f65d54a9e8724149d9562999d1d7e"
+     },
+     "card_games/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "ce7ac6aef21c2d5521b0da33c98a7aa478b9d3f68267b14225dd158048696428"
+     },
+     "european_football_2/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "653c9dac1538988588533c3d9ff74e82b63a5e4234d6dc9acd90c3a794aaf32a"
+     },
+     "thrombosis_prediction/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "c21445b6b382df43049aea757a35e3d0334859bb0b9f99563287c48566363ae7"
+     },
+     "debit_card_specializing/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "645d8197583d20b77a32d2f2b303241abb572e9d59b131b7e1e5a1484c0a8be8"
+     },
+     "financial/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "2dd603d70b210544e954df54613e8688218837b06635d6abfbe28dbe039ea690"
+     },
+     "european_football_2/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "9819b2a515eeda6782a936cef074162236617613eed428ef624a1d2670ac5752"
+     },
+     "debit_card_specializing/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "2a61843a47718f2cc97a59da33fbe9f3281815078e387dacb7506c4f1ca344bd"
+     },
+     "codebase_community/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "513d07f955dd41a1abc8b58efac4291a9da9677cd6c77487ffcf2537f2db1197"
+     },
+     "student_club/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "4730109b0078ac64a6c5e0d18341f8271c6f97bce3593eee89f4a48dd1c414bc"
+     },
+     "financial/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "1e81eed6b48b0bda33aac2edc84a15f5e805f8958f043b67b01777daa65ca73c"
+     },
+     "codebase_community/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "0161684979dbf78a219a2bd6b7e2e8a35432d5b3912138f7fca04ae3a86ef448"
+     },
+     "debit_card_specializing/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "7cc49c5c4cc919b00f4c518c9d9d4d8f3b84bc6b0835454ab2e0b60ef1987cd7"
+     },
+     "toxicology/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "cf48384d3deff1678670c0394678918116fbb78352f9660bfc64cb6c6b17ccb8"
+     },
+     "superhero/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "1f84e3bb750a02832e05d3f1c553ce9af9a8fd9f6d605abaf6508c16c58004b8"
+     },
+     "superhero/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "7a95e2b50fdceecdf17568030111cb1f962b8fd8336da11acaeed0527357c318"
+     },
+     "debit_card_specializing/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "607228971e3594d2cbf9a18983f3df6e9f9747e889dd247c6a400e1ed046f817"
+     },
+     "formula_1/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "cc953d6db2581651541a88033ed1faef28413bf319cb2234f01edc79e8c23294"
+     },
+     "california_schools/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "54e549badf2e55eae52286672c6949764c6eb3f45b9717aa59d26ca63df42c79"
+     },
+     "card_games/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "fe7003625258b8bf4570980d411660cf9a62ae8b62f4075bba50e9d909cc77ba"
+     },
+     "thrombosis_prediction/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "54daf27fc42bb150467ef04d6abe85b69b2ec8b53ca302e682773ae0a9ec047f"
+     },
+     "california_schools/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "6dd87b870d0377fd7aa2458a81f8fa22cbace68838537df81773811b8a06f5ea"
+     },
+     "toxicology/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "81ce59511686653774223723ee00af7c899c05dba5f5ffab082ff5103c67d610"
+     },
+     "student_club/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "996bacffe3974a84ab67cceb0621e29e29c0b8e805628bfca61caa152c898f95"
+     },
+     "superhero/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "711e2947a114792d4db60fade7e51d6e02e81800d50aa555d0a04aef9ce47de7"
+     },
+     "california_schools/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "541d42e00a050a1f092eb6e7fb76e0a1c448136f7ea438fb4565c18ea374cc7e"
+     },
+     "codebase_community/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "04019b48daaca51a6f67d6ee4a7eb92df136c82de208e4ab7a957ae4079bbc9f"
+     },
+     "thrombosis_prediction/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "9a223da2240aa85fb0ad370f231e04cd5357a7f3ad3234aaf62fe3e291cd8062"
+     },
+     "student_club/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "daa4a8a8f01bfe6a21f7ce839a0b865ea221cfaa07b3298242ad1bf03af62230"
+     },
+     "european_football_2/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "eb24b15471afb948dedf9d1b23219d10a2de29c9a5c7d3ac4b78dca5c3c212e3"
+     },
+     "formula_1/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "5fcfe7926485a24c84d1b06cba141740ff2273c2cb8689351d2a56257f2dc48b"
+     },
+     "financial/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "aa56dd10991946dcd128559d7fde8bd298047644f0df369aa9d1a8eb3e0eb957",
+      "catalog": "7c18cb4d187e847e756de97520de8c55ba1098f2a618ffc323b86400d210b1c5"
+     }
+    }
+   },
+   "versions": {
+    "python": "3.13.11",
+    "openai": "2.26.0",
+    "psycopg": "3.3.3",
+    "pydantic": "2.12.5",
+    "sqlglot": "29.0.1",
+    "numpy": "2.4.2"
+   },
+   "started_at": "2026-12-25T00:01:35+0700",
+   "planned_turns": 44,
+   "ended_at": "2026-12-25T00:06:19+0700",
+   "counts": {
+    "finished": 44,
+    "reused": 0,
+    "already_done": 0,
+    "failed_attempts": 0,
+    "given_up": 0
+   },
+   "stopped": null
+  }
+ },
+ "turns_sha256": "3b17f2eaa3cfae5af88c1e8c7f1e5cd814626182568df522b6983b692aaf2ce1",
+ "turns": 88
+}

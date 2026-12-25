@@ -1,0 +1,547 @@
+{
+"5": [
+"schools.is_exclusively_virtual"
+],
+"26": [],
+"36": [],
+"40": [],
+"45": [],
+"46": [
+"schools.is_state_special_school_doc"
+],
+"50": [],
+"72": [
+"schools.is_state_special_school_edops"
+],
+"83": [
+"frpm.is_multiple_provision_types",
+"schools.offers_magnet_program"
+],
+"89": [
+"account.issuance_after_transaction"
+],
+"92": [
+"client.is_female"
+],
+"93": [
+"client.is_male"
+],
+"112": [
+"client.is_female"
+],
+"128": [
+"client.is_female"
+],
+"136": [
+"account.monthly_issuance"
+],
+"149": [
+"disp.is_owner"
+],
+"159": [
+"trans.is_cash_withdrawal"
+],
+"189": [
+"client.is_female"
+],
+"192": [
+"account.issuance_after_transaction",
+"loan.status_running_debt",
+"loan.status_running_ok"
+],
+"236": [],
+"248": [
+"bond.is_triple_bond"
+],
+"249": [],
+"260": [
+"atom.is_bromine",
+"atom.is_phosphorus",
+"bond.is_triple_bond"
+],
+"268": [],
+"340": [
+"cards.incredibly_powerful_foils"
+],
+"347": [],
+"356": [
+"cards.infinite_power"
+],
+"366": [],
+"377": [
+"cards.subtype_other_than_angel"
+],
+"379": [
+"cards.duel_deck_a"
+],
+"383": [
+"cards.white_border",
+"legalities.banned_card"
+],
+"397": [
+"cards.available_in_paper_and_mtgo",
+"cards.black_border",
+"cards.frame_version_2003"
+],
+"405": [
+"sets.commander_block"
+],
+"407": [
+"cards.has_subtypes_and_supertypes",
+"foreign_data.german_language"
+],
+"409": [
+"cards.no_multiple_faces",
+"legalities.premodern_format"
+],
+"414": [
+"sets.base_set_size_180"
+],
+"422": [],
+"427": [
+"sets.known_as_archenemy"
+],
+"459": [
+"cards.highest_converted_mana_cost",
+"cards.serra_angel",
+"cards.shrine_keeper"
+],
+"466": [
+"cards.designed_by_adam",
+"set_translations.hauptset_zehnte_edition"
+],
+"468": [
+"sets.eighth_edition"
+],
+"472": [
+"set_translations.has_translation",
+"set_translations.italian_translation",
+"sets.ice_age_block"
+],
+"474": [
+"set_translations.has_translation",
+"set_translations.italian_translation",
+"sets.base_set_size_under_100"
+],
+"480": [
+"cards.ancestors_chosen",
+"foreign_data.italian_language"
+],
+"484": [
+"foreign_data.italian_language",
+"sets.coldsnap_set"
+],
+"522": [
+"cards.ranked_1st_on_edhrec",
+"legalities.banned_card"
+],
+"537": [],
+"539": [],
+"544": [],
+"547": [
+"posts.high_score_post",
+"users.elder_user"
+],
+"549": [],
+"555": [
+"posts.average_score"
+],
+"563": [],
+"567": [],
+"568": [
+"votes.vote_6347"
+],
+"572": [],
+"573": [],
+"576": [],
+"578": [],
+"581": [],
+"584": [],
+"587": [
+"posts.average_view_count"
+],
+"637": [
+"posts.no_comments_post"
+],
+"669": [
+"users.chl_user",
+"votes.first_vote_date"
+],
+"671": [
+"badges.first_badge_date"
+],
+"672": [
+"posts.favorite_count_4_or_more",
+"users.uk_location"
+],
+"678": [
+"posts.max_view_count",
+"users.harvey_motulsky_user"
+],
+"685": [],
+"694": [],
+"704": [
+"tags.sample_tag"
+],
+"705": [
+"comments.fine_you_win_comment"
+],
+"710": [
+"posts.one_comment_post"
+],
+"717": [
+"superhero.is_3d_man"
+],
+"719": [
+"superhero.is_tall",
+"superpower.has_super_strength"
+],
+"723": [
+"superhero.has_blue_eyes",
+"superpower.has_agility"
+],
+"724": [
+"superhero.has_blond_hair",
+"superhero.has_blue_eyes"
+],
+"732": [],
+"733": [
+"superhero.has_gold_eyes",
+"superhero.published_by_marvel"
+],
+"736": [],
+"737": [
+"superhero.is_copycat"
+],
+"739": [
+"superpower.has_death_touch"
+],
+"740": [
+"superhero.is_female"
+],
+"745": [
+"publisher.is_star_trek"
+],
+"747": [
+"superhero.has_no_full_name"
+],
+"750": [
+"superhero.average_weight",
+"superhero.is_female"
+],
+"751": [
+"superhero.is_male"
+],
+"765": [
+"superpower.has_stealth_power"
+],
+"766": [],
+"769": [
+"superhero.published_by_dark_horse"
+],
+"772": [
+"superhero.is_female",
+"superhero.published_by_dark_horse"
+],
+"773": [
+"superhero.same_eye_hair_skin_colour"
+],
+"779": [
+"superhero.is_amazo"
+],
+"781": [
+"superhero.has_amber_eyes"
+],
+"782": [
+"superhero.black_eyes_and_hair"
+],
+"785": [
+"superhero.neutral_alignment"
+],
+"792": [
+"superhero.is_abomination"
+],
+"794": [],
+"796": [
+"superhero.is_3d_man"
+],
+"797": [
+"superhero.has_blue_eyes",
+"superhero.has_brown_hair"
+],
+"798": [
+"superhero.is_hawkman",
+"superhero.is_karate_kid",
+"superhero.is_speedy"
+],
+"806": [
+"superhero.is_karen_beecher_duncan"
+],
+"822": [
+"superhero.has_green_skin",
+"superhero.is_villain"
+],
+"824": [
+"superpower.can_control_wind"
+],
+"825": [
+"superpower.has_phoenix_force"
+],
+"846": [],
+"847": [
+"qualifying.min_q2"
+],
+"859": [],
+"862": [
+"races.bahrain_grand_prix",
+"results.finished_race"
+],
+"865": [
+"drivers.full_name",
+"drivers.min_year_dob",
+"results.finished_race"
+],
+"869": [
+"constructorresults.max_constructor_points"
+],
+"875": [],
+"877": [
+"drivers.full_name",
+"drivers.max_dob",
+"drivers.max_dob_drivers",
+"results.finished_race"
+],
+"892": [
+"drivers.full_name"
+],
+"894": [
+"drivers.full_name",
+"laptimes.min_milliseconds"
+],
+"895": [
+"laptimes.avg_lap_time",
+"races.malaysian_grand_prix"
+],
+"897": [
+"drivers.full_name"
+],
+"902": [],
+"904": [
+"laptimes.min_milliseconds"
+],
+"906": [
+"races.min_year"
+],
+"910": [
+"circuits.silverstone_circuit"
+],
+"912": [
+"circuits.marina_bay_street_circuit"
+],
+"915": [
+"drivers.min_year_dob"
+],
+"928": [
+"drivers.full_name",
+"races.canadian_grand_prix"
+],
+"931": [
+"races.spanish_grand_prix",
+"results.max_fastest_lap_speed"
+],
+"933": [
+"races.chinese_grand_prix"
+],
+"937": [
+"races.chinese_grand_prix"
+],
+"945": [
+"circuits.australia_country"
+],
+"948": [
+"constructors.british_nationality",
+"constructorstandings.max_points_constructorstandings"
+],
+"950": [],
+"964": [
+"drivers.american_nationality"
+],
+"971": [
+"drivers.min_year_dob"
+],
+"994": [
+"races.monaco_grand_prix",
+"races.race_between_1980_2010"
+],
+"1002": [
+"drivers.full_name",
+"drivers.max_dob",
+"drivers.max_dob_drivers"
+],
+"1003": [
+"races.canadian_grand_prix"
+],
+"1029": [],
+"1030": [
+"match.is_2015_2016_season"
+],
+"1078": [],
+"1079": [
+"player.max_height"
+],
+"1080": [
+"player_attributes.is_left_foot_preferred",
+"player_attributes.is_low_attacking_work_rate"
+],
+"1098": [
+"team.is_ajax_team",
+"team_attributes.max_chancecreationpassing"
+],
+"1135": [
+"player_attributes.is_right_foot_preferred"
+],
+"1145": [
+"match.is_2015_2016_season"
+],
+"1146": [
+"match.max_away_team_goal"
+],
+"1153": [],
+"1166": [
+"examination.has_symptoms"
+],
+"1195": [
+"laboratory.avg_blood_albumin",
+"laboratory.plt_above_400",
+"patient.has_sle",
+"patient.is_female"
+],
+"1198": [
+"patient.has_aps",
+"patient.is_female"
+],
+"1225": [
+"laboratory.tbil_abnormal"
+],
+"1238": [
+"laboratory.hgb_normal",
+"patient.has_sle"
+],
+"1251": [
+"laboratory.igg_high"
+],
+"1252": [
+"examination.has_symptoms",
+"laboratory.igg_high",
+"laboratory.igg_normal"
+],
+"1256": [
+"laboratory.crp_abnormal",
+"patient.has_no_recorded_data"
+],
+"1267": [
+"examination.no_thrombosis"
+],
+"1275": [
+"patient.is_male"
+],
+"1281": [
+"laboratory.got_abnormal"
+],
+"1312": [],
+"1317": [
+"member.medium_t_shirt"
+],
+"1331": [],
+"1334": [
+"member.full_name"
+],
+"1344": [
+"income.fundraising_2019_09_14"
+],
+"1346": [],
+"1350": [],
+"1351": [],
+"1352": [
+"member.medium_t_shirt"
+],
+"1356": [],
+"1357": [
+"income.dues_paid_date"
+],
+"1361": [
+"expense.total_expense_value",
+"expense.total_pizza_cost"
+],
+"1362": [],
+"1368": [],
+"1371": [],
+"1375": [
+"member.full_name"
+],
+"1378": [
+"budget.max_budget_spent"
+],
+"1380": [
+"budget.total_food_spent",
+"budget.total_money_spent"
+],
+"1387": [
+"member.full_name"
+],
+"1389": [
+"expense.lowest_expense_cost"
+],
+"1392": [
+"income.max_source"
+],
+"1394": [],
+"1398": [
+"budget.max_advertisement_spent",
+"budget.max_budget_spent"
+],
+"1401": [],
+"1403": [
+"budget.min_negative_remaining"
+],
+"1404": [
+"expense.total_expense_value"
+],
+"1405": [
+"budget.total_budget_amount"
+],
+"1409": [
+"expense.total_expense_2019_08_20",
+"expense.total_expense_value"
+],
+"1410": [
+"expense.total_expense_value",
+"member.full_name"
+],
+"1411": [],
+"1426": [],
+"1460": [
+"member.full_name"
+],
+"1483": [
+"yearmonth.is_august_to_november_2013"
+],
+"1500": [
+"yearmonth.is_september_2013"
+],
+"1505": [
+"customers.pays_in_euro"
+],
+"1515": [
+"transactions_1k.is_2012_08_23"
+],
+"1521": [
+"gasstations.is_czech_republic",
+"transactions_1k.is_2012_08_26",
+"transactions_1k.is_morning_8_to_9"
+],
+"1524": [
+"transactions_1k.is_2012_08_24",
+"transactions_1k.spent_548_4"
+]
+}

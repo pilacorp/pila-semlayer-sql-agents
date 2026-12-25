@@ -1,0 +1,6886 @@
+{
+"5-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"5-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"5-C": [
+"qwen3.8-flash",
+"sem"
+],
+"5-D": [
+"qwen3.8-flash",
+"raw"
+],
+"5-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"5-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"5-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"5-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"5-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"5-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"26-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"26-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"26-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"26-D": [
+"qwen3.8-flash",
+"sem"
+],
+"26-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"26-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"26-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"26-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"26-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"26-J": [
+"qwen3.8-flash",
+"raw"
+],
+"36-A": [
+"qwen3.8-flash",
+"sem"
+],
+"36-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"36-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"36-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"36-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"36-F": [
+"qwen3.8-flash",
+"raw"
+],
+"36-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"36-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"36-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"40-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"40-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"40-C": [
+"qwen3.8-flash",
+"raw"
+],
+"40-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"40-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"40-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"40-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"40-H": [
+"qwen3.8-flash",
+"sem"
+],
+"40-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"40-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"45-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"45-B": [
+"qwen3.8-flash",
+"raw"
+],
+"45-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"45-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"45-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"45-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"45-G": [
+"qwen3.8-flash",
+"sem"
+],
+"45-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"45-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"46-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"46-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"46-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"46-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"46-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"46-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"46-G": [
+"qwen3.8-flash",
+"sem"
+],
+"46-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"46-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"46-J": [
+"qwen3.8-flash",
+"raw"
+],
+"50-A": [
+"qwen3.8-flash",
+"raw"
+],
+"50-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"50-C": [
+"qwen3.8-flash",
+"sem"
+],
+"50-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"50-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"50-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"50-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"50-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"50-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"50-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"72-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"72-B": [
+"qwen3.8-flash",
+"sem"
+],
+"72-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"72-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"72-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"72-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"72-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"72-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"72-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"83-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"83-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"83-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"83-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"83-E": [
+"qwen3.8-flash",
+"raw"
+],
+"83-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"83-G": [
+"qwen3.8-flash",
+"sem"
+],
+"83-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"83-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"83-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"89-A": [
+"qwen3.8-flash",
+"sem"
+],
+"89-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"89-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"89-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"89-E": [
+"qwen3.8-flash",
+"raw"
+],
+"89-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"89-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"89-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"89-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"89-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"92-A": [
+"qwen3.8-flash",
+"raw"
+],
+"92-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"92-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"92-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"92-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"92-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"92-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"92-H": [
+"qwen3.8-flash",
+"sem"
+],
+"92-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"92-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"93-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"93-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"93-C": [
+"qwen3.8-flash",
+"sem"
+],
+"93-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"93-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"93-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"93-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"93-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"93-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"93-J": [
+"qwen3.8-flash",
+"raw"
+],
+"112-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"112-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"112-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"112-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"112-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"112-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"112-G": [
+"qwen3.8-flash",
+"sem"
+],
+"112-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"112-I": [
+"qwen3.8-flash",
+"raw"
+],
+"112-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"128-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"128-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"128-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"128-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"128-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"128-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"128-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"128-H": [
+"qwen3.8-flash",
+"raw"
+],
+"128-I": [
+"qwen3.8-flash",
+"sem"
+],
+"128-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"136-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"136-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"136-C": [
+"qwen3.8-flash",
+"sem"
+],
+"136-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"136-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"136-F": [
+"qwen3.8-flash",
+"raw"
+],
+"136-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"136-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"136-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"136-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"189-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"189-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"189-C": [
+"qwen3.8-flash",
+"raw"
+],
+"189-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"189-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"189-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"189-G": [
+"qwen3.8-flash",
+"sem"
+],
+"189-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"189-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"192-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"192-B": [
+"qwen3.8-flash",
+"raw"
+],
+"192-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"192-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"192-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"192-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"192-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"192-H": [
+"qwen3.8-flash",
+"sem"
+],
+"192-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"192-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"236-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"236-B": [
+"qwen3.8-flash",
+"sem"
+],
+"236-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"236-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"236-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"236-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"236-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"236-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"236-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"236-J": [
+"qwen3.8-flash",
+"raw"
+],
+"248-A": [
+"qwen3.8-flash",
+"sem"
+],
+"248-B": [
+"qwen3.8-flash",
+"raw"
+],
+"248-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"248-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"248-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"248-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"248-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"248-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"248-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"248-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"249-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"249-B": [
+"qwen3.8-flash",
+"sem"
+],
+"249-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"249-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"249-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"249-F": [
+"qwen3.8-flash",
+"raw"
+],
+"249-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"249-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"249-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"260-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"260-B": [
+"qwen3.8-flash",
+"raw"
+],
+"260-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"260-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"260-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"260-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"260-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"260-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"260-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"260-J": [
+"qwen3.8-flash",
+"sem"
+],
+"268-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"268-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"268-C": [
+"qwen3.8-flash",
+"sem"
+],
+"268-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"268-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"268-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"268-G": [
+"qwen3.8-flash",
+"raw"
+],
+"268-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"268-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"268-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"356-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"356-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"356-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"356-D": [
+"qwen3.8-flash",
+"raw"
+],
+"356-E": [
+"qwen3.8-flash",
+"sem"
+],
+"356-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"356-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"356-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"356-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"356-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"377-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"377-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"377-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"377-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"377-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"377-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"377-G": [
+"qwen3.8-flash",
+"sem"
+],
+"377-H": [
+"qwen3.8-flash",
+"raw"
+],
+"377-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"377-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"383-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"383-B": [
+"qwen3.8-flash",
+"sem"
+],
+"383-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"383-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"383-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"383-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"383-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"383-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"383-I": [
+"qwen3.8-flash",
+"raw"
+],
+"383-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"405-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"405-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"405-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"405-D": [
+"qwen3.8-flash",
+"sem"
+],
+"405-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"405-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"405-G": [
+"qwen3.8-flash",
+"raw"
+],
+"405-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"405-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"405-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"409-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"409-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"409-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"409-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"409-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"409-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"409-G": [
+"qwen3.8-flash",
+"raw"
+],
+"409-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"409-I": [
+"qwen3.8-flash",
+"sem"
+],
+"409-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"414-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"414-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"414-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"414-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"414-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"414-F": [
+"qwen3.8-flash",
+"sem"
+],
+"414-G": [
+"qwen3.8-flash",
+"raw"
+],
+"414-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"414-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"414-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"422-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"422-B": [
+"qwen3.8-flash",
+"sem"
+],
+"422-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"422-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"422-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"422-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"422-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"422-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"422-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"422-J": [
+"qwen3.8-flash",
+"raw"
+],
+"427-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"427-B": [
+"qwen3.8-flash",
+"sem"
+],
+"427-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"427-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"427-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"427-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"427-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"427-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"427-I": [
+"qwen3.8-flash",
+"raw"
+],
+"427-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"459-A": [
+"qwen3.8-flash",
+"raw"
+],
+"459-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"459-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"459-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"459-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"459-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"459-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"459-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"459-I": [
+"qwen3.8-flash",
+"sem"
+],
+"459-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"466-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"466-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"466-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"466-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"466-E": [
+"qwen3.8-flash",
+"sem"
+],
+"466-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"466-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"466-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"466-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"466-J": [
+"qwen3.8-flash",
+"raw"
+],
+"468-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"468-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"468-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"468-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"468-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"468-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"468-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"468-H": [
+"qwen3.8-flash",
+"raw"
+],
+"468-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"468-J": [
+"qwen3.8-flash",
+"sem"
+],
+"472-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"472-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"472-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"472-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"472-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"472-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"472-G": [
+"qwen3.8-flash",
+"raw"
+],
+"472-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"472-I": [
+"qwen3.8-flash",
+"sem"
+],
+"472-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"474-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"474-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"474-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"474-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"474-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"474-F": [
+"qwen3.8-flash",
+"raw"
+],
+"474-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"474-H": [
+"qwen3.8-flash",
+"sem"
+],
+"474-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"474-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"480-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"480-B": [
+"qwen3.8-flash",
+"raw"
+],
+"480-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"480-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"480-E": [
+"qwen3.8-flash",
+"sem"
+],
+"480-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"480-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"480-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"480-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"480-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"522-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"522-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"522-C": [
+"qwen3.8-flash",
+"raw"
+],
+"522-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"522-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"522-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"522-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"522-H": [
+"qwen3.8-flash",
+"sem"
+],
+"522-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"522-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"537-A": [
+"qwen3.8-flash",
+"sem"
+],
+"537-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"537-C": [
+"qwen3.8-flash",
+"raw"
+],
+"537-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"537-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"537-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"537-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"537-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"537-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"537-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"539-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"539-B": [
+"qwen3.8-flash",
+"raw"
+],
+"539-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"539-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"539-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"539-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"539-G": [
+"qwen3.8-flash",
+"sem"
+],
+"539-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"539-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"539-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"544-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"544-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"544-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"544-D": [
+"qwen3.8-flash",
+"sem"
+],
+"544-E": [
+"qwen3.8-flash",
+"raw"
+],
+"544-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"544-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"544-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"544-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"544-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"547-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"547-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"547-C": [
+"qwen3.8-flash",
+"raw"
+],
+"547-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"547-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"547-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"547-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"547-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"549-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"549-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"549-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"549-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"549-E": [
+"qwen3.8-flash",
+"raw"
+],
+"549-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"549-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"549-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"549-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"549-J": [
+"qwen3.8-flash",
+"sem"
+],
+"555-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"555-B": [
+"qwen3.8-flash",
+"sem"
+],
+"555-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"555-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"555-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"555-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"555-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"555-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"555-I": [
+"qwen3.8-flash",
+"raw"
+],
+"555-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"563-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"563-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"563-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"563-D": [
+"qwen3.8-flash",
+"sem"
+],
+"563-E": [
+"qwen3.8-flash",
+"raw"
+],
+"563-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"563-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"563-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"563-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"563-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"567-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"567-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"567-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"567-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"567-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"567-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"567-G": [
+"qwen3.8-flash",
+"raw"
+],
+"567-H": [
+"qwen3.8-flash",
+"sem"
+],
+"567-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"567-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"568-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"568-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"568-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"568-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"568-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"568-F": [
+"qwen3.8-flash",
+"raw"
+],
+"568-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"568-H": [
+"qwen3.8-flash",
+"sem"
+],
+"568-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"568-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"572-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"572-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"572-C": [
+"qwen3.8-flash",
+"sem"
+],
+"572-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"572-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"572-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"572-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"572-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"572-I": [
+"qwen3.8-flash",
+"raw"
+],
+"572-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"573-A": [
+"qwen3.8-flash",
+"sem"
+],
+"573-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"573-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"573-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"573-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"573-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"573-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"573-H": [
+"qwen3.8-flash",
+"raw"
+],
+"573-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"573-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"576-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"576-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"576-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"576-D": [
+"qwen3.8-flash",
+"sem"
+],
+"576-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"576-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"576-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"576-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"576-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"576-J": [
+"qwen3.8-flash",
+"raw"
+],
+"578-A": [
+"qwen3.8-flash",
+"sem"
+],
+"578-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"578-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"578-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"578-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"578-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"578-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"578-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"578-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"578-J": [
+"qwen3.8-flash",
+"raw"
+],
+"581-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"581-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"581-C": [
+"qwen3.8-flash",
+"sem"
+],
+"581-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"581-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"581-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"581-G": [
+"qwen3.8-flash",
+"raw"
+],
+"581-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"581-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"581-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"584-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"584-B": [
+"qwen3.8-flash",
+"raw"
+],
+"584-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"584-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"584-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"584-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"584-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"584-H": [
+"qwen3.8-flash",
+"sem"
+],
+"584-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"584-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"587-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"587-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"587-C": [
+"qwen3.8-flash",
+"sem"
+],
+"587-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"587-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"587-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"587-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"587-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"587-I": [
+"qwen3.8-flash",
+"raw"
+],
+"637-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"637-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"637-C": [
+"qwen3.8-flash",
+"raw"
+],
+"637-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"637-E": [
+"qwen3.8-flash",
+"sem"
+],
+"637-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"637-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"637-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"637-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"637-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"669-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"669-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"669-C": [
+"qwen3.8-flash",
+"sem"
+],
+"669-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"669-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"669-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"669-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"669-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"669-I": [
+"qwen3.8-flash",
+"raw"
+],
+"669-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"671-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"671-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"671-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"671-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"671-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"671-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"671-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"671-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"671-I": [
+"qwen3.8-flash",
+"raw"
+],
+"671-J": [
+"qwen3.8-flash",
+"sem"
+],
+"672-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"672-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"672-C": [
+"qwen3.8-flash",
+"sem"
+],
+"672-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"672-E": [
+"qwen3.8-flash",
+"raw"
+],
+"678-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"678-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"678-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"678-D": [
+"qwen3.8-flash",
+"sem"
+],
+"678-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"678-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"678-G": [
+"qwen3.8-flash",
+"raw"
+],
+"678-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"678-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"678-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"685-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"685-B": [
+"qwen3.8-flash",
+"sem"
+],
+"685-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"685-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"685-E": [
+"qwen3.8-flash",
+"raw"
+],
+"685-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"685-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"685-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"685-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"685-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"694-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"694-B": [
+"qwen3.8-flash",
+"sem"
+],
+"694-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"694-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"694-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"694-F": [
+"qwen3.8-flash",
+"raw"
+],
+"694-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"694-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"694-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"694-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"704-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"704-B": [
+"qwen3.8-flash",
+"raw"
+],
+"704-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"704-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"704-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"704-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"704-G": [
+"qwen3.8-flash",
+"sem"
+],
+"704-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"704-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"704-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"705-A": [
+"qwen3.8-flash",
+"sem"
+],
+"705-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"705-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"705-D": [
+"qwen3.8-flash",
+"raw"
+],
+"705-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"705-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"705-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"705-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"705-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"705-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"710-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"710-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"710-C": [
+"qwen3.8-flash",
+"raw"
+],
+"710-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"710-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"710-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"710-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"710-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"710-I": [
+"qwen3.8-flash",
+"sem"
+],
+"710-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"717-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"717-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"717-C": [
+"qwen3.8-flash",
+"sem"
+],
+"717-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"717-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"717-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"717-G": [
+"qwen3.8-flash",
+"raw"
+],
+"717-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"717-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"717-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"719-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"719-B": [
+"qwen3.8-flash",
+"sem"
+],
+"719-C": [
+"qwen3.8-flash",
+"raw"
+],
+"719-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"719-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"719-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"719-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"719-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"719-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"719-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"723-A": [
+"qwen3.8-flash",
+"sem"
+],
+"723-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"723-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"723-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"723-E": [
+"qwen3.8-flash",
+"raw"
+],
+"723-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"723-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"723-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"723-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"723-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"732-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"732-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"732-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"732-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"732-E": [
+"qwen3.8-flash",
+"raw"
+],
+"732-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"732-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"732-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"732-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"732-J": [
+"qwen3.8-flash",
+"sem"
+],
+"733-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"733-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"733-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"733-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"733-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"733-F": [
+"qwen3.8-flash",
+"sem"
+],
+"733-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"733-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"733-I": [
+"qwen3.8-flash",
+"raw"
+],
+"733-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"736-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"736-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"736-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"736-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"736-E": [
+"qwen3.8-flash",
+"raw"
+],
+"736-F": [
+"qwen3.8-flash",
+"sem"
+],
+"736-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"736-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"736-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"736-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"737-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"737-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"737-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"737-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"737-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"737-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"737-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"737-H": [
+"qwen3.8-flash",
+"sem"
+],
+"737-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"737-J": [
+"qwen3.8-flash",
+"raw"
+],
+"739-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"739-B": [
+"qwen3.8-flash",
+"raw"
+],
+"739-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"739-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"739-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"739-F": [
+"qwen3.8-flash",
+"sem"
+],
+"739-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"739-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"739-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"739-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"740-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"740-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"740-C": [
+"qwen3.8-flash",
+"sem"
+],
+"740-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"740-E": [
+"qwen3.8-flash",
+"raw"
+],
+"740-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"740-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"740-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"740-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"740-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"745-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"745-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"745-C": [
+"qwen3.8-flash",
+"raw"
+],
+"745-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"745-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"745-F": [
+"qwen3.8-flash",
+"sem"
+],
+"745-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"745-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"745-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"745-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"747-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"747-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"747-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"747-D": [
+"qwen3.8-flash",
+"raw"
+],
+"747-E": [
+"qwen3.8-flash",
+"sem"
+],
+"747-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"747-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"747-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"747-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"747-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"750-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"750-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"750-C": [
+"qwen3.8-flash",
+"sem"
+],
+"750-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"750-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"750-F": [
+"qwen3.8-flash",
+"raw"
+],
+"750-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"750-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"750-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"750-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"751-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"751-B": [
+"qwen3.8-flash",
+"raw"
+],
+"751-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"751-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"751-E": [
+"qwen3.8-flash",
+"sem"
+],
+"751-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"751-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"751-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"751-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"751-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"765-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"765-B": [
+"qwen3.8-flash",
+"raw"
+],
+"765-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"765-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"765-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"765-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"765-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"765-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"765-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"765-J": [
+"qwen3.8-flash",
+"sem"
+],
+"766-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"766-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"766-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"766-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"766-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"766-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"766-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"766-H": [
+"qwen3.8-flash",
+"sem"
+],
+"766-I": [
+"qwen3.8-flash",
+"raw"
+],
+"766-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"769-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"769-B": [
+"qwen3.8-flash",
+"sem"
+],
+"769-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"769-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"769-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"769-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"769-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"769-H": [
+"qwen3.8-flash",
+"raw"
+],
+"769-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"769-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"772-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"772-B": [
+"qwen3.8-flash",
+"sem"
+],
+"772-C": [
+"qwen3.8-flash",
+"raw"
+],
+"772-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"772-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"772-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"772-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"772-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"772-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"772-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"779-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"779-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"779-C": [
+"qwen3.8-flash",
+"sem"
+],
+"779-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"779-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"779-F": [
+"qwen3.8-flash",
+"raw"
+],
+"779-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"779-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"779-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"779-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"781-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"781-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"781-C": [
+"qwen3.8-flash",
+"raw"
+],
+"781-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"781-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"781-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"781-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"781-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"781-I": [
+"qwen3.8-flash",
+"sem"
+],
+"781-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"782-A": [
+"qwen3.8-flash",
+"raw"
+],
+"782-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"782-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"782-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"782-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"782-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"782-G": [
+"qwen3.8-flash",
+"sem"
+],
+"782-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"782-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"782-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"792-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"792-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"792-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"792-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"792-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"792-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"792-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"792-H": [
+"qwen3.8-flash",
+"sem"
+],
+"792-I": [
+"qwen3.8-flash",
+"raw"
+],
+"792-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"794-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"794-B": [
+"qwen3.8-flash",
+"raw"
+],
+"794-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"794-D": [
+"qwen3.8-flash",
+"sem"
+],
+"794-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"794-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"794-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"794-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"794-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"794-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"796-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"796-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"796-C": [
+"qwen3.8-flash",
+"raw"
+],
+"796-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"796-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"796-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"796-G": [
+"qwen3.8-flash",
+"sem"
+],
+"796-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"796-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"796-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"798-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"798-B": [
+"qwen3.8-flash",
+"sem"
+],
+"798-C": [
+"qwen3.8-flash",
+"raw"
+],
+"798-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"798-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"798-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"798-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"798-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"798-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"798-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"806-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"806-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"806-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"806-D": [
+"qwen3.8-flash",
+"raw"
+],
+"806-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"806-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"806-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"806-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"806-I": [
+"qwen3.8-flash",
+"sem"
+],
+"806-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"822-A": [
+"qwen3.8-flash",
+"raw"
+],
+"822-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"822-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"822-D": [
+"qwen3.8-flash",
+"sem"
+],
+"822-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"822-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"822-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"822-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"822-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"822-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"824-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"824-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"824-C": [
+"qwen3.8-flash",
+"sem"
+],
+"824-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"824-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"824-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"824-G": [
+"qwen3.8-flash",
+"raw"
+],
+"824-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"824-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"824-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"825-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"825-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"825-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"825-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"825-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"825-F": [
+"qwen3.8-flash",
+"sem"
+],
+"825-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"825-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"825-I": [
+"qwen3.8-flash",
+"raw"
+],
+"825-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"846-A": [
+"qwen3.8-flash",
+"raw"
+],
+"846-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"846-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"846-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"846-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"846-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"846-G": [
+"qwen3.8-flash",
+"sem"
+],
+"846-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"846-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"846-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"847-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"847-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"847-C": [
+"qwen3.8-flash",
+"sem"
+],
+"847-D": [
+"qwen3.8-flash",
+"raw"
+],
+"847-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"847-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"847-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"847-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"847-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"847-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"859-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"859-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"859-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"859-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"859-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"859-F": [
+"qwen3.8-flash",
+"raw"
+],
+"859-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"859-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"859-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"859-J": [
+"qwen3.8-flash",
+"sem"
+],
+"862-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"862-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"862-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"862-D": [
+"qwen3.8-flash",
+"raw"
+],
+"862-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"862-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"862-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"862-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"862-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"862-J": [
+"qwen3.8-flash",
+"sem"
+],
+"865-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"865-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"865-C": [
+"qwen3.8-flash",
+"sem"
+],
+"865-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"865-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"865-F": [
+"qwen3.8-flash",
+"raw"
+],
+"865-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"865-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"865-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"865-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"869-A": [
+"qwen3.8-flash",
+"sem"
+],
+"869-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"869-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"869-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"869-E": [
+"qwen3.8-flash",
+"raw"
+],
+"869-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"869-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"869-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"869-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"869-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"875-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"875-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"875-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"875-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"875-E": [
+"qwen3.8-flash",
+"sem"
+],
+"875-F": [
+"qwen3.8-flash",
+"raw"
+],
+"875-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"875-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"875-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"875-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"877-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"877-B": [
+"qwen3.8-flash",
+"sem"
+],
+"877-C": [
+"qwen3.8-flash",
+"raw"
+],
+"877-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"877-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"877-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"877-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"877-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"877-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"877-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"892-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"892-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"892-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"892-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"892-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"892-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"892-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"892-H": [
+"qwen3.8-flash",
+"raw"
+],
+"892-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"892-J": [
+"qwen3.8-flash",
+"sem"
+],
+"894-A": [
+"qwen3.8-flash",
+"raw"
+],
+"894-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"894-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"894-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"894-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"894-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"894-G": [
+"qwen3.8-flash",
+"sem"
+],
+"894-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"894-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"894-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"895-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"895-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"895-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"895-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"895-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"895-F": [
+"qwen3.8-flash",
+"sem"
+],
+"895-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"895-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"895-I": [
+"qwen3.8-flash",
+"raw"
+],
+"895-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"897-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"897-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"897-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"897-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"897-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"897-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"897-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"897-H": [
+"qwen3.8-flash",
+"sem"
+],
+"897-I": [
+"qwen3.8-flash",
+"raw"
+],
+"902-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"902-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"902-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"902-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"902-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"902-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"902-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"902-H": [
+"qwen3.8-flash",
+"sem"
+],
+"902-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"904-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"904-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"904-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"904-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"904-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"904-F": [
+"qwen3.8-flash",
+"sem"
+],
+"904-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"904-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"904-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"904-J": [
+"qwen3.8-flash",
+"raw"
+],
+"906-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"906-B": [
+"qwen3.8-flash",
+"raw"
+],
+"906-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"906-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"906-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"906-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"906-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"906-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"906-I": [
+"qwen3.8-flash",
+"sem"
+],
+"910-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"910-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"910-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"910-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"910-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"910-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"910-G": [
+"qwen3.8-flash",
+"sem"
+],
+"910-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"910-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"910-J": [
+"qwen3.8-flash",
+"raw"
+],
+"912-A": [
+"qwen3.8-flash",
+"sem"
+],
+"912-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"912-C": [
+"qwen3.8-flash",
+"raw"
+],
+"912-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"912-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"912-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"912-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"912-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"912-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"912-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"915-A": [
+"qwen3.8-flash",
+"raw"
+],
+"915-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"915-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"915-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"915-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"915-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"915-G": [
+"qwen3.8-flash",
+"sem"
+],
+"915-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"915-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"915-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"928-A": [
+"qwen3.8-flash",
+"sem"
+],
+"928-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"928-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"928-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"928-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"928-F": [
+"qwen3.8-flash",
+"raw"
+],
+"928-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"928-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"928-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"928-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"931-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"931-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"931-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"931-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"931-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"931-F": [
+"qwen3.8-flash",
+"raw"
+],
+"931-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"931-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"931-I": [
+"qwen3.8-flash",
+"sem"
+],
+"931-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"933-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"933-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"933-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"933-D": [
+"qwen3.8-flash",
+"raw"
+],
+"933-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"933-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"933-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"933-H": [
+"qwen3.8-flash",
+"sem"
+],
+"933-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"933-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"937-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"937-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"937-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"937-D": [
+"qwen3.8-flash",
+"raw"
+],
+"937-E": [
+"qwen3.8-flash",
+"sem"
+],
+"937-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"937-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"937-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"937-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"937-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"945-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"945-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"945-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"945-D": [
+"qwen3.8-flash",
+"sem"
+],
+"945-E": [
+"qwen3.8-flash",
+"raw"
+],
+"945-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"945-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"945-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"945-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"945-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"948-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"948-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"948-C": [
+"qwen3.8-flash",
+"sem"
+],
+"948-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"948-E": [
+"qwen3.8-flash",
+"raw"
+],
+"948-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"948-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"948-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"948-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"948-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"950-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"950-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"950-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"950-D": [
+"qwen3.8-flash",
+"raw"
+],
+"950-E": [
+"qwen3.8-flash",
+"sem"
+],
+"950-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"950-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"950-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"950-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"950-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"971-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"971-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"971-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"971-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"971-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"971-F": [
+"qwen3.8-flash",
+"sem"
+],
+"971-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"971-H": [
+"qwen3.8-flash",
+"raw"
+],
+"971-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"971-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"994-A": [
+"qwen3.8-flash",
+"raw"
+],
+"994-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"994-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"994-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"994-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"994-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"994-G": [
+"qwen3.8-flash",
+"sem"
+],
+"994-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"994-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"994-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1002-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1002-B": [
+"qwen3.8-flash",
+"sem"
+],
+"1002-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1002-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1002-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1002-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1002-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1002-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1002-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1002-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1003-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1003-B": [
+"qwen3.8-flash",
+"sem"
+],
+"1003-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1003-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1003-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1003-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1003-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1003-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1003-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1003-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1029-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1029-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1029-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1029-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1029-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1029-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1029-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1029-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1029-I": [
+"qwen3.8-flash",
+"sem"
+],
+"1030-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1030-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1030-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1030-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1030-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1030-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1030-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1030-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1030-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1030-J": [
+"qwen3.8-flash",
+"sem"
+],
+"1078-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1078-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1078-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1078-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1078-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1078-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1078-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1078-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1078-I": [
+"qwen3.8-flash",
+"raw"
+],
+"1078-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1079-A": [
+"qwen3.8-flash",
+"sem"
+],
+"1079-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1079-C": [
+"qwen3.8-flash",
+"raw"
+],
+"1079-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1079-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1079-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1079-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1079-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1079-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1079-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1080-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1080-B": [
+"qwen3.8-flash",
+"sem"
+],
+"1080-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1080-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1080-E": [
+"qwen3.8-flash",
+"raw"
+],
+"1080-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1080-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1080-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1080-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1080-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1098-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1098-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1098-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1098-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1098-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1098-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1098-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1098-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1098-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1098-J": [
+"qwen3.8-flash",
+"raw"
+],
+"1135-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1135-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1135-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1135-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1135-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1135-F": [
+"qwen3.8-flash",
+"sem"
+],
+"1135-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1135-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1135-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1135-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1145-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1145-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1145-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1145-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1145-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1145-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1145-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1145-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1145-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1145-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1146-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1146-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1146-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1146-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1146-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1146-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1146-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1146-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1146-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1146-J": [
+"qwen3.8-flash",
+"raw"
+],
+"1166-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1166-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1166-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1166-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1166-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1195-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1195-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1195-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1195-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1195-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1195-F": [
+"qwen3.8-flash",
+"sem"
+],
+"1195-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1195-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1195-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1195-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1198-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1198-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1198-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1198-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1198-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1198-F": [
+"qwen3.8-flash",
+"sem"
+],
+"1198-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1198-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1198-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1225-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1225-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1225-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1225-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1225-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1225-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1225-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1225-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1225-I": [
+"qwen3.8-flash",
+"sem"
+],
+"1225-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1238-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1238-B": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1238-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1238-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1238-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1238-F": [
+"qwen3.8-flash",
+"raw"
+],
+"1238-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1238-H": [
+"qwen3.8-flash",
+"sem"
+],
+"1251-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1251-B": [
+"qwen3.8-flash",
+"sem"
+],
+"1251-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1251-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1251-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1251-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1251-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1251-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1251-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1252-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1252-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1252-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1252-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1256-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1256-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1256-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1256-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1256-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1256-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1267-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1267-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1267-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1267-D": [
+"qwen3.8-flash",
+"raw"
+],
+"1267-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1275-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1275-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1275-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1275-D": [
+"qwen3.8-flash",
+"raw"
+],
+"1275-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1275-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1275-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1275-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1281-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1281-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1281-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1281-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1281-E": [
+"qwen3.8-flash",
+"raw"
+],
+"1281-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1281-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1281-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1281-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1312-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1312-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1312-C": [
+"qwen3.8-flash",
+"raw"
+],
+"1312-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1312-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1312-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1312-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1312-H": [
+"qwen3.8-flash",
+"sem"
+],
+"1312-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1312-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1317-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1317-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1317-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1317-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1317-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1317-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1317-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1317-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1317-I": [
+"qwen3.8-flash",
+"sem"
+],
+"1317-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1331-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1331-B": [
+"qwen3.8-flash",
+"raw"
+],
+"1331-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1331-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1331-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1331-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1331-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1331-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1331-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1331-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1334-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1334-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1334-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1334-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1334-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1334-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1334-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1334-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1334-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1334-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1344-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1344-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1344-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1344-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1344-E": [
+"qwen3.8-flash",
+"raw"
+],
+"1344-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1344-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1344-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1344-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1344-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1346-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1346-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1346-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1346-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1346-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1346-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1346-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1346-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1346-I": [
+"qwen3.8-flash",
+"sem"
+],
+"1346-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1350-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1350-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1350-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1350-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1350-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1350-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1350-G": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1350-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1350-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1350-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1351-A": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1351-B": [
+"qwen3.8-flash",
+"raw"
+],
+"1351-C": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1351-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1351-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1351-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1351-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1351-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1351-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1351-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1352-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1352-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1352-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1352-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1352-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1352-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1352-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1352-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1352-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1352-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1356-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1356-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1356-C": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1356-D": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1356-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1356-F": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1356-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1356-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1356-I": [
+"qwen3.8-flash",
+"raw"
+],
+"1356-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1357-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1357-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1357-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1357-D": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1357-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1357-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1357-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1357-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1357-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1357-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1361-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1361-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1361-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1361-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1361-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1361-F": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1361-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1361-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1361-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1361-J": [
+"qwen3.8-flash",
+"sem"
+],
+"1362-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1362-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1362-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1362-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1362-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1362-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1362-G": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1362-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1362-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1362-J": [
+"qwen3.8-flash",
+"raw"
+],
+"1368-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1368-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1368-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1368-D": [
+"qwen3.8-flash",
+"raw"
+],
+"1368-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1368-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1368-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1368-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1368-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1368-J": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1371-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1371-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1371-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1371-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1371-E": [
+"qwen3.8-flash",
+"raw"
+],
+"1371-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1371-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1371-H": [
+"qwen3.8-flash",
+"sem"
+],
+"1371-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1371-J": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1375-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1375-B": [
+"qwen3.8-flash",
+"sem"
+],
+"1375-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1375-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1375-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1375-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1375-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1375-H": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1375-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1375-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1378-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1378-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1378-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1378-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1378-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1378-F": [
+"qwen3.8-flash",
+"raw"
+],
+"1378-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1378-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1378-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1378-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1380-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1380-B": [
+"qwen3.8-flash",
+"sem"
+],
+"1380-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1380-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1380-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1380-F": [
+"qwen3.8-flash",
+"raw"
+],
+"1380-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1380-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1380-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1380-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1387-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1387-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1387-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1387-D": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1387-E": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1387-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1387-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1387-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1387-I": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1389-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1389-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1389-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1389-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1389-E": [
+"qwen3.8-flash",
+"sem"
+],
+"1389-F": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1389-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1389-H": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1389-I": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1389-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1392-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1392-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1392-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1392-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1392-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1392-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1392-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1392-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1392-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1392-J": [
+"qwen3.8-flash",
+"sem"
+],
+"1394-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1394-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1394-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1394-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1394-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1394-F": [
+"qwen3.8-flash",
+"raw"
+],
+"1394-G": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1394-H": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1394-I": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1394-J": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1398-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1398-B": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1398-C": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1398-D": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1398-E": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1398-F": [
+"qwen3.8-flash",
+"sem"
+],
+"1398-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1398-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1398-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1398-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1401-A": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1401-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1401-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1401-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1401-E": [
+"qwen3.8-flash",
+"raw"
+],
+"1401-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1401-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1401-H": [
+"qwen3.8-flash",
+"sem"
+],
+"1401-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1401-J": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1403-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1403-B": [
+"qwen3.8-flash",
+"raw"
+],
+"1403-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1403-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1403-E": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1403-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1403-G": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1403-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1403-I": [
+"qwen3.8-flash",
+"sem"
+],
+"1403-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1404-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1404-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1404-C": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1404-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1404-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1404-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1404-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1404-H": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1404-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1405-A": [
+"qwen3.8-flash",
+"raw"
+],
+"1405-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1405-C": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1405-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1405-E": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1405-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1405-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1405-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1405-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1405-J": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1409-A": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1409-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1409-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1409-D": [
+"qwen3.8-flash",
+"raw"
+],
+"1409-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1409-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1409-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1409-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1409-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1409-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1410-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1410-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1410-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1410-D": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1410-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1410-F": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1410-G": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1410-H": [
+"qwen3.8-flash",
+"raw"
+],
+"1410-I": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1410-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1411-A": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1411-B": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1411-C": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1411-D": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1411-E": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1411-F": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1411-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1411-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1411-I": [
+"qwen3.8-flash",
+"sem"
+],
+"1411-J": [
+"qwen3.8-flash",
+"raw"
+],
+"1426-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1426-B": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1426-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1426-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1426-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1426-F": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1426-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1426-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1426-I": [
+"qwen3.8-flash",
+"raw"
+],
+"1426-J": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1460-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1460-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1460-C": [
+"qwen3.8-flash",
+"raw"
+],
+"1460-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1460-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1460-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1460-G": [
+"qwen3.8-flash",
+"sem"
+],
+"1460-H": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1460-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1460-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1483-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1483-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1483-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1483-D": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1483-E": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1483-F": [
+"qwen3.8-flash",
+"sem"
+],
+"1483-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1483-H": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1483-I": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1483-J": [
+"qwen3.8-flash",
+"raw"
+],
+"1505-A": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1505-B": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1505-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1505-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1505-E": [
+"qwen3.8-flash",
+"sem"
+],
+"1505-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1505-G": [
+"qwen3.8-flash",
+"raw"
+],
+"1515-A": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1515-B": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1515-C": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1515-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1515-E": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1515-F": [
+"qwen3.8-flash",
+"raw"
+],
+"1515-G": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1515-H": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1515-I": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1515-J": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1521-A": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1521-B": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1521-C": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1521-D": [
+"qwen3.8-flash",
+"sem"
+],
+"1521-E": [
+"qwen3.8-flash",
+"raw"
+],
+"1521-F": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1521-G": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1521-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1521-I": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1521-J": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1524-A": [
+"deepseek-v4.1-flash",
+"sem"
+],
+"1524-B": [
+"deepseek-v4.1-flash",
+"sem_full"
+],
+"1524-C": [
+"qwen3.8-flash",
+"sem"
+],
+"1524-D": [
+"qwen3.8-flash",
+"sem_full_shown"
+],
+"1524-E": [
+"deepseek-v4.1-flash",
+"raw_full"
+],
+"1524-F": [
+"deepseek-v4.1-flash",
+"raw"
+],
+"1524-G": [
+"qwen3.8-flash",
+"raw_full"
+],
+"1524-H": [
+"deepseek-v4.1-flash",
+"sem_full_shown"
+],
+"1524-I": [
+"qwen3.8-flash",
+"sem_full"
+],
+"1524-J": [
+"qwen3.8-flash",
+"raw"
+]
+}

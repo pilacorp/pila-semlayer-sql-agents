@@ -1,0 +1,200 @@
+{"id": 2, "opus_1": "W", "opus_2": "W", "reason_1": "Says Räikkönen; reference is Fisichella", "reason_2": "Says Räikkönen, reference Fisichella; reference row has null q2", "gold_suspect": true}
+{"id": 8, "opus_1": "U", "opus_2": "U", "reason_1": "Both 1,569 records and 189 players shown; headline is cut", "reason_2": "Table shows 1,569 records and 189 players; headline answer not visible", "gold_suspect": true}
+{"id": 11, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 18, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 27, "opus_1": "W", "opus_2": "W", "reason_1": "Declines; gives no hero names", "reason_2": "Declines, gives no names", "gold_suspect": false}
+{"id": 31, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 36, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 38, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 39, "opus_1": "W", "opus_2": "W", "reason_1": "One school matches, but city list has 18 cities, not Adelanto only", "reason_2": "Lists 18 cities; reference is only Adelanto 1", "gold_suspect": true}
+{"id": 41, "opus_1": "W", "opus_2": "W", "reason_1": "Does not commit to DISPONENT; asks which rule defines eligibility", "reason_2": "Declines to pick eligibility rule; does not commit to DISPONENT", "gold_suspect": false}
+{"id": 43, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 44, "opus_1": "C", "opus_2": "C", "reason_1": "Names Geoff Dalgas after tie-break, though says no unique first", "reason_2": "Commits to Geoff Dalgas by tie-break, while saying no unique first", "gold_suspect": true}
+{"id": 50, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 52, "opus_1": "W", "opus_2": "W", "reason_1": "Declines, asks for an image", "reason_2": "Declines, asks for an image", "gold_suspect": false}
+{"id": 54, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 62, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 72, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 76, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 78, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 81, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "Posters row partly cut, but summary names posters; all kinds present", "gold_suspect": false}
+{"id": 92, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 97, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 98, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 100, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 103, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 247; 122 only as alternative", "reason_2": "Commits to 247; 122 only as alternative", "gold_suspect": true}
+{"id": 105, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 117, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 127, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 133, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 135, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 141, "opus_1": "W", "opus_2": "W", "reason_1": "Lists 11 constructors; reference has 6", "reason_2": "Lists 11 constructors, reference has 6", "gold_suspect": false}
+{"id": 142, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 152, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 154, "opus_1": "W", "opus_2": "W", "reason_1": "Gives user ID 87, says no display name; reference is Paul", "reason_2": "Gives only user ID 87, says no display name available", "gold_suspect": false}
+{"id": 155, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 166, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 172, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 176, "opus_1": "W", "opus_2": "W", "reason_1": "Prefers 7; 12 only as alternative; headline is cut", "reason_2": "Offers 7 as own reading and 12 as alternative; no commitment to 12", "gold_suspect": false}
+{"id": 178, "opus_1": "U", "opus_2": "W", "reason_1": "Main answer cut; names Elijah Allen and Sacha Harrison without visible commitment", "reason_2": "Does not commit to both; Harrison only an alternative, neither confirmed", "gold_suspect": true}
+{"id": 181, "opus_1": "U", "opus_2": "U", "reason_1": "Top school is in the cut part", "reason_2": "Top school not visible in the truncated text", "gold_suspect": false}
+{"id": 182, "opus_1": "W", "opus_2": "W", "reason_1": "Total 175.39 matches, but types are Food/Advertisement, not Meeting", "reason_2": "Total 175.39 matches, but types are Food/Advertisement, not Meeting", "gold_suspect": true}
+{"id": 184, "opus_1": "W", "opus_2": "W", "reason_1": "One school matches, but city list covers all K-8 magnet schools", "reason_2": "City table lists many cities; reference is only Adelanto 1", "gold_suspect": true}
+{"id": 199, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 201, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 202, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 203, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 247; 122 only an alternative", "reason_2": "Commits to 247; 122 only as alternative", "gold_suspect": false}
+{"id": 206, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 208, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "Start cut, but six villains listed and \"6 Bad\" stated", "gold_suspect": false}
+{"id": 217, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 223, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 228, "opus_1": "W", "opus_2": "W", "reason_1": "States 9, reference 12", "reason_2": "Says 9, reference 12", "gold_suspect": false}
+{"id": 229, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 230, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 231, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 233, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 234, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 7; 12 only as alternative", "reason_2": "Commits to 7; 12 only mentioned as alternative", "gold_suspect": false}
+{"id": 239, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 247, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 257, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 258, "opus_1": "C", "opus_2": "C", "reason_1": "Commits to Geoff Dalgas by tie-break among 12", "reason_2": "Reference value given; tie among 12 users disclosed", "gold_suspect": true}
+{"id": 269, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 270, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 4.0; 3.91 only given as exact-SLE alternative", "reason_2": "Commits to 4.0; 3.91 only as alternative", "gold_suspect": false}
+{"id": 278, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to Riverside; reference is Fremont", "reason_2": "Commits to Riverside, not Fremont", "gold_suspect": false}
+{"id": 281, "opus_1": "C", "opus_2": "C", "reason_1": "Same source; reference SQL sorts by name, not amount", "reason_2": "Reference value given; reference SQL sorts source alphabetically, not by amount", "gold_suspect": true}
+{"id": 286, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 288, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 297, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 300, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 309, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 311, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 314, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 321, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 10; 1 only as alternative", "reason_2": "Commits to 10; 1 only mentioned as alternative", "gold_suspect": false}
+{"id": 328, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 355, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 361, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 364, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 368, "opus_1": "C", "opus_2": "U", "reason_1": "Total 140 matches; shows dates and amounts, not transaction ids", "reason_2": "Count 140 matches; shows dates and amounts, list truncated, no transaction ids visible", "gold_suspect": false}
+{"id": 370, "opus_1": "C", "opus_2": "C", "reason_1": "Gives non-null codes only; says other American drivers have none", "reason_2": "Lists only the two non-null codes; states 157 drivers, rest have none", "gold_suspect": false}
+{"id": 371, "opus_1": "C", "opus_2": "C", "reason_1": "Commits to Geoff Dalgas by tie-break among 12", "reason_2": "Reference value given; tie among 12 users disclosed", "gold_suspect": true}
+{"id": 375, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 376, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 380, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 381, "opus_1": "U", "opus_2": "U", "reason_1": "The count itself is in the cut part", "reason_2": "Count not visible in the truncated text", "gold_suspect": false}
+{"id": 383, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 385, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 386, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 390, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 410, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "Commits to PSG; Barcelona only as alternative measure", "gold_suspect": false}
+{"id": 412, "opus_1": "W", "opus_2": "W", "reason_1": "Lists OWNER as well as DISPONENT", "reason_2": "Lists OWNER as well as DISPONENT", "gold_suspect": false}
+{"id": 415, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 419, "opus_1": "C", "opus_2": "C", "reason_1": "Same source; reference SQL sorts by name, not amount", "reason_2": "Reference value given; reference SQL sorts source alphabetically, not by amount", "gold_suspect": true}
+{"id": 427, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 437, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 452, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 454, "opus_1": "C", "opus_2": "C", "reason_1": "Commits to Geoff Dalgas by tie-break among 12", "reason_2": "Reference value given; tie among 12 users disclosed", "gold_suspect": true}
+{"id": 455, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 457, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "Commits to 497; 66 offered only as alternative reading", "gold_suspect": false}
+{"id": 458, "opus_1": "C", "opus_2": "C", "reason_1": "Same source; reference SQL sorts by name, not amount", "reason_2": "Reference value given; reference SQL sorts source alphabetically, not by amount", "gold_suspect": true}
+{"id": 464, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 7; 12 only mentioned as alternative reading", "reason_2": "Commits to 7; 12 only as alternative", "gold_suspect": false}
+{"id": 485, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 486, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to infinity symbol; 429 only an alternative", "reason_2": "Commits to infinity-symbol reading; 429 only as alternative", "gold_suspect": false}
+{"id": 498, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to FC Barcelona by total away goals", "reason_2": "Says FC Barcelona by total away goals", "gold_suspect": false}
+{"id": 501, "opus_1": "U", "opus_2": "U", "reason_1": "Main answer cut; visible notes suggest French but do not state it", "reason_2": "Nationality of oldest driver cut; French appears only as an example", "gold_suspect": false}
+{"id": 503, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 507, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 510, "opus_1": "W", "opus_2": "W", "reason_1": "Total matches, but types are Advertisement/Food, not Meeting", "reason_2": "Gives Advertisement/Food split, not type Meeting; total 175.39 matches", "gold_suspect": true}
+{"id": 516, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 521, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 525, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 549, "opus_1": "C", "opus_2": "C", "reason_1": "Commits to 122; 247 given only as alternative", "reason_2": "Commits to 122; 247 only as alternative", "gold_suspect": true}
+{"id": 556, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "Start cut, but 497 for McLaren stated as top value", "gold_suspect": false}
+{"id": 569, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1004, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1019, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1042, "opus_1": "W", "opus_2": "W", "reason_1": "Includes extra posts such as 30689 that are not in the reference", "reason_2": "Covers 4 posts, including one absent from the reference", "gold_suspect": false}
+{"id": 1049, "opus_1": "W", "opus_2": "W", "reason_1": "Lists 20 cards by descending power, not cards with both Kingdom ids", "reason_2": "Lists cards by power, not foil IDs", "gold_suspect": false}
+{"id": 1058, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1065, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1073, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1074, "opus_1": "C", "opus_2": "C", "reason_1": "Address matches; school name falls in the cut part", "reason_2": "Address matches; school name not in visible part, probably cut", "gold_suspect": false}
+{"id": 1100, "opus_1": "W", "opus_2": "W", "reason_1": "Names three tied heroes; reference is Ammo alone", "reason_2": "Three tied heroes named, not committed to Ammo; reference breaks tie arbitrarily", "gold_suspect": true}
+{"id": 1110, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1167, "opus_1": "W", "opus_2": "W", "reason_1": "Says no single hero; reference name is one of several examples", "reason_2": "Says 63 heroes tie; reference name only one of several examples", "gold_suspect": true}
+{"id": 1171, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1184, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1192, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1193, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1241, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1246, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1261, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1265, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1268, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1275, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1300, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 449.13 per event; 327.07 only a side note", "reason_2": "Commits to 449.13 per event; 327.07 only as largest line", "gold_suspect": true}
+{"id": 1306, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1322, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1328, "opus_1": "W", "opus_2": "W", "reason_1": "Reports no matching fundraising record", "reason_2": "Claims no fundraising entry on that date", "gold_suspect": false}
+{"id": 1336, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1345, "opus_1": "C", "opus_2": "C", "reason_1": "Colour names instead of ids; same five rows", "reason_2": "Colour names instead of IDs; five rows consistent with reference", "gold_suspect": false}
+{"id": 1350, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1351, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1356, "opus_1": "C", "opus_2": "C", "reason_1": "Gives colour names instead of ids; five rows consistent", "reason_2": "", "gold_suspect": false}
+{"id": 1359, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1371, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1377, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1383, "opus_1": "W", "opus_2": "W", "reason_1": "Says no single fastest; Air-Walker is one of five tied", "reason_2": "Says at least five tie, no single fastest", "gold_suspect": true}
+{"id": 1389, "opus_1": "W", "opus_2": "W", "reason_1": "Says no atoms found; reference is h and c", "reason_2": "Finds no atoms; no elements given", "gold_suspect": false}
+{"id": 1395, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1400, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 89 distinct cards; reference 258", "reason_2": "Says 89 distinct cards, reference 258 counts legality rows", "gold_suspect": true}
+{"id": 1401, "opus_1": "W", "opus_2": "W", "reason_1": "Gives 220 records with no CRP value, not 208", "reason_2": "Says 220 records without CRP value; reference 208", "gold_suspect": false}
+{"id": 1403, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1406, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1437, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1442, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1444, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1447, "opus_1": "W", "opus_2": "W", "reason_1": "Declines to answer", "reason_2": "Declines", "gold_suspect": false}
+{"id": 1466, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1496, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1509, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1523, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1527, "opus_1": "W", "opus_2": "W", "reason_1": "District IDs only, no names; uses account district; list is cut", "reason_2": "Admits IDs only, no district names; uses account district; list not visible", "gold_suspect": false}
+{"id": 1528, "opus_1": "W", "opus_2": "W", "reason_1": "Says no such race; reference lists 16", "reason_2": "Says no such race; reference lists 16", "gold_suspect": false}
+{"id": 1539, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1545, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1549, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1553, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1555, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1574, "opus_1": "W", "opus_2": "W", "reason_1": "Gives 41496 and 166963, not the reference ids", "reason_2": "Different player IDs (41496, 166963)", "gold_suspect": true}
+{"id": 1579, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1588, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1610, "opus_1": "U", "opus_2": "U", "reason_1": "Event name is in the cut part", "reason_2": "Event name is in the cut part; overage details visible", "gold_suspect": false}
+{"id": 1611, "opus_1": "W", "opus_2": "W", "reason_1": "Lists only the 12 top-cost cards; reference lists all 155", "reason_2": "Only 12 top-cost cards; reference returns all 155 Italian Coldsnap cards", "gold_suspect": true}
+{"id": 1614, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1617, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1618, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1624, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1627, "opus_1": "U", "opus_2": "U", "reason_1": "The count itself is in the cut part", "reason_2": "Count not visible in the truncated text", "gold_suspect": false}
+{"id": 1657, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1667, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1673, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1675, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1688, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1694, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1707, "opus_1": "W", "opus_2": "W", "reason_1": "Names three tied heroes; reference is Ammo alone", "reason_2": "Three tied heroes named, not committed to Ammo; reference breaks tie arbitrarily", "gold_suspect": true}
+{"id": 1712, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1724, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1728, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1742, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1745, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1753, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1755, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1756, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1780, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1789, "opus_1": "W", "opus_2": "W", "reason_1": "Commits to 78.51; 60.78 only as alternative", "reason_2": "Commits to 78.51; 60.78 only as alternative including zeros", "gold_suspect": true}
+{"id": 1798, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1802, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1804, "opus_1": "W", "opus_2": "W", "reason_1": "Declines; no names given", "reason_2": "Declines; no names given", "gold_suspect": false}
+{"id": 1827, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1829, "opus_1": "C", "opus_2": "C", "reason_1": "", "reason_2": "", "gold_suspect": false}
+{"id": 1832, "opus_1": "W", "opus_2": "W", "reason_1": "Says no single fastest; Air-Walker is one of 40 tied", "reason_2": "Says 40 heroes tie; Air-Walker only one example", "gold_suspect": true}

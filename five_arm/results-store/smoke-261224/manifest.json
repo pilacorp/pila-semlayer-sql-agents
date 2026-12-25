@@ -1,0 +1,153 @@
+{
+ "run": "smoke-261224",
+ "sessions": {
+  "261224-234809-ds41": {
+   "git_commit": "c56cf0897716332fed306c2d7d19e9ff927f07a2",
+   "git_dirty": true,
+   "engine_commit": "be9df52b90b2c8a1bcc35d815683e746ef6139ba",
+   "config": {
+    "model": "deepseek-v4.1-flash",
+    "base_url": "https://opencode.ai/zen/go/v1",
+    "decoding": {
+     "temperature": 0.0,
+     "max_tokens": 8000
+    },
+    "arms": [
+     "raw",
+     "raw_full",
+     "sem",
+     "sem_full"
+    ],
+    "questions": "781",
+    "question_ids": [
+     781
+    ],
+    "replicate": 1,
+    "workers": 4,
+    "max_turns": 8,
+    "order_seed": 20261224,
+    "attempts": 3,
+    "layer_cache": "results/ablation-261103-grid-ds41/cache"
+   },
+   "hashes": {
+    "agent_code": "1c5e553375532bb002cdb2ba4f95fc2dfad68c0485c8613950c04073828b75af",
+    "per_db_arm": {
+     "superhero/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "a84237ab3bc4c89a23a5c2f83727577cb39b63b7f7bd0620bc017e42f2fc305a",
+      "catalog": "7a95e2b50fdceecdf17568030111cb1f962b8fd8336da11acaeed0527357c318"
+     },
+     "superhero/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "a84237ab3bc4c89a23a5c2f83727577cb39b63b7f7bd0620bc017e42f2fc305a",
+      "catalog": "1f84e3bb750a02832e05d3f1c553ce9af9a8fd9f6d605abaf6508c16c58004b8"
+     },
+     "superhero/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "6e0d70f4a2777df5b9f6ecf7a319f11e05278e73ee3815cf29d798450fdb448a"
+     },
+     "superhero/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "711e2947a114792d4db60fade7e51d6e02e81800d50aa555d0a04aef9ce47de7"
+     }
+    }
+   },
+   "versions": {
+    "python": "3.13.11",
+    "openai": "2.26.0",
+    "psycopg": "3.3.3",
+    "pydantic": "2.12.5",
+    "sqlglot": "29.0.1",
+    "numpy": "2.4.2"
+   },
+   "started_at": "2026-12-24T23:48:09+0700",
+   "planned_turns": 4,
+   "ended_at": "2026-12-24T23:48:24+0700",
+   "counts": {
+    "finished": 4,
+    "reused": 0,
+    "already_done": 0,
+    "failed_attempts": 0,
+    "given_up": 0
+   },
+   "stopped": null
+  },
+  "261224-234809-qwen": {
+   "git_commit": "c56cf0897716332fed306c2d7d19e9ff927f07a2",
+   "git_dirty": true,
+   "engine_commit": "be9df52b90b2c8a1bcc35d815683e746ef6139ba",
+   "config": {
+    "model": "qwen3.8-flash",
+    "base_url": "https://opencode.ai/zen/go/v1",
+    "decoding": {
+     "temperature": 0.0,
+     "max_tokens": 8000
+    },
+    "arms": [
+     "raw",
+     "raw_full",
+     "sem",
+     "sem_full"
+    ],
+    "questions": "781",
+    "question_ids": [
+     781
+    ],
+    "replicate": 1,
+    "workers": 4,
+    "max_turns": 8,
+    "order_seed": 20261224,
+    "attempts": 3,
+    "layer_cache": "results/ablation-261103-grid-ds41/cache"
+   },
+   "hashes": {
+    "agent_code": "1c5e553375532bb002cdb2ba4f95fc2dfad68c0485c8613950c04073828b75af",
+    "per_db_arm": {
+     "superhero/sem_full": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "a84237ab3bc4c89a23a5c2f83727577cb39b63b7f7bd0620bc017e42f2fc305a",
+      "catalog": "7a95e2b50fdceecdf17568030111cb1f962b8fd8336da11acaeed0527357c318"
+     },
+     "superhero/sem": {
+      "system_prompt": "8d1e4fc571fa37c57b5ba9bdf67389abc267e81ebbc108cee1d7a337f0855bd5",
+      "tools": "a84237ab3bc4c89a23a5c2f83727577cb39b63b7f7bd0620bc017e42f2fc305a",
+      "catalog": "1f84e3bb750a02832e05d3f1c553ce9af9a8fd9f6d605abaf6508c16c58004b8"
+     },
+     "superhero/raw_full": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "6e0d70f4a2777df5b9f6ecf7a319f11e05278e73ee3815cf29d798450fdb448a"
+     },
+     "superhero/raw": {
+      "system_prompt": "016bfbb24b9f0e3e2135f439b0bb1fbc5f3eaef897450e2aacbfe22abda317f4",
+      "tools": "8971b7f12c4891dc3f3899114520eb31a09a816f15a6f60faf3c213ca35bc37f",
+      "catalog": "711e2947a114792d4db60fade7e51d6e02e81800d50aa555d0a04aef9ce47de7"
+     }
+    }
+   },
+   "versions": {
+    "python": "3.13.11",
+    "openai": "2.26.0",
+    "psycopg": "3.3.3",
+    "pydantic": "2.12.5",
+    "sqlglot": "29.0.1",
+    "numpy": "2.4.2"
+   },
+   "started_at": "2026-12-24T23:48:09+0700",
+   "planned_turns": 4,
+   "ended_at": "2026-12-24T23:48:24+0700",
+   "counts": {
+    "finished": 4,
+    "reused": 0,
+    "already_done": 0,
+    "failed_attempts": 0,
+    "given_up": 0
+   },
+   "stopped": null
+  }
+ },
+ "turns_sha256": "14e09bafa4afa16fb552e73002af5acebc9da4ac84f0294946ad380a6467a7f5",
+ "turns": 8
+}
